@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-player-game-history-index-v1",
-  "generated_at_utc": "2026-11-28T21:17:00.181Z",
+  "generated_at_utc": "2026-11-29T21:27:08.208Z",
   "coverage_start_utc": "2026-10-01T17:54:52.841Z",
   "source": {
     "name": "ESPN public NBA summary (unofficial)",
@@ -9,12 +9,12 @@
     "player_identity": "ESPN athlete ID; name-only matching is never used for trends.",
     "immutability": "Each new game version is written once. A corrected summary creates a new content-versioned observation; previous files are never replaced."
   },
-  "observation_count": 329,
-  "verified_final_game_count": 281,
-  "latest_observation_utc": "2026-11-28T21:17:00.181Z",
-  "attempted_game_count": 45,
-  "appended_observation_count": 11,
-  "unchanged_game_count": 34,
+  "observation_count": 334,
+  "verified_final_game_count": 286,
+  "latest_observation_utc": "2026-11-29T21:27:08.208Z",
+  "attempted_game_count": 44,
+  "appended_observation_count": 5,
+  "unchanged_game_count": 39,
   "unavailable_games": [],
   "observations": [
     {
@@ -2977,6 +2977,51 @@
       "retrieved_at_utc": "2026-11-24T23:14:47.954Z",
       "normalized_sha256": "0388ec77be938a31076f6c63f4728299e317e8f62631bb3643ff8cc1642d7fa4",
       "player_count": 26
+    },
+    {
+      "path": "data/player-game-history/observations/401910046-20261129T212708208-64567676008019a7f41e86815d1542eeb1fcf47a4c9f4d9513e1a218dc19f99b.json",
+      "sha256": "5f6726edb72783b530d666d66cd5e3465584554f228a0922251e1bf49b0838b5",
+      "game_id": "401910046",
+      "event_at_utc": "2026-11-28T22:00:00.000Z",
+      "retrieved_at_utc": "2026-11-29T21:27:08.208Z",
+      "normalized_sha256": "64567676008019a7f41e86815d1542eeb1fcf47a4c9f4d9513e1a218dc19f99b",
+      "player_count": 23
+    },
+    {
+      "path": "data/player-game-history/observations/401910047-20261129T212708208-3bc2dca775a615f1019a6ebeba3d4440278836ee5976bd044d8eb7ce841dda82.json",
+      "sha256": "9276c341de79ae3030500fdf2b45ac26429b6f99b255aefc45f95b4cc538bbb6",
+      "game_id": "401910047",
+      "event_at_utc": "2026-11-28T23:00:00.000Z",
+      "retrieved_at_utc": "2026-11-29T21:27:08.208Z",
+      "normalized_sha256": "3bc2dca775a615f1019a6ebeba3d4440278836ee5976bd044d8eb7ce841dda82",
+      "player_count": 26
+    },
+    {
+      "path": "data/player-game-history/observations/401910048-20261129T212708208-a341c0fb600794cf33be38205dc9e7f36fe175ef3f6cc24ac78563049a2c4b16.json",
+      "sha256": "430bf14a14ea3a46c8b067079f25d19e5db9e3f3272ad2bb7bf0d7366e17cd18",
+      "game_id": "401910048",
+      "event_at_utc": "2026-11-29T01:00:00.000Z",
+      "retrieved_at_utc": "2026-11-29T21:27:08.208Z",
+      "normalized_sha256": "a341c0fb600794cf33be38205dc9e7f36fe175ef3f6cc24ac78563049a2c4b16",
+      "player_count": 24
+    },
+    {
+      "path": "data/player-game-history/observations/401910049-20261129T212708208-dc07df36a08e98af0d8460e5ebaa7a227e34209e7187a782496a8193df8702c9.json",
+      "sha256": "c021d5baa409c15daa6c08734f6d2540616fd9683e149016b5b2924092e31ab4",
+      "game_id": "401910049",
+      "event_at_utc": "2026-11-29T01:00:00.000Z",
+      "retrieved_at_utc": "2026-11-29T21:27:08.208Z",
+      "normalized_sha256": "dc07df36a08e98af0d8460e5ebaa7a227e34209e7187a782496a8193df8702c9",
+      "player_count": 25
+    },
+    {
+      "path": "data/player-game-history/observations/401910050-20261129T212708208-da82a0ab4ef2ffc3f9fdc88ae6f74446daa62e3ee64f5e56ad86e09fb5e7f2df.json",
+      "sha256": "dcb1c38d70aa2d3db85439981b8f2e550aa4a10a95dcd65a9616acb52451a787",
+      "game_id": "401910050",
+      "event_at_utc": "2026-11-29T01:30:00.000Z",
+      "retrieved_at_utc": "2026-11-29T21:27:08.208Z",
+      "normalized_sha256": "da82a0ab4ef2ffc3f9fdc88ae6f74446daa62e3ee64f5e56ad86e09fb5e7f2df",
+      "player_count": 27
     }
   ]
 }
