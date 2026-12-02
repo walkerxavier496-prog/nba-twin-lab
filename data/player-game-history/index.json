@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-player-game-history-index-v1",
-  "generated_at_utc": "2026-12-01T04:10:58.412Z",
+  "generated_at_utc": "2026-12-02T11:58:14.195Z",
   "coverage_start_utc": "2026-10-01T17:54:52.841Z",
   "source": {
     "name": "ESPN public NBA summary (unofficial)",
@@ -9,12 +9,12 @@
     "player_identity": "ESPN athlete ID; name-only matching is never used for trends.",
     "immutability": "Each new game version is written once. A corrected summary creates a new content-versioned observation; previous files are never replaced."
   },
-  "observation_count": 344,
-  "verified_final_game_count": 296,
-  "latest_observation_utc": "2026-12-01T04:10:58.412Z",
-  "attempted_game_count": 38,
-  "appended_observation_count": 10,
-  "unchanged_game_count": 28,
+  "observation_count": 359,
+  "verified_final_game_count": 311,
+  "latest_observation_utc": "2026-12-02T11:58:14.195Z",
+  "attempted_game_count": 50,
+  "appended_observation_count": 15,
+  "unchanged_game_count": 35,
   "unavailable_games": [],
   "observations": [
     {
@@ -3111,6 +3111,141 @@
       "event_at_utc": "2026-11-30T02:00:00.000Z",
       "retrieved_at_utc": "2026-12-01T04:10:58.412Z",
       "normalized_sha256": "bb7bbcfa3a4c3f6f68b6f6d5aad4cee8db33e721541d752aece29be75d72b293",
+      "player_count": 25
+    },
+    {
+      "path": "data/player-game-history/observations/401910061-20261202T115814195-514b1167897841dcd6bb3336d83cbde9bc7e4ef90be03f73c42ef3a67be3d4e7.json",
+      "sha256": "ec3680991616b29eaff708f303f8e7da4909ff32c0f5749bfc1e9bcfa80f6bb6",
+      "game_id": "401910061",
+      "event_at_utc": "2026-12-01T00:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "514b1167897841dcd6bb3336d83cbde9bc7e4ef90be03f73c42ef3a67be3d4e7",
+      "player_count": 26
+    },
+    {
+      "path": "data/player-game-history/observations/401910062-20261202T115814195-dd43a3f6d18bda7000a3ba48ef89769db37b851f9c2dad4769bc159a50776289.json",
+      "sha256": "12089b4cbde06fe65b0973486294e4f6ab4fd09b0f3c5dd3b47f4e68247b300d",
+      "game_id": "401910062",
+      "event_at_utc": "2026-12-01T00:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "dd43a3f6d18bda7000a3ba48ef89769db37b851f9c2dad4769bc159a50776289",
+      "player_count": 24
+    },
+    {
+      "path": "data/player-game-history/observations/401910063-20261202T115814195-99f53ec69c70f33ebce2db4bf54a2753086a61f04e5daee46c0122f246c33022.json",
+      "sha256": "eb0ef52a10fecde9a924e9d8f5de4511a13a8ac49024ed966fec1af12d3f3b9e",
+      "game_id": "401910063",
+      "event_at_utc": "2026-12-01T00:30:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "99f53ec69c70f33ebce2db4bf54a2753086a61f04e5daee46c0122f246c33022",
+      "player_count": 27
+    },
+    {
+      "path": "data/player-game-history/observations/401910064-20261202T115814195-78d115b6e93e2bbd4e22ebed4a3a379b82a7059fd66fa250fdaea8689aeb1b49.json",
+      "sha256": "5b4eba53a381711cfd054d5eb6837271e833994822aacff0ff332aba109b537e",
+      "game_id": "401910064",
+      "event_at_utc": "2026-12-01T00:30:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "78d115b6e93e2bbd4e22ebed4a3a379b82a7059fd66fa250fdaea8689aeb1b49",
+      "player_count": 30
+    },
+    {
+      "path": "data/player-game-history/observations/401910065-20261202T115814195-0c4d140ddc5279adce70178e04fc4da07ef19ec59554d486703d9760bfa584d0.json",
+      "sha256": "de225060f4a64d66cc84b19bc0263e76e293eaae4232d30520f47ca276072f42",
+      "game_id": "401910065",
+      "event_at_utc": "2026-12-01T01:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "0c4d140ddc5279adce70178e04fc4da07ef19ec59554d486703d9760bfa584d0",
+      "player_count": 27
+    },
+    {
+      "path": "data/player-game-history/observations/401910066-20261202T115814195-650a8641cdf33f1f31a691dec7146041088c4007af7b847a097f369eef4b19dd.json",
+      "sha256": "15e3c6a6fa55f49278d0c2bdc8b276797053e4be069c480e62096871fc2b1090",
+      "game_id": "401910066",
+      "event_at_utc": "2026-12-01T01:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "650a8641cdf33f1f31a691dec7146041088c4007af7b847a097f369eef4b19dd",
+      "player_count": 25
+    },
+    {
+      "path": "data/player-game-history/observations/401910067-20261202T115814195-a52042e5fa6562f89f2739a1b2a4491d486125dca2fd7dfaed80fa9fbbb896c5.json",
+      "sha256": "a2612d526396b0a44c0ba0e76cb1eadf662746537f72caa975c643e916e8dd64",
+      "game_id": "401910067",
+      "event_at_utc": "2026-12-01T03:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "a52042e5fa6562f89f2739a1b2a4491d486125dca2fd7dfaed80fa9fbbb896c5",
+      "player_count": 25
+    },
+    {
+      "path": "data/player-game-history/observations/401910068-20261202T115814195-9d6efde2d06e1a3f6b156955a4b529cb1bcb60907a372026179a068a3c4a5fa1.json",
+      "sha256": "b5b3769bae33da9b60904c403dccd1c2d53af3b1c40f2aba237b0db7bafe6c1a",
+      "game_id": "401910068",
+      "event_at_utc": "2026-12-02T00:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "9d6efde2d06e1a3f6b156955a4b529cb1bcb60907a372026179a068a3c4a5fa1",
+      "player_count": 23
+    },
+    {
+      "path": "data/player-game-history/observations/401910069-20261202T115814195-c382d57520778d6f9b45fe73dfb26a71a1cae35d01c18a8147735dd6ea2a2969.json",
+      "sha256": "62d5bfa283453746fc09b292407f8c3024dde0b6b062d6c1fc766714d1783702",
+      "game_id": "401910069",
+      "event_at_utc": "2026-12-02T00:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "c382d57520778d6f9b45fe73dfb26a71a1cae35d01c18a8147735dd6ea2a2969",
+      "player_count": 24
+    },
+    {
+      "path": "data/player-game-history/observations/401910070-20261202T115814195-baec1cbe5727ff63aa73fb0f7273bcaa93faad0af315b74fc7eae96386a7ec06.json",
+      "sha256": "4fca1963f723613dc37dbf21918c95dbfb87cda67f71fc494bbb6fe0f586907e",
+      "game_id": "401910070",
+      "event_at_utc": "2026-12-02T00:30:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "baec1cbe5727ff63aa73fb0f7273bcaa93faad0af315b74fc7eae96386a7ec06",
+      "player_count": 27
+    },
+    {
+      "path": "data/player-game-history/observations/401910071-20261202T115814195-13ccf46399e28457a96c0efe3d3221b06d9aa2785b10278b70d80020668ce7d9.json",
+      "sha256": "379b05e4d883c5ceea6ee94774caa82af95ac57fd4ad0ff03d34dee05b965693",
+      "game_id": "401910071",
+      "event_at_utc": "2026-12-02T01:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "13ccf46399e28457a96c0efe3d3221b06d9aa2785b10278b70d80020668ce7d9",
+      "player_count": 24
+    },
+    {
+      "path": "data/player-game-history/observations/401910072-20261202T115814195-3c568ac016659dab4365204f2e6f5d0763d65af76c19e7a42fc0353de634012e.json",
+      "sha256": "587b6f632bff490396e9f6890bea1d1f75b43bf37df68d5cad106069586ea6eb",
+      "game_id": "401910072",
+      "event_at_utc": "2026-12-02T01:30:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "3c568ac016659dab4365204f2e6f5d0763d65af76c19e7a42fc0353de634012e",
+      "player_count": 26
+    },
+    {
+      "path": "data/player-game-history/observations/401910073-20261202T115814195-cd7cfa9c033c207fabd20714f72faaec231c704e127451270581c0d5a058d3ac.json",
+      "sha256": "0a92f3dc7787ea869a6f6344d733da074be7baab548c285f954dec9ff3184e4e",
+      "game_id": "401910073",
+      "event_at_utc": "2026-12-02T02:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "cd7cfa9c033c207fabd20714f72faaec231c704e127451270581c0d5a058d3ac",
+      "player_count": 26
+    },
+    {
+      "path": "data/player-game-history/observations/401910074-20261202T115814195-e87be4af6a35dd625cf60226dee2d52659bbfe4b54550d638d8918a88cc0dcfe.json",
+      "sha256": "20fe52274bf114a1e52af71cd7c58c8b34f543d8fa99e50e0569aa9c8176bbe4",
+      "game_id": "401910074",
+      "event_at_utc": "2026-12-02T04:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "e87be4af6a35dd625cf60226dee2d52659bbfe4b54550d638d8918a88cc0dcfe",
+      "player_count": 24
+    },
+    {
+      "path": "data/player-game-history/observations/401910075-20261202T115814195-c054d4de926e48818d662fad60d00c59f6632565cd4260c7975dd2bc9d43b033.json",
+      "sha256": "36a624034614b4e475eaaf8a87daf8a0c191874f7663816f1aa17d6e7818897c",
+      "game_id": "401910075",
+      "event_at_utc": "2026-12-02T03:00:00.000Z",
+      "retrieved_at_utc": "2026-12-02T11:58:14.195Z",
+      "normalized_sha256": "c054d4de926e48818d662fad60d00c59f6632565cd4260c7975dd2bc9d43b033",
       "player_count": 25
     }
   ]
