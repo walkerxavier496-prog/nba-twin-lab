@@ -1,0 +1,3963 @@
+{
+  "schema": "nba-twin-lab-daily-forecast-v2",
+  "locked_at_utc": "2026-12-03T20:33:39.783Z",
+  "locked_at_melbourne": "Friday 4 December 2026 at 7:33:39 am AEDT",
+  "immutable_intent": "Forecast fields are append-only and must never be edited after publication. Results belong in a separate review artifact.",
+  "scope": {
+    "melbourne_date": "2026-12-04",
+    "timezone": "Australia/Melbourne",
+    "games": 3,
+    "player_projections": 71,
+    "first_tip_utc": "2026-12-04T00:30:00.000Z",
+    "last_tip_utc": "2026-12-04T03:00:00.000Z"
+  },
+  "model_policy": {
+    "production": "production_elo_v7",
+    "research_comparisons": [
+      "m1_elo",
+      "m2_science",
+      "m3_player_roster",
+      "m4_monte_carlo",
+      "m5_regularized_ml",
+      "m6_ensemble",
+      "v9_conditional_player_stats"
+    ],
+    "promotion": "No automatic promotion. Research must beat the production model prospectively on probability and error metrics before a reviewed code change."
+  },
+  "source_provenance": {
+    "schedule_results": {
+      "name": "ESPN public scoreboard (unofficial)",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+      "built_at_utc": "2026-12-03T13:52:52.000Z",
+      "status": "undocumented; may change or block automated requests"
+    },
+    "team_context": {
+      "name": "Basketball Reference dataset mirror",
+      "url": "https://github.com/sumitrodatta/bball-reference-datasets",
+      "built_at_utc": "2026-10-30T14:05:33+00:00"
+    },
+    "v9_player_rotation": {
+      "name": "NBA Stats-derived pregame player logs via repository V9 builder",
+      "built_at_utc": "2026-12-03T18:48:19.000Z",
+      "strict_no_future_data": true
+    },
+    "roster_research": {
+      "generated_at_utc": "2026-10-30T16:20:19.733Z",
+      "status": "research_only_not_promoted"
+    },
+    "five_model_challenge": {
+      "generated_at_utc": "2026-10-31T04:58:06.935Z",
+      "version": "1.0.0",
+      "schema": "nba-twin-lab-five-model-challenge-v1",
+      "status": "research_only_not_promoted",
+      "strict_no_future_data": true
+    },
+    "injuries": {
+      "name": "Availability source for V18 audit",
+      "status": "unavailable",
+      "source_url": null,
+      "published_at_utc": null,
+      "effect": "V18 checks current-roster and injury provenance; Elo/V9 model outputs are not recomputed from this audit"
+    }
+  },
+  "review_protocol": {
+    "game_metrics": [
+      "winner_accuracy",
+      "brier",
+      "log_loss",
+      "score_mae_per_team"
+    ],
+    "player_metrics": [
+      "pts_mae",
+      "reb_mae",
+      "ast_mae",
+      "three_pm_mae"
+    ],
+    "played_rule": "Score only provider-listed players with minutes > 0; DNP and absent rows are excluded, never zero-filled."
+  },
+  "forecasts": [
+    {
+      "game_id": "401910086",
+      "tip_utc": "2026-12-04T00:30:00.000Z",
+      "tip_melbourne": "Friday 4 December 2026 at 11:30:00 am AEDT",
+      "away": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "abbr": "WSH"
+      },
+      "home": {
+        "id": "14",
+        "name": "Miami Heat",
+        "abbr": "MIA"
+      },
+      "primary_forecast": {
+        "model_id": "production_elo_v7",
+        "model": "production Elo baseline",
+        "version_status": "production",
+        "winner": "MIA",
+        "winner_probability": 0.8918805135741628,
+        "home_win_probability": 0.8918805135741628,
+        "away_win_probability": 0.10811948642583724,
+        "projected_score": {
+          "away": 109.9450272856044,
+          "home": 122.16372996765841
+        }
+      },
+      "diagnostics": {
+        "monte_carlo": {
+          "model_id": "possession_monte_carlo_v5",
+          "version_status": "diagnostic_not_promoted",
+          "simulations": 20000,
+          "seed": "daily-audit-v2|401910086|2026-12-04T00:30Z|20000",
+          "home_win_probability": 0.7242,
+          "away_win_probability": 0.27580000000000005,
+          "projected_score": {
+            "away": 111.89085,
+            "home": 121.6897
+          }
+        },
+        "roster_aware_beta": {
+          "model_id": "roster_beta_v1",
+          "version_status": "research_only_not_promoted",
+          "home_win_probability": 0.8181738951190385,
+          "away_win_probability": 0.18182610488096151,
+          "source_built_at": "2026-12-03T18:48:19+00:00",
+          "uncertainty": 0.14138849043334684
+        }
+      },
+      "challenge_predictions": {
+        "m1_elo": {
+          "model_id": "m1_elo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8918805135741628,
+          "away_win_probability": 0.10811948642583724,
+          "projected_score": {
+            "home": 122.16372996765841,
+            "away": 109.9450272856044
+          }
+        },
+        "m2_science": {
+          "model_id": "m2_science",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8212290803933839,
+          "away_win_probability": 0.17877091960661606,
+          "projected_score": null
+        },
+        "m3_player_roster": {
+          "model_id": "m3_player_roster",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8236021810680887,
+          "away_win_probability": 0.1763978189319113,
+          "projected_score": null,
+          "availability": "inferred_unless_official_sidecar",
+          "roster_uncertainty": 0.14138849043334684
+        },
+        "m4_monte_carlo": {
+          "model_id": "m4_monte_carlo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.76195,
+          "away_win_probability": 0.23804999999999998,
+          "projected_score": {
+            "home": 122.53475,
+            "away": 110.69565
+          },
+          "simulations": 20000,
+          "seed": "five-model-live-v1|401910086|2026-12-04T00:30Z|20000"
+        },
+        "m5_regularized_ml": {
+          "model_id": "m5_regularized_ml",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8272208130751177,
+          "away_win_probability": 0.17277918692488226,
+          "projected_score": null
+        },
+        "m6_ensemble": {
+          "model_id": "m6_ensemble",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8326011935229134,
+          "away_win_probability": 0.1673988064770866,
+          "projected_score": null,
+          "weights": {
+            "m1_elo": 0.1,
+            "m2_science": 0,
+            "m3_player_roster": 0.3,
+            "m4_monte_carlo": 0,
+            "m5_regularized_ml": 0.6
+          },
+          "weights_training_seasons": [
+            2023,
+            2024,
+            2025,
+            2026
+          ]
+        }
+      },
+      "research_score_machine": {
+        "model_id": "joint_score_margin_v1",
+        "version_status": "research_only_not_promoted",
+        "available": true,
+        "home_win_probability": 0.830898999062749,
+        "away_win_probability": 0.169101000937251,
+        "projected_score": {
+          "home": 123.07470545759782,
+          "away": 110.33860889009543
+        },
+        "display_score": {
+          "home": 123,
+          "away": 110
+        },
+        "projected_home_margin": 12.736096567502386,
+        "margin_range_80": [
+          -4.755966660470117,
+          30.0095961463365
+        ],
+        "explanation": {
+          "baseline_offense_home": 115.58238588235294,
+          "baseline_offense_away": 109.43317400000001,
+          "baseline_defense_home": 113.54728352941177,
+          "baseline_defense_away": 117.68815000000001,
+          "pace": 101.79501964705884,
+          "home_current_games": 20,
+          "away_current_games": 21,
+          "drivers": [
+            {
+              "feature": "recent_net_gap",
+              "label": "Recent efficiency trend",
+              "margin_points": 3.676702145316942,
+              "direction": "home"
+            },
+            {
+              "feature": "net_gap",
+              "label": "Current/prior adjusted net efficiency",
+              "margin_points": 3.629472716159215,
+              "direction": "home"
+            },
+            {
+              "feature": "defense_gap",
+              "label": "Defensive rating difference",
+              "margin_points": 1.3705521859963288,
+              "direction": "home"
+            },
+            {
+              "feature": "offense_gap",
+              "label": "Offensive rating difference",
+              "margin_points": 1.0879720710626384,
+              "direction": "home"
+            },
+            {
+              "feature": "home_attack",
+              "label": "Home offence vs opposing defence",
+              "margin_points": 0.30260921560034465,
+              "direction": "home"
+            }
+          ],
+          "attribution_note": "Linear model contributions explain the fitted margin numerically. Correlated inputs mean they are not causal impact estimates. Historical player availability was inferred, not officially verified.",
+          "intercept_margin_points": 1.8941958444654483,
+          "impact_by_feature": {
+            "net_gap": {
+              "margin_points": 3.629472716159215,
+              "total_points": -0.23538749637318174
+            },
+            "offense_gap": {
+              "margin_points": 1.0879720710626384,
+              "total_points": 0.5336761791414566
+            },
+            "defense_gap": {
+              "margin_points": 1.3705521859963288,
+              "total_points": -0.49577770106217367
+            },
+            "pace": {
+              "margin_points": 0.27074804791366264,
+              "total_points": 5.1596877144349085
+            },
+            "home_attack": {
+              "margin_points": 0.30260921560034465,
+              "total_points": 2.297597538793426
+            },
+            "away_attack": {
+              "margin_points": 0.1405827395488502,
+              "total_points": -0.971488509331499
+            },
+            "recent_net_gap": {
+              "margin_points": 3.676702145316942,
+              "total_points": 0.3345776155806466
+            },
+            "player_gap": {
+              "margin_points": -0.17200080562761583,
+              "total_points": -0.0060582327251777965
+            },
+            "continuity_gap": {
+              "margin_points": -0.06718323667876135,
+              "total_points": 0.011570366874165194
+            },
+            "rest_gap": {
+              "margin_points": 0,
+              "total_points": 0
+            },
+            "three_rate_gap": {
+              "margin_points": 0.01387897331649339,
+              "total_points": 0.01554707234772296
+            },
+            "efg_gap": {
+              "margin_points": 0.23224427406146203,
+              "total_points": -0.22901970615050293
+            },
+            "turnover_gap": {
+              "margin_points": 0.1078599876356666,
+              "total_points": -0.0109825119455247
+            },
+            "rebound_gap": {
+              "margin_points": 0.2037168297847962,
+              "total_points": -0.285140724000139
+            },
+            "free_throw_gap": {
+              "margin_points": 0.04474557894691037,
+              "total_points": -0.02066850824497752
+            }
+          }
+        },
+        "training_games": 6150,
+        "training_source_sha256": "3859ddd8eb30b824792c67b988bdcdca47f13623dba134e2baec022667972189",
+        "trained_on_seasons_before": 2027,
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "official_game_day_availability_used": false,
+        "validation_status": "historical_walk_forward_only_prospective_unproven"
+      },
+      "v18_roster_integrity": {
+        "schema": "nba-twin-lab-roster-integrity-result-v18",
+        "game_id": "401910086",
+        "source_checks_passed": false,
+        "usable_for_new_validated_forecast": false,
+        "reason": "No V18 roster-first probability model has yet passed prospective validation",
+        "issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "blocking_issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "injury_report_utc": null,
+        "home": {
+          "team": "MIA",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1630558",
+              "name": "Davion Mitchell",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 36.32494,
+              "inferred_minutes": 33.63034,
+              "min_minutes": 0,
+              "max_minutes": 36.32494,
+              "expected_minutes": 33.63034,
+              "impact_proxy": 4.72239,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628389",
+              "name": "Bam Adebayo",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.92116,
+              "inferred_minutes": 32.3307,
+              "min_minutes": 0,
+              "max_minutes": 34.92116,
+              "expected_minutes": 32.3307,
+              "impact_proxy": 4.27394,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203507",
+              "name": "Giannis Antetokounmpo",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 32.1232,
+              "inferred_minutes": 29.74029,
+              "min_minutes": 0,
+              "max_minutes": 32.1232,
+              "expected_minutes": 29.74029,
+              "impact_proxy": 7.55566,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641796",
+              "name": "Pelle Larsson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 28.19232,
+              "inferred_minutes": 26.101,
+              "min_minutes": 0,
+              "max_minutes": 28.19232,
+              "expected_minutes": 26.101,
+              "impact_proxy": 4.00644,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "202691",
+              "name": "Klay Thompson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 26.2457,
+              "inferred_minutes": 24.29878,
+              "min_minutes": 0,
+              "max_minutes": 26.2457,
+              "expected_minutes": 24.29878,
+              "impact_proxy": 4.91156,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203952",
+              "name": "Andrew Wiggins",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 24.15776,
+              "inferred_minutes": 22.36573,
+              "min_minutes": 0,
+              "max_minutes": 24.15776,
+              "expected_minutes": 22.36573,
+              "impact_proxy": -1.41005,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1643553",
+              "name": "Ryan Conwell",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 23.75395,
+              "inferred_minutes": 21.99187,
+              "min_minutes": 0,
+              "max_minutes": 23.75395,
+              "expected_minutes": 21.99187,
+              "impact_proxy": -1.0908,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1626171",
+              "name": "Bobby Portis Jr.",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 17.59208,
+              "inferred_minutes": 16.28709,
+              "min_minutes": 0,
+              "max_minutes": 17.59208,
+              "expected_minutes": 16.28709,
+              "impact_proxy": -1.08185,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642066",
+              "name": "Myron Gardner",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 12.14019,
+              "inferred_minutes": 11.23962,
+              "min_minutes": 0,
+              "max_minutes": 12.14019,
+              "expected_minutes": 11.23962,
+              "impact_proxy": -1.21057,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1631107",
+              "name": "Nikola Jović",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 11.30385,
+              "inferred_minutes": 10.46533,
+              "min_minutes": 0,
+              "max_minutes": 11.30385,
+              "expected_minutes": 10.46533,
+              "impact_proxy": -4.14207,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203501",
+              "name": "Tim Hardaway Jr.",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 10.4195,
+              "inferred_minutes": 6.76255,
+              "min_minutes": 0,
+              "max_minutes": 10.4195,
+              "expected_minutes": 6.76255,
+              "impact_proxy": -6.50814,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629639",
+              "name": "Tyler Herro",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.34449,
+              "inferred_minutes": 4.7867,
+              "min_minutes": 0,
+              "max_minutes": 31.34449,
+              "expected_minutes": 4.7867,
+              "impact_proxy": -0.34372,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "1630558",
+              "name": "Davion Mitchell",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 36.32494,
+              "inferred_minutes": 33.63034,
+              "min_minutes": 0,
+              "max_minutes": 36.32494,
+              "expected_minutes": 33.63034,
+              "impact_proxy": 4.72239,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628389",
+              "name": "Bam Adebayo",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.92116,
+              "inferred_minutes": 32.3307,
+              "min_minutes": 0,
+              "max_minutes": 34.92116,
+              "expected_minutes": 32.3307,
+              "impact_proxy": 4.27394,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203507",
+              "name": "Giannis Antetokounmpo",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 32.1232,
+              "inferred_minutes": 29.74029,
+              "min_minutes": 0,
+              "max_minutes": 32.1232,
+              "expected_minutes": 29.74029,
+              "impact_proxy": 7.55566,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629639",
+              "name": "Tyler Herro",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.34449,
+              "inferred_minutes": 4.7867,
+              "min_minutes": 0,
+              "max_minutes": 31.34449,
+              "expected_minutes": 4.7867,
+              "impact_proxy": -0.34372,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641796",
+              "name": "Pelle Larsson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 28.19232,
+              "inferred_minutes": 26.101,
+              "min_minutes": 0,
+              "max_minutes": 28.19232,
+              "expected_minutes": 26.101,
+              "impact_proxy": 4.00644,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 288.51914000000005
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        },
+        "away": {
+          "team": "WAS",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1643407",
+              "name": "AJ Dybantsa",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.73658,
+              "inferred_minutes": 33.92047,
+              "min_minutes": 0,
+              "max_minutes": 35.73658,
+              "expected_minutes": 33.92047,
+              "impact_proxy": -3.89873,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203076",
+              "name": "Anthony Davis",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.367,
+              "inferred_minutes": 33.56968,
+              "min_minutes": 0,
+              "max_minutes": 35.367,
+              "expected_minutes": 33.56968,
+              "impact_proxy": 0.08826,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642273",
+              "name": "Kyshawn George",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.36997,
+              "inferred_minutes": 32.62331,
+              "min_minutes": 0,
+              "max_minutes": 34.36997,
+              "expected_minutes": 32.62331,
+              "impact_proxy": -1.35169,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629027",
+              "name": "Trae Young",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 32.42484,
+              "inferred_minutes": 30.77704,
+              "min_minutes": 0,
+              "max_minutes": 32.42484,
+              "expected_minutes": 30.77704,
+              "impact_proxy": -0.6133,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642259",
+              "name": "Alex Sarr",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 25.54797,
+              "inferred_minutes": 24.24964,
+              "min_minutes": 0,
+              "max_minutes": 25.54797,
+              "expected_minutes": 24.24964,
+              "impact_proxy": -0.26198,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641731",
+              "name": "Bilal Coulibaly",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 24.25405,
+              "inferred_minutes": 23.02148,
+              "min_minutes": 0,
+              "max_minutes": 24.25405,
+              "expected_minutes": 23.02148,
+              "impact_proxy": -4.22913,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203114",
+              "name": "Khris Middleton",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 16.63876,
+              "inferred_minutes": 15.79319,
+              "min_minutes": 0,
+              "max_minutes": 16.63876,
+              "expected_minutes": 15.79319,
+              "impact_proxy": -2.08705,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642848",
+              "name": "Tre Johnson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 14.99755,
+              "inferred_minutes": 14.23539,
+              "min_minutes": 0,
+              "max_minutes": 14.99755,
+              "expected_minutes": 14.23539,
+              "impact_proxy": -4.85386,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629028",
+              "name": "Deandre Ayton",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 10.36722,
+              "inferred_minutes": 9.84037,
+              "min_minutes": 0,
+              "max_minutes": 10.36722,
+              "expected_minutes": 9.84037,
+              "impact_proxy": -3.7754,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642860",
+              "name": "Will Riley",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 10.27589,
+              "inferred_minutes": 9.75368,
+              "min_minutes": 0,
+              "max_minutes": 10.27589,
+              "expected_minutes": 9.75368,
+              "impact_proxy": -2.79819,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642267",
+              "name": "Bub Carrington",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 10.43857,
+              "inferred_minutes": 6.94588,
+              "min_minutes": 0,
+              "max_minutes": 10.43857,
+              "expected_minutes": 6.94588,
+              "impact_proxy": -5.66745,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630264",
+              "name": "Anthony Gill",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 5.55203,
+              "inferred_minutes": 5.26988,
+              "min_minutes": 0,
+              "max_minutes": 5.55203,
+              "expected_minutes": 5.26988,
+              "impact_proxy": -3.01892,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "1643407",
+              "name": "AJ Dybantsa",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.73658,
+              "inferred_minutes": 33.92047,
+              "min_minutes": 0,
+              "max_minutes": 35.73658,
+              "expected_minutes": 33.92047,
+              "impact_proxy": -3.89873,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203076",
+              "name": "Anthony Davis",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.367,
+              "inferred_minutes": 33.56968,
+              "min_minutes": 0,
+              "max_minutes": 35.367,
+              "expected_minutes": 33.56968,
+              "impact_proxy": 0.08826,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642273",
+              "name": "Kyshawn George",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.36997,
+              "inferred_minutes": 32.62331,
+              "min_minutes": 0,
+              "max_minutes": 34.36997,
+              "expected_minutes": 32.62331,
+              "impact_proxy": -1.35169,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629027",
+              "name": "Trae Young",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 32.42484,
+              "inferred_minutes": 30.77704,
+              "min_minutes": 0,
+              "max_minutes": 32.42484,
+              "expected_minutes": 30.77704,
+              "impact_proxy": -0.6133,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642259",
+              "name": "Alex Sarr",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 25.54797,
+              "inferred_minutes": 24.24964,
+              "min_minutes": 0,
+              "max_minutes": 25.54797,
+              "expected_minutes": 24.24964,
+              "impact_proxy": -0.26198,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 255.97043
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        }
+      },
+      "v18_roster_strength": {
+        "available": false,
+        "reason": "Official roster/injury provenance not verified",
+        "validated_probability": false
+      },
+      "v9_player_projections": [
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1643407",
+          "name": "AJ Dybantsa",
+          "expected_minutes_if_play": 35.73658,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 18.142455598313116,
+            "reb": 7.8042371378904205,
+            "ast": 4.157347402035476,
+            "three_pm": 1.4057540570186373
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "203076",
+          "name": "Anthony Davis",
+          "expected_minutes_if_play": 35.367,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 27.194381821926374,
+            "reb": 10.609369835527714,
+            "ast": 2.7319518085959724,
+            "three_pm": 0.742367226606516
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1642273",
+          "name": "Kyshawn George",
+          "expected_minutes_if_play": 34.36997,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 17.34595876026434,
+            "reb": 4.88888349333172,
+            "ast": 4.093391164615682,
+            "three_pm": 2.356954059490823
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1629027",
+          "name": "Trae Young",
+          "expected_minutes_if_play": 32.42484,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 17.469008246421765,
+            "reb": 2.104140003769173,
+            "ast": 8.805803940289568,
+            "three_pm": 3.00263925831377
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1642259",
+          "name": "Alex Sarr",
+          "expected_minutes_if_play": 25.54797,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 10.346566326582476,
+            "reb": 4.980513685616095,
+            "ast": 0.9118259965914699,
+            "three_pm": 1.571737164180146
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1641731",
+          "name": "Bilal Coulibaly",
+          "expected_minutes_if_play": 24.25405,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 7.927131699264361,
+            "reb": 4.31389368048449,
+            "ast": 0.8235704304205557,
+            "three_pm": 1.5028806463261357
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "203114",
+          "name": "Khris Middleton",
+          "expected_minutes_if_play": 16.63876,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 4.534767157533381,
+            "reb": 1.786753386696829,
+            "ast": 1.3112241111577247,
+            "three_pm": 1.084103690784974
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1642848",
+          "name": "Tre Johnson",
+          "expected_minutes_if_play": 14.99755,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 5.36541333530109,
+            "reb": 1.790461433953237,
+            "ast": 0.7992104796434436,
+            "three_pm": 0.9443092988512855
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1629028",
+          "name": "Deandre Ayton",
+          "expected_minutes_if_play": 10.36722,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 2.067987479607055,
+            "reb": 2.853913221217507,
+            "ast": 0.22366496489130241,
+            "three_pm": 0
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1642860",
+          "name": "Will Riley",
+          "expected_minutes_if_play": 10.27589,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 4.022972442886043,
+            "reb": 1.6835645947902982,
+            "ast": 0.3527393618957017,
+            "three_pm": 0.4157357505706473
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1642267",
+          "name": "Bub Carrington",
+          "expected_minutes_if_play": 10.43857,
+          "play_probability_inferred": 0.68,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed last game · inferred uncertain",
+            "last_observed_game": "2026-11-28",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 2.1442201578998668,
+            "reb": 1.0388291410411998,
+            "ast": 0.8952559761541145,
+            "three_pm": 0.5945000015451161
+          }
+        },
+        {
+          "side": "away",
+          "team": "WAS",
+          "player_id": "1630264",
+          "name": "Anthony Gill",
+          "expected_minutes_if_play": 5.55203,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-11-30",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 2.6523586041453906,
+            "reb": 0.8173263617435522,
+            "ast": 0.0314123131339865,
+            "three_pm": 0.08601255120927213
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1630558",
+          "name": "Davion Mitchell",
+          "expected_minutes_if_play": 36.32494,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 17.258687702949075,
+            "reb": 2.617631203791136,
+            "ast": 8.600453108304453,
+            "three_pm": 2.302682802994663
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1628389",
+          "name": "Bam Adebayo",
+          "expected_minutes_if_play": 34.92116,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 18.89236212733394,
+            "reb": 8.315764222915448,
+            "ast": 3.783963784903976,
+            "three_pm": 0.960613409142475
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "203507",
+          "name": "Giannis Antetokounmpo",
+          "expected_minutes_if_play": 32.1232,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 30.474830670819916,
+            "reb": 12.864837429780708,
+            "ast": 4.823388532507119,
+            "three_pm": 0.5543222513358242
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1641796",
+          "name": "Pelle Larsson",
+          "expected_minutes_if_play": 28.19232,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 12.172077456580569,
+            "reb": 2.767315335944139,
+            "ast": 3.210596944872055,
+            "three_pm": 1.6492673201429209
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "202691",
+          "name": "Klay Thompson",
+          "expected_minutes_if_play": 26.2457,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 16.501717425252856,
+            "reb": 2.210746139892091,
+            "ast": 2.8302396864332704,
+            "three_pm": 3.9746571327367763
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "203952",
+          "name": "Andrew Wiggins",
+          "expected_minutes_if_play": 24.15776,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.804770571611474,
+            "reb": 2.723395980411612,
+            "ast": 1.5621017026492463,
+            "three_pm": 0.9876163394766498
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1643553",
+          "name": "Ryan Conwell",
+          "expected_minutes_if_play": 23.75395,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.585078666419681,
+            "reb": 2.7817175586846905,
+            "ast": 1.8142643310448128,
+            "three_pm": 1.5682288338357764
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1626171",
+          "name": "Bobby Portis Jr.",
+          "expected_minutes_if_play": 17.59208,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 7.434519038600132,
+            "reb": 5.075303700030854,
+            "ast": 0.6863277788052365,
+            "three_pm": 1.0293283440324463
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1642066",
+          "name": "Myron Gardner",
+          "expected_minutes_if_play": 12.14019,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 3.508345861960012,
+            "reb": 2.2176849427382264,
+            "ast": 0.3850689134384428,
+            "three_pm": 0.5572719849280472
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1631107",
+          "name": "Nikola Jović",
+          "expected_minutes_if_play": 11.30385,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 3.6949593349693077,
+            "reb": 2.714447795286211,
+            "ast": 1.2178143408885163,
+            "three_pm": 0.4842116371287272
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "203501",
+          "name": "Tim Hardaway Jr.",
+          "expected_minutes_if_play": 10.4195,
+          "play_probability_inferred": 0.68,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed last game · inferred uncertain",
+            "last_observed_game": "2026-11-29",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 2.6261635581999694,
+            "reb": 0.5151937382819411,
+            "ast": 0.5640722096859572,
+            "three_pm": 0.5215287366008091
+          }
+        },
+        {
+          "side": "home",
+          "team": "MIA",
+          "player_id": "1629639",
+          "name": "Tyler Herro",
+          "expected_minutes_if_play": 31.34449,
+          "play_probability_inferred": 0.16,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 20+ games · inferred out of rotation",
+            "last_observed_game": null,
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 16.66850269303053,
+            "reb": 5.525791369546482,
+            "ast": 5.521099511416571,
+            "three_pm": 2.3587277412468985
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401910087",
+      "tip_utc": "2026-12-04T01:00:00.000Z",
+      "tip_melbourne": "Friday 4 December 2026 at 12:00:00 pm AEDT",
+      "away": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "abbr": "CLE"
+      },
+      "home": {
+        "id": "4",
+        "name": "Chicago Bulls",
+        "abbr": "CHI"
+      },
+      "primary_forecast": {
+        "model_id": "production_elo_v7",
+        "model": "production Elo baseline",
+        "version_status": "production",
+        "winner": "CHI",
+        "winner_probability": 0.5433026577838159,
+        "home_win_probability": 0.5433026577838159,
+        "away_win_probability": 0.4566973422161841,
+        "projected_score": {
+          "away": 117.01818341218615,
+          "home": 118.02369468364873
+        }
+      },
+      "diagnostics": {
+        "monte_carlo": {
+          "model_id": "possession_monte_carlo_v5",
+          "version_status": "diagnostic_not_promoted",
+          "simulations": 20000,
+          "seed": "daily-audit-v2|401910087|2026-12-04T01:00Z|20000",
+          "home_win_probability": 0.473,
+          "away_win_probability": 0.527,
+          "projected_score": {
+            "away": 118.3064,
+            "home": 117.255
+          }
+        },
+        "roster_aware_beta": {
+          "model_id": "roster_beta_v1",
+          "version_status": "research_only_not_promoted",
+          "home_win_probability": 0.5243775500268516,
+          "away_win_probability": 0.4756224499731484,
+          "source_built_at": "2026-12-03T18:48:19+00:00",
+          "uncertainty": 0.1463890769522151
+        }
+      },
+      "challenge_predictions": {
+        "m1_elo": {
+          "model_id": "m1_elo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.5433026577838159,
+          "away_win_probability": 0.4566973422161841,
+          "projected_score": {
+            "home": 118.02369468364873,
+            "away": 117.01818341218615
+          }
+        },
+        "m2_science": {
+          "model_id": "m2_science",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.48558067454562287,
+          "away_win_probability": 0.5144193254543772,
+          "projected_score": null
+        },
+        "m3_player_roster": {
+          "model_id": "m3_player_roster",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.5312832917537279,
+          "away_win_probability": 0.4687167082462721,
+          "projected_score": null,
+          "availability": "inferred_unless_official_sidecar",
+          "roster_uncertainty": 0.1463890769522151
+        },
+        "m4_monte_carlo": {
+          "model_id": "m4_monte_carlo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.5955,
+          "away_win_probability": 0.40449999999999997,
+          "projected_score": {
+            "home": 119.7237,
+            "away": 115.75855
+          },
+          "simulations": 20000,
+          "seed": "five-model-live-v1|401910087|2026-12-04T01:00Z|20000"
+        },
+        "m5_regularized_ml": {
+          "model_id": "m5_regularized_ml",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.49902241456472807,
+          "away_win_probability": 0.5009775854352719,
+          "projected_score": null
+        },
+        "m6_ensemble": {
+          "model_id": "m6_ensemble",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.5131287020433368,
+          "away_win_probability": 0.4868712979566632,
+          "projected_score": null,
+          "weights": {
+            "m1_elo": 0.1,
+            "m2_science": 0,
+            "m3_player_roster": 0.3,
+            "m4_monte_carlo": 0,
+            "m5_regularized_ml": 0.6
+          },
+          "weights_training_seasons": [
+            2023,
+            2024,
+            2025,
+            2026
+          ]
+        }
+      },
+      "research_score_machine": {
+        "model_id": "joint_score_margin_v1",
+        "version_status": "research_only_not_promoted",
+        "available": true,
+        "home_win_probability": 0.5182987343639239,
+        "away_win_probability": 0.48170126563607607,
+        "projected_score": {
+          "home": 118.25151821690946,
+          "away": 117.66569707910966
+        },
+        "display_score": {
+          "home": 119,
+          "away": 118
+        },
+        "projected_home_margin": 0.5858211377997975,
+        "margin_range_80": [
+          -16.90624209017271,
+          17.859320716633906
+        ],
+        "explanation": {
+          "baseline_offense_home": 112.15755999999999,
+          "baseline_offense_away": 116.509608,
+          "baseline_defense_home": 116.61540058823527,
+          "baseline_defense_away": 115.65702000000002,
+          "pace": 101.88298817647059,
+          "home_current_games": 20,
+          "away_current_games": 21,
+          "drivers": [
+            {
+              "feature": "recent_net_gap",
+              "label": "Recent efficiency trend",
+              "margin_points": 2.6068167242742377,
+              "direction": "home"
+            },
+            {
+              "feature": "net_gap",
+              "label": "Current/prior adjusted net efficiency",
+              "margin_points": -1.8730718086906297,
+              "direction": "away"
+            },
+            {
+              "feature": "player_gap",
+              "label": "Pregame inferred player-impact difference",
+              "margin_points": -0.8205440864064618,
+              "direction": "away"
+            },
+            {
+              "feature": "offense_gap",
+              "label": "Offensive rating difference",
+              "margin_points": -0.770002199714781,
+              "direction": "away"
+            },
+            {
+              "feature": "away_attack",
+              "label": "Away offence vs opposing defence",
+              "margin_points": -0.33172350990250393,
+              "direction": "away"
+            }
+          ],
+          "attribution_note": "Linear model contributions explain the fitted margin numerically. Correlated inputs mean they are not causal impact estimates. Historical player availability was inferred, not officially verified.",
+          "intercept_margin_points": 1.8941958444654483,
+          "impact_by_feature": {
+            "net_gap": {
+              "margin_points": -1.8730718086906297,
+              "total_points": 0.1214770623875751
+            },
+            "offense_gap": {
+              "margin_points": -0.770002199714781,
+              "total_points": -0.37770439407781664
+            },
+            "defense_gap": {
+              "margin_points": -0.3172067052999388,
+              "total_points": 0.11474500038886612
+            },
+            "pace": {
+              "margin_points": 0.28401659773432497,
+              "total_points": 5.4125485347643325
+            },
+            "home_attack": {
+              "margin_points": 0.07552519364863787,
+              "total_points": 0.5734342845433477
+            },
+            "away_attack": {
+              "margin_points": -0.33172350990250393,
+              "total_points": 2.2923552292378986
+            },
+            "recent_net_gap": {
+              "margin_points": 2.6068167242742377,
+              "total_points": 0.23721870562028943
+            },
+            "player_gap": {
+              "margin_points": -0.8205440864064618,
+              "total_points": -0.0289013008897245
+            },
+            "continuity_gap": {
+              "margin_points": 0.24375815643769466,
+              "total_points": -0.041980283147713904
+            },
+            "rest_gap": {
+              "margin_points": 0,
+              "total_points": 0
+            },
+            "three_rate_gap": {
+              "margin_points": 0.0021931126425153522,
+              "total_points": 0.002456700516843904
+            },
+            "efg_gap": {
+              "margin_points": -0.1688703183866517,
+              "total_points": 0.1665256586012443
+            },
+            "turnover_gap": {
+              "margin_points": -0.15323471191566698,
+              "total_points": 0.0156026538753872
+            },
+            "rebound_gap": {
+              "margin_points": -0.07946150561106324,
+              "total_points": 0.11122159746946284
+            },
+            "free_throw_gap": {
+              "margin_points": -0.006569645475375567,
+              "total_points": 0.003034596375107466
+            }
+          }
+        },
+        "training_games": 6150,
+        "training_source_sha256": "3859ddd8eb30b824792c67b988bdcdca47f13623dba134e2baec022667972189",
+        "trained_on_seasons_before": 2027,
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "official_game_day_availability_used": false,
+        "validation_status": "historical_walk_forward_only_prospective_unproven"
+      },
+      "v18_roster_integrity": {
+        "schema": "nba-twin-lab-roster-integrity-result-v18",
+        "game_id": "401910087",
+        "source_checks_passed": false,
+        "usable_for_new_validated_forecast": false,
+        "reason": "No V18 roster-first probability model has yet passed prospective validation",
+        "issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "blocking_issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "injury_report_utc": null,
+        "home": {
+          "team": "CHI",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1641824",
+              "name": "Matas Buzelis",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.89975,
+              "inferred_minutes": 30.75145,
+              "min_minutes": 0,
+              "max_minutes": 31.89975,
+              "expected_minutes": 30.75145,
+              "impact_proxy": 1.90632,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630581",
+              "name": "Josh Giddey",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 29.831,
+              "inferred_minutes": 28.75716,
+              "min_minutes": 0,
+              "max_minutes": 29.831,
+              "expected_minutes": 28.75716,
+              "impact_proxy": -2.99601,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630171",
+              "name": "Isaac Okoro",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 29.57683,
+              "inferred_minutes": 28.51214,
+              "min_minutes": 0,
+              "max_minutes": 29.57683,
+              "expected_minutes": 28.51214,
+              "impact_proxy": -3.93383,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630188",
+              "name": "Jalen Smith",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 28.12929,
+              "inferred_minutes": 27.11671,
+              "min_minutes": 0,
+              "max_minutes": 28.12929,
+              "expected_minutes": 27.11671,
+              "impact_proxy": 1.97894,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1627741",
+              "name": "Buddy Hield",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 25.33532,
+              "inferred_minutes": 24.42332,
+              "min_minutes": 0,
+              "max_minutes": 25.33532,
+              "expected_minutes": 24.42332,
+              "impact_proxy": 1.89688,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630200",
+              "name": "Tre Jones",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 22.97383,
+              "inferred_minutes": 22.14684,
+              "min_minutes": 0,
+              "max_minutes": 22.97383,
+              "expected_minutes": 22.14684,
+              "impact_proxy": 2.74114,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629651",
+              "name": "Nic Claxton",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 21.13997,
+              "inferred_minutes": 20.37899,
+              "min_minutes": 0,
+              "max_minutes": 21.13997,
+              "expected_minutes": 20.37899,
+              "impact_proxy": 2.55195,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630172",
+              "name": "Patrick Williams",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 18.58749,
+              "inferred_minutes": 17.91839,
+              "min_minutes": 0,
+              "max_minutes": 18.58749,
+              "expected_minutes": 17.91839,
+              "impact_proxy": 2.17985,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641722",
+              "name": "Jordan Hawkins",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 18.22186,
+              "inferred_minutes": 17.56593,
+              "min_minutes": 0,
+              "max_minutes": 18.22186,
+              "expected_minutes": 17.56593,
+              "impact_proxy": 2.0955,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642855",
+              "name": "Noa Essengue",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 12.03002,
+              "inferred_minutes": 11.59697,
+              "min_minutes": 0,
+              "max_minutes": 12.03002,
+              "expected_minutes": 11.59697,
+              "impact_proxy": 5.71559,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628380",
+              "name": "Zach Collins",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 14.64154,
+              "inferred_minutes": 5.52939,
+              "min_minutes": 0,
+              "max_minutes": 14.64154,
+              "expected_minutes": 5.52939,
+              "impact_proxy": -1.77049,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1643517",
+              "name": "Dailyn Swain",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 7.84661,
+              "inferred_minutes": 5.30271,
+              "min_minutes": 0,
+              "max_minutes": 7.84661,
+              "expected_minutes": 5.30271,
+              "impact_proxy": -2.37598,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "1641824",
+              "name": "Matas Buzelis",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.89975,
+              "inferred_minutes": 30.75145,
+              "min_minutes": 0,
+              "max_minutes": 31.89975,
+              "expected_minutes": 30.75145,
+              "impact_proxy": 1.90632,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630581",
+              "name": "Josh Giddey",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 29.831,
+              "inferred_minutes": 28.75716,
+              "min_minutes": 0,
+              "max_minutes": 29.831,
+              "expected_minutes": 28.75716,
+              "impact_proxy": -2.99601,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630171",
+              "name": "Isaac Okoro",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 29.57683,
+              "inferred_minutes": 28.51214,
+              "min_minutes": 0,
+              "max_minutes": 29.57683,
+              "expected_minutes": 28.51214,
+              "impact_proxy": -3.93383,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630188",
+              "name": "Jalen Smith",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 28.12929,
+              "inferred_minutes": 27.11671,
+              "min_minutes": 0,
+              "max_minutes": 28.12929,
+              "expected_minutes": 27.11671,
+              "impact_proxy": 1.97894,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1627741",
+              "name": "Buddy Hield",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 25.33532,
+              "inferred_minutes": 24.42332,
+              "min_minutes": 0,
+              "max_minutes": 25.33532,
+              "expected_minutes": 24.42332,
+              "impact_proxy": 1.89688,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 260.21351
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        },
+        "away": {
+          "team": "CLE",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1628378",
+              "name": "Donovan Mitchell",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.25222,
+              "inferred_minutes": 31.62298,
+              "min_minutes": 0,
+              "max_minutes": 34.25222,
+              "expected_minutes": 31.62298,
+              "impact_proxy": -3.15016,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628386",
+              "name": "Jarrett Allen",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.86795,
+              "inferred_minutes": 28.49849,
+              "min_minutes": 0,
+              "max_minutes": 30.86795,
+              "expected_minutes": 28.49849,
+              "impact_proxy": -2.15015,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1631212",
+              "name": "Peyton Watson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 27.42648,
+              "inferred_minutes": 25.3212,
+              "min_minutes": 0,
+              "max_minutes": 27.42648,
+              "expected_minutes": 25.3212,
+              "impact_proxy": -1.8631,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642281",
+              "name": "Jaylon Tyson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 25.63863,
+              "inferred_minutes": 23.67058,
+              "min_minutes": 0,
+              "max_minutes": 25.63863,
+              "expected_minutes": 23.67058,
+              "impact_proxy": -2.67744,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "201935",
+              "name": "James Harden",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.28029,
+              "inferred_minutes": 22.83408,
+              "min_minutes": 0,
+              "max_minutes": 35.28029,
+              "expected_minutes": 22.83408,
+              "impact_proxy": 0.11743,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630241",
+              "name": "Sam Merrill",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 23.81823,
+              "inferred_minutes": 21.98992,
+              "min_minutes": 0,
+              "max_minutes": 23.81823,
+              "expected_minutes": 21.98992,
+              "impact_proxy": -2.61055,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1643509",
+              "name": "Meleek Thomas",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 23.07464,
+              "inferred_minutes": 21.30341,
+              "min_minutes": 0,
+              "max_minutes": 23.07464,
+              "expected_minutes": 21.30341,
+              "impact_proxy": 2.32701,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642878",
+              "name": "Tyrese Proctor",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 21.58751,
+              "inferred_minutes": 19.93043,
+              "min_minutes": 0,
+              "max_minutes": 21.58751,
+              "expected_minutes": 19.93043,
+              "impact_proxy": -1.68619,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1626209",
+              "name": "Mario Hezonja",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 15.51054,
+              "inferred_minutes": 14.31994,
+              "min_minutes": 0,
+              "max_minutes": 15.51054,
+              "expected_minutes": 14.31994,
+              "impact_proxy": -4.05742,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628418",
+              "name": "Thomas Bryant",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 14.84062,
+              "inferred_minutes": 13.70144,
+              "min_minutes": 0,
+              "max_minutes": 14.84062,
+              "expected_minutes": 13.70144,
+              "impact_proxy": 2.65268,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641854",
+              "name": "Craig Porter Jr.",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 13.11549,
+              "inferred_minutes": 12.10873,
+              "min_minutes": 0,
+              "max_minutes": 13.11549,
+              "expected_minutes": 12.10873,
+              "impact_proxy": -6.48338,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630596",
+              "name": "Evan Mobley",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.85494,
+              "inferred_minutes": 4.6988,
+              "min_minutes": 0,
+              "max_minutes": 30.85494,
+              "expected_minutes": 4.6988,
+              "impact_proxy": 1.57261,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "201935",
+              "name": "James Harden",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 35.28029,
+              "inferred_minutes": 22.83408,
+              "min_minutes": 0,
+              "max_minutes": 35.28029,
+              "expected_minutes": 22.83408,
+              "impact_proxy": 0.11743,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628378",
+              "name": "Donovan Mitchell",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 34.25222,
+              "inferred_minutes": 31.62298,
+              "min_minutes": 0,
+              "max_minutes": 34.25222,
+              "expected_minutes": 31.62298,
+              "impact_proxy": -3.15016,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628386",
+              "name": "Jarrett Allen",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.86795,
+              "inferred_minutes": 28.49849,
+              "min_minutes": 0,
+              "max_minutes": 30.86795,
+              "expected_minutes": 28.49849,
+              "impact_proxy": -2.15015,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630596",
+              "name": "Evan Mobley",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.85494,
+              "inferred_minutes": 4.6988,
+              "min_minutes": 0,
+              "max_minutes": 30.85494,
+              "expected_minutes": 4.6988,
+              "impact_proxy": 1.57261,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1631212",
+              "name": "Peyton Watson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 27.42648,
+              "inferred_minutes": 25.3212,
+              "min_minutes": 0,
+              "max_minutes": 27.42648,
+              "expected_minutes": 25.3212,
+              "impact_proxy": -1.8631,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 296.26754
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        }
+      },
+      "v18_roster_strength": {
+        "available": false,
+        "reason": "Official roster/injury provenance not verified",
+        "validated_probability": false
+      },
+      "v9_player_projections": [
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1628378",
+          "name": "Donovan Mitchell",
+          "expected_minutes_if_play": 34.25222,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 28.84267261928963,
+            "reb": 3.3836830326437615,
+            "ast": 4.908986154609476,
+            "three_pm": 1.7672848419782556
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1628386",
+          "name": "Jarrett Allen",
+          "expected_minutes_if_play": 30.86795,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 13.929558695344609,
+            "reb": 9.257669277436337,
+            "ast": 2.2229019676853032,
+            "three_pm": 0.07423311323729487
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1631212",
+          "name": "Peyton Watson",
+          "expected_minutes_if_play": 27.42648,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 12.41637631030598,
+            "reb": 4.233424314947781,
+            "ast": 2.1433317670433625,
+            "three_pm": 1.6797242011802132
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1642281",
+          "name": "Jaylon Tyson",
+          "expected_minutes_if_play": 25.63863,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 7.396971775405262,
+            "reb": 4.099713565415448,
+            "ast": 2.2345281087489344,
+            "three_pm": 1.2943601595832768
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "201935",
+          "name": "James Harden",
+          "expected_minutes_if_play": 35.28029,
+          "play_probability_inferred": 0.68,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed last game · inferred uncertain",
+            "last_observed_game": "2026-11-29",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 24.137233313555644,
+            "reb": 4.13128036131731,
+            "ast": 6.964605371346126,
+            "three_pm": 2.7820302326008624
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1630241",
+          "name": "Sam Merrill",
+          "expected_minutes_if_play": 23.81823,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.445387573751391,
+            "reb": 2.8451638244045867,
+            "ast": 1.7269984402786707,
+            "three_pm": 1.9827127798750819
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1643509",
+          "name": "Meleek Thomas",
+          "expected_minutes_if_play": 23.07464,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 12.951950262327188,
+            "reb": 2.4248099593103984,
+            "ast": 2.5427221199409336,
+            "three_pm": 2.2278440903674044
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1642878",
+          "name": "Tyrese Proctor",
+          "expected_minutes_if_play": 21.58751,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.154708631948182,
+            "reb": 2.076167509609564,
+            "ast": 2.1781291718296307,
+            "three_pm": 1.0483984104435524
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1626209",
+          "name": "Mario Hezonja",
+          "expected_minutes_if_play": 15.51054,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.054679833329583,
+            "reb": 4.501301542538462,
+            "ast": 1.3240128956758823,
+            "three_pm": 0.7837821736390125
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1628418",
+          "name": "Thomas Bryant",
+          "expected_minutes_if_play": 14.84062,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 5.465829839875773,
+            "reb": 5.204389385171367,
+            "ast": 0.5225079460252375,
+            "three_pm": 0.5748964719156231
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1641854",
+          "name": "Craig Porter Jr.",
+          "expected_minutes_if_play": 13.11549,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 1.8346077520334876,
+            "reb": 2.7707585470574645,
+            "ast": 1.7101567394173307,
+            "three_pm": 0
+          }
+        },
+        {
+          "side": "away",
+          "team": "CLE",
+          "player_id": "1630596",
+          "name": "Evan Mobley",
+          "expected_minutes_if_play": 30.85494,
+          "play_probability_inferred": 0.16,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 9+ games · inferred out of rotation",
+            "last_observed_game": "2026-11-11",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 16.201501041542585,
+            "reb": 6.288537166655526,
+            "ast": 3.715504036084412,
+            "three_pm": 1.7284365169607574
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1641824",
+          "name": "Matas Buzelis",
+          "expected_minutes_if_play": 31.89975,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 20.937474788574207,
+            "reb": 5.591287292477662,
+            "ast": 1.3958343062864325,
+            "three_pm": 2.6023780031925705
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1630581",
+          "name": "Josh Giddey",
+          "expected_minutes_if_play": 29.831,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 9.424128811500468,
+            "reb": 7.096101714301817,
+            "ast": 10.425738050815454,
+            "three_pm": 0.6562113961957031
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1630171",
+          "name": "Isaac Okoro",
+          "expected_minutes_if_play": 29.57683,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.433625464811222,
+            "reb": 3.9312342266899822,
+            "ast": 1.8970934584597627,
+            "three_pm": 1.2998508225609102
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1630188",
+          "name": "Jalen Smith",
+          "expected_minutes_if_play": 28.12929,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 17.111637530743423,
+            "reb": 6.608599635163743,
+            "ast": 2.8673473280568316,
+            "three_pm": 3.107864023462878
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1627741",
+          "name": "Buddy Hield",
+          "expected_minutes_if_play": 25.33532,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 13.909600611581173,
+            "reb": 3.6441034718967082,
+            "ast": 2.4609063081243425,
+            "three_pm": 3.542885782350163
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1630200",
+          "name": "Tre Jones",
+          "expected_minutes_if_play": 22.97383,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 14.353316893660109,
+            "reb": 2.6372101615524755,
+            "ast": 6.943312283628131,
+            "three_pm": 0.14810827301488366
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1629651",
+          "name": "Nic Claxton",
+          "expected_minutes_if_play": 21.13997,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.251879472641832,
+            "reb": 3.678975133696772,
+            "ast": 1.506710586951772,
+            "three_pm": 0
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1630172",
+          "name": "Patrick Williams",
+          "expected_minutes_if_play": 18.58749,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.888497283246516,
+            "reb": 3.2514491525795943,
+            "ast": 0.7204834933338549,
+            "three_pm": 1.3466623991489313
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1641722",
+          "name": "Jordan Hawkins",
+          "expected_minutes_if_play": 18.22186,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 10.545740409483733,
+            "reb": 2.1602752526568443,
+            "ast": 1.2232042727930559,
+            "three_pm": 2.101000340698764
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1642855",
+          "name": "Noa Essengue",
+          "expected_minutes_if_play": 12.03002,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.022546775286586,
+            "reb": 2.5120237596896584,
+            "ast": 0.7359095867158146,
+            "three_pm": 0.7939598920289762
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1628380",
+          "name": "Zach Collins",
+          "expected_minutes_if_play": 14.64154,
+          "play_probability_inferred": 0.38,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 2 games · inferred unlikely",
+            "last_observed_game": "2026-11-25",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 4.455464629890174,
+            "reb": 2.332105341487008,
+            "ast": 1.3757270552456706,
+            "three_pm": 0.6181103281626684
+          }
+        },
+        {
+          "side": "home",
+          "team": "CHI",
+          "player_id": "1643517",
+          "name": "Dailyn Swain",
+          "expected_minutes_if_play": 7.84661,
+          "play_probability_inferred": 0.68,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed last game · inferred uncertain",
+            "last_observed_game": "2026-11-28",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 3.216071041835973,
+            "reb": 1.053586376611778,
+            "ast": 0.7103113574929981,
+            "three_pm": 0.19657899408956853
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401910089",
+      "tip_utc": "2026-12-04T03:00:00.000Z",
+      "tip_melbourne": "Friday 4 December 2026 at 2:00:00 pm AEDT",
+      "away": {
+        "id": "26",
+        "name": "Utah Jazz",
+        "abbr": "UTAH"
+      },
+      "home": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "abbr": "POR"
+      },
+      "primary_forecast": {
+        "model_id": "production_elo_v7",
+        "model": "production Elo baseline",
+        "version_status": "production",
+        "winner": "POR",
+        "winner_probability": 0.8881548996299226,
+        "home_win_probability": 0.8881548996299226,
+        "away_win_probability": 0.11184510037007744,
+        "projected_score": {
+          "away": 107.85282918251661,
+          "home": 119.851119214542
+        }
+      },
+      "diagnostics": {
+        "monte_carlo": {
+          "model_id": "possession_monte_carlo_v5",
+          "version_status": "diagnostic_not_promoted",
+          "simulations": 20000,
+          "seed": "daily-audit-v2|401910089|2026-12-04T03:00Z|20000",
+          "home_win_probability": 0.7078,
+          "away_win_probability": 0.2922,
+          "projected_score": {
+            "away": 110.7093,
+            "home": 119.42555
+          }
+        },
+        "roster_aware_beta": {
+          "model_id": "roster_beta_v1",
+          "version_status": "research_only_not_promoted",
+          "home_win_probability": 0.7955444032952168,
+          "away_win_probability": 0.2044555967047832,
+          "source_built_at": "2026-12-03T18:48:19+00:00",
+          "uncertainty": 0.13633217649564905
+        }
+      },
+      "challenge_predictions": {
+        "m1_elo": {
+          "model_id": "m1_elo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8881548996299226,
+          "away_win_probability": 0.11184510037007744,
+          "projected_score": {
+            "home": 119.851119214542,
+            "away": 107.85282918251661
+          }
+        },
+        "m2_science": {
+          "model_id": "m2_science",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.831989873757581,
+          "away_win_probability": 0.16801012624241896,
+          "projected_score": null
+        },
+        "m3_player_roster": {
+          "model_id": "m3_player_roster",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.7989312691619737,
+          "away_win_probability": 0.20106873083802634,
+          "projected_score": null,
+          "availability": "inferred_unless_official_sidecar",
+          "roster_uncertainty": 0.13633217649564905
+        },
+        "m4_monte_carlo": {
+          "model_id": "m4_monte_carlo",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.678,
+          "away_win_probability": 0.32199999999999995,
+          "projected_score": {
+            "home": 118.20885,
+            "away": 110.7362
+          },
+          "simulations": 20000,
+          "seed": "five-model-live-v1|401910089|2026-12-04T03:00Z|20000"
+        },
+        "m5_regularized_ml": {
+          "model_id": "m5_regularized_ml",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8335833819842352,
+          "away_win_probability": 0.1664166180157648,
+          "projected_score": null
+        },
+        "m6_ensemble": {
+          "model_id": "m6_ensemble",
+          "model_version": "1.0.0",
+          "version_status": "research_only_not_promoted",
+          "available": true,
+          "home_win_probability": 0.8286448999021254,
+          "away_win_probability": 0.17135510009787458,
+          "projected_score": null,
+          "weights": {
+            "m1_elo": 0.1,
+            "m2_science": 0,
+            "m3_player_roster": 0.3,
+            "m4_monte_carlo": 0,
+            "m5_regularized_ml": 0.6
+          },
+          "weights_training_seasons": [
+            2023,
+            2024,
+            2025,
+            2026
+          ]
+        }
+      },
+      "research_score_machine": {
+        "model_id": "joint_score_margin_v1",
+        "version_status": "research_only_not_promoted",
+        "available": true,
+        "home_win_probability": 0.810826369727028,
+        "away_win_probability": 0.18917363027297196,
+        "projected_score": {
+          "home": 120.44485851256262,
+          "away": 108.80174919159988
+        },
+        "display_score": {
+          "home": 120,
+          "away": 109
+        },
+        "projected_home_margin": 11.643109320962736,
+        "margin_range_80": [
+          -5.8489539070097525,
+          28.916608899796863
+        ],
+        "explanation": {
+          "baseline_offense_home": 114.45612000000001,
+          "baseline_offense_away": 108.56687888888888,
+          "baseline_defense_home": 110.01363799999999,
+          "baseline_defense_away": 115.17529333333333,
+          "pace": 101.41034016666666,
+          "home_current_games": 21,
+          "away_current_games": 22,
+          "drivers": [
+            {
+              "feature": "net_gap",
+              "label": "Current/prior adjusted net efficiency",
+              "margin_points": 3.8978252408299645,
+              "direction": "home"
+            },
+            {
+              "feature": "defense_gap",
+              "label": "Defensive rating difference",
+              "margin_points": 1.7084149056017908,
+              "direction": "home"
+            },
+            {
+              "feature": "recent_net_gap",
+              "label": "Recent efficiency trend",
+              "margin_points": 1.3249389877382378,
+              "direction": "home"
+            },
+            {
+              "feature": "offense_gap",
+              "label": "Offensive rating difference",
+              "margin_points": 1.0419757801858534,
+              "direction": "home"
+            },
+            {
+              "feature": "player_gap",
+              "label": "Pregame inferred player-impact difference",
+              "margin_points": 0.45470658217466503,
+              "direction": "home"
+            }
+          ],
+          "attribution_note": "Linear model contributions explain the fitted margin numerically. Correlated inputs mean they are not causal impact estimates. Historical player availability was inferred, not officially verified.",
+          "intercept_margin_points": 1.8941958444654483,
+          "impact_by_feature": {
+            "net_gap": {
+              "margin_points": 3.8978252408299645,
+              "total_points": -0.252791354692997
+            },
+            "offense_gap": {
+              "margin_points": 1.0419757801858534,
+              "total_points": 0.5111139044078542
+            },
+            "defense_gap": {
+              "margin_points": 1.7084149056017908,
+              "total_points": -0.6179947199485005
+            },
+            "pace": {
+              "margin_points": 0.21272572010277888,
+              "total_points": 4.053947177150597
+            },
+            "home_attack": {
+              "margin_points": 0.15114417397868665,
+              "total_points": 1.1475806559540889
+            },
+            "away_attack": {
+              "margin_points": 0.3454335456302552,
+              "total_points": -2.387097600988354
+            },
+            "recent_net_gap": {
+              "margin_points": 1.3249389877382378,
+              "total_points": 0.12056862639034413
+            },
+            "player_gap": {
+              "margin_points": 0.45470658217466503,
+              "total_points": 0.016015729033550613
+            },
+            "continuity_gap": {
+              "margin_points": 0.04826824824991283,
+              "total_points": -0.008312807900208333
+            },
+            "rest_gap": {
+              "margin_points": 0,
+              "total_points": 0
+            },
+            "three_rate_gap": {
+              "margin_points": 0.02073032872601954,
+              "total_points": 0.023221884871880094
+            },
+            "efg_gap": {
+              "margin_points": 0.061298656176734995,
+              "total_points": -0.060447562299431885
+            },
+            "turnover_gap": {
+              "margin_points": 0.011480969607383502,
+              "total_points": -0.0011690144660984605
+            },
+            "rebound_gap": {
+              "margin_points": 0.4224058203198238,
+              "total_points": -0.5912378547963063
+            },
+            "free_throw_gap": {
+              "margin_points": 0.047564517175190835,
+              "total_points": -0.02197060890798213
+            }
+          }
+        },
+        "training_games": 6150,
+        "training_source_sha256": "3859ddd8eb30b824792c67b988bdcdca47f13623dba134e2baec022667972189",
+        "trained_on_seasons_before": 2027,
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "official_game_day_availability_used": false,
+        "validation_status": "historical_walk_forward_only_prospective_unproven"
+      },
+      "v18_roster_integrity": {
+        "schema": "nba-twin-lab-roster-integrity-result-v18",
+        "game_id": "401910089",
+        "source_checks_passed": false,
+        "usable_for_new_validated_forecast": false,
+        "reason": "No V18 roster-first probability model has yet passed prospective validation",
+        "issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "blocking_issues": [
+          "official_availability_missing",
+          "invalid_injury_cutoff",
+          "game_injury_report_unverified",
+          "official_roster_unverified"
+        ],
+        "team_snapshot_utc": "2026-12-03T18:48:19+00:00",
+        "injury_report_utc": null,
+        "home": {
+          "team": "POR",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1641739",
+              "name": "Toumani Camara",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 33.24288,
+              "inferred_minutes": 32.24559,
+              "min_minutes": 0,
+              "max_minutes": 33.24288,
+              "expected_minutes": 32.24559,
+              "impact_proxy": 2.55332,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630166",
+              "name": "Deni Avdija",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.16762,
+              "inferred_minutes": 30.23259,
+              "min_minutes": 0,
+              "max_minutes": 31.16762,
+              "expected_minutes": 30.23259,
+              "impact_proxy": 2.84894,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "201950",
+              "name": "Jrue Holiday",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.01135,
+              "inferred_minutes": 30.08101,
+              "min_minutes": 0,
+              "max_minutes": 31.01135,
+              "expected_minutes": 30.08101,
+              "impact_proxy": 0.16103,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642270",
+              "name": "Donovan Clingan",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.46261,
+              "inferred_minutes": 29.54873,
+              "min_minutes": 0,
+              "max_minutes": 30.46261,
+              "expected_minutes": 29.54873,
+              "impact_proxy": 3.1119,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1631321",
+              "name": "Sidy Cissoko",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 28.79581,
+              "inferred_minutes": 27.93194,
+              "min_minutes": 0,
+              "max_minutes": 28.79581,
+              "expected_minutes": 27.93194,
+              "impact_proxy": -3.2897,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630703",
+              "name": "Scoot Henderson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 27.84597,
+              "inferred_minutes": 27.01059,
+              "min_minutes": 0,
+              "max_minutes": 27.84597,
+              "expected_minutes": 27.01059,
+              "impact_proxy": -0.07079,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629630",
+              "name": "Ja Morant",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 27.00521,
+              "inferred_minutes": 26.19505,
+              "min_minutes": 0,
+              "max_minutes": 27.00521,
+              "expected_minutes": 26.19505,
+              "impact_proxy": 2.55341,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630695",
+              "name": "Micah Potter",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 9.30513,
+              "inferred_minutes": 9.02598,
+              "min_minutes": 0,
+              "max_minutes": 9.30513,
+              "expected_minutes": 9.02598,
+              "impact_proxy": -0.84748,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642382",
+              "name": "Branden Carlson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 8.1316,
+              "inferred_minutes": 7.88766,
+              "min_minutes": 0,
+              "max_minutes": 8.1316,
+              "expected_minutes": 7.88766,
+              "impact_proxy": -3.3328,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629057",
+              "name": "Robert Williams III",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 16.96493,
+              "inferred_minutes": 6.44667,
+              "min_minutes": 0,
+              "max_minutes": 16.96493,
+              "expected_minutes": 6.44667,
+              "impact_proxy": 4.39063,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203081",
+              "name": "Damian Lillard",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.63431,
+              "inferred_minutes": 4.90149,
+              "min_minutes": 0,
+              "max_minutes": 30.63431,
+              "expected_minutes": 4.90149,
+              "impact_proxy": 3.70539,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203924",
+              "name": "Jerami Grant",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.07176,
+              "inferred_minutes": 4.81148,
+              "min_minutes": 0,
+              "max_minutes": 30.07176,
+              "expected_minutes": 4.81148,
+              "impact_proxy": 2.98032,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "1641739",
+              "name": "Toumani Camara",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 33.24288,
+              "inferred_minutes": 32.24559,
+              "min_minutes": 0,
+              "max_minutes": 33.24288,
+              "expected_minutes": 32.24559,
+              "impact_proxy": 2.55332,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630166",
+              "name": "Deni Avdija",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.16762,
+              "inferred_minutes": 30.23259,
+              "min_minutes": 0,
+              "max_minutes": 31.16762,
+              "expected_minutes": 30.23259,
+              "impact_proxy": 2.84894,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "201950",
+              "name": "Jrue Holiday",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.01135,
+              "inferred_minutes": 30.08101,
+              "min_minutes": 0,
+              "max_minutes": 31.01135,
+              "expected_minutes": 30.08101,
+              "impact_proxy": 0.16103,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203081",
+              "name": "Damian Lillard",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.63431,
+              "inferred_minutes": 4.90149,
+              "min_minutes": 0,
+              "max_minutes": 30.63431,
+              "expected_minutes": 4.90149,
+              "impact_proxy": 3.70539,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642270",
+              "name": "Donovan Clingan",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.46261,
+              "inferred_minutes": 29.54873,
+              "min_minutes": 0,
+              "max_minutes": 30.46261,
+              "expected_minutes": 29.54873,
+              "impact_proxy": 3.1119,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 304.63917999999995
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        },
+        "away": {
+          "team": "UTA",
+          "official_roster_verified": false,
+          "players": [
+            {
+              "player_id": "1641718",
+              "name": "Keyonte George",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 36.24516,
+              "inferred_minutes": 33.5846,
+              "min_minutes": 0,
+              "max_minutes": 36.24516,
+              "expected_minutes": 33.5846,
+              "impact_proxy": 0.9672,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1643408",
+              "name": "Darryn Peterson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.95798,
+              "inferred_minutes": 29.61212,
+              "min_minutes": 0,
+              "max_minutes": 31.95798,
+              "expected_minutes": 29.61212,
+              "impact_proxy": -1.81353,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642846",
+              "name": "Ace Bailey",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.38934,
+              "inferred_minutes": 28.15863,
+              "min_minutes": 0,
+              "max_minutes": 30.38934,
+              "expected_minutes": 28.15863,
+              "impact_proxy": 0.33087,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641729",
+              "name": "Brice Sensabaugh",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 24.75735,
+              "inferred_minutes": 22.94004,
+              "min_minutes": 0,
+              "max_minutes": 24.75735,
+              "expected_minutes": 22.94004,
+              "impact_proxy": 0.29094,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "203994",
+              "name": "Jusuf Nurkić",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 23.61566,
+              "inferred_minutes": 21.88216,
+              "min_minutes": 0,
+              "max_minutes": 23.61566,
+              "expected_minutes": 21.88216,
+              "impact_proxy": -0.07592,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629637",
+              "name": "Jaxson Hayes",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 22.47231,
+              "inferred_minutes": 20.82274,
+              "min_minutes": 0,
+              "max_minutes": 22.47231,
+              "expected_minutes": 20.82274,
+              "impact_proxy": -2.9563,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630182",
+              "name": "Josh Green",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 19.37296,
+              "inferred_minutes": 17.95089,
+              "min_minutes": 0,
+              "max_minutes": 19.37296,
+              "expected_minutes": 17.95089,
+              "impact_proxy": 0.88649,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629006",
+              "name": "Josh Okogie",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 16.3122,
+              "inferred_minutes": 15.11481,
+              "min_minutes": 0,
+              "max_minutes": 16.3122,
+              "expected_minutes": 15.11481,
+              "impact_proxy": -5.10187,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1630560",
+              "name": "Cam Thomas",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 16.3,
+              "inferred_minutes": 15.10351,
+              "min_minutes": 0,
+              "max_minutes": 16.3,
+              "expected_minutes": 15.10351,
+              "impact_proxy": 4.346,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1628964",
+              "name": "Mo Bamba",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 20.76473,
+              "inferred_minutes": 13.48819,
+              "min_minutes": 0,
+              "max_minutes": 20.76473,
+              "expected_minutes": 13.48819,
+              "impact_proxy": -0.35426,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642271",
+              "name": "Kyle Filipowski",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 12.60911,
+              "inferred_minutes": 11.68354,
+              "min_minutes": 0,
+              "max_minutes": 12.60911,
+              "expected_minutes": 11.68354,
+              "impact_proxy": -4.03254,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629004",
+              "name": "Svi Mykhailiuk",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 26.60849,
+              "inferred_minutes": 9.65878,
+              "min_minutes": 0,
+              "max_minutes": 26.60849,
+              "expected_minutes": 9.65878,
+              "impact_proxy": 0.46731,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "projected_leaders": [
+            {
+              "player_id": "1641718",
+              "name": "Keyonte George",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 36.24516,
+              "inferred_minutes": 33.5846,
+              "min_minutes": 0,
+              "max_minutes": 36.24516,
+              "expected_minutes": 33.5846,
+              "impact_proxy": 0.9672,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1643408",
+              "name": "Darryn Peterson",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 31.95798,
+              "inferred_minutes": 29.61212,
+              "min_minutes": 0,
+              "max_minutes": 31.95798,
+              "expected_minutes": 29.61212,
+              "impact_proxy": -1.81353,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1642846",
+              "name": "Ace Bailey",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 30.38934,
+              "inferred_minutes": 28.15863,
+              "min_minutes": 0,
+              "max_minutes": 30.38934,
+              "expected_minutes": 28.15863,
+              "impact_proxy": 0.33087,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1629004",
+              "name": "Svi Mykhailiuk",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 26.60849,
+              "inferred_minutes": 9.65878,
+              "min_minutes": 0,
+              "max_minutes": 26.60849,
+              "expected_minutes": 9.65878,
+              "impact_proxy": 0.46731,
+              "excluded": false,
+              "reason": null
+            },
+            {
+              "player_id": "1641729",
+              "name": "Brice Sensabaugh",
+              "status": "NOT_LISTED",
+              "roster_verified": false,
+              "minutes_if_play": 24.75735,
+              "inferred_minutes": 22.94004,
+              "min_minutes": 0,
+              "max_minutes": 24.75735,
+              "expected_minutes": 22.94004,
+              "impact_proxy": 0.29094,
+              "excluded": false,
+              "reason": null
+            }
+          ],
+          "minutes_range": {
+            "min": 0,
+            "max": 281.40529
+          },
+          "excluded_players": [],
+          "issues": [
+            "official_roster_unverified"
+          ]
+        }
+      },
+      "v18_roster_strength": {
+        "available": false,
+        "reason": "Official roster/injury provenance not verified",
+        "validated_probability": false
+      },
+      "v9_player_projections": [
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1641718",
+          "name": "Keyonte George",
+          "expected_minutes_if_play": 36.24516,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 21.374892674436705,
+            "reb": 3.5342946165824958,
+            "ast": 5.88067958371328,
+            "three_pm": 3.313696018067851
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1643408",
+          "name": "Darryn Peterson",
+          "expected_minutes_if_play": 31.95798,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 16.318972827983064,
+            "reb": 4.775243660770262,
+            "ast": 3.976385568625125,
+            "three_pm": 1.2868880518734036
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1642846",
+          "name": "Ace Bailey",
+          "expected_minutes_if_play": 30.38934,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 15.067342856498804,
+            "reb": 5.2735915255969665,
+            "ast": 1.8037068536424528,
+            "three_pm": 1.9923388145133305
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1641729",
+          "name": "Brice Sensabaugh",
+          "expected_minutes_if_play": 24.75735,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 13.506467752018136,
+            "reb": 3.944001845308466,
+            "ast": 2.841316701684281,
+            "three_pm": 2.2201768286360233
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "203994",
+          "name": "Jusuf Nurkić",
+          "expected_minutes_if_play": 23.61566,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 8.875263351378875,
+            "reb": 10.038149848652196,
+            "ast": 8.270798962830131,
+            "three_pm": 1.0021972882910757
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1629637",
+          "name": "Jaxson Hayes",
+          "expected_minutes_if_play": 22.47231,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 9.134921216085829,
+            "reb": 6.71923032906194,
+            "ast": 1.4995421613805884,
+            "three_pm": 0
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1630182",
+          "name": "Josh Green",
+          "expected_minutes_if_play": 19.37296,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 4.68498144805854,
+            "reb": 1.7315808240659754,
+            "ast": 0.7208730019256586,
+            "three_pm": 0.9372113682100529
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1629006",
+          "name": "Josh Okogie",
+          "expected_minutes_if_play": 16.3122,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 3.1788790796844753,
+            "reb": 1.5735053540400408,
+            "ast": 0.5593615404039973,
+            "three_pm": 0.4859544619750672
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1628964",
+          "name": "Mo Bamba",
+          "expected_minutes_if_play": 20.76473,
+          "play_probability_inferred": 0.68,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed last game · inferred uncertain",
+            "last_observed_game": "2026-11-29",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.520223006567803,
+            "reb": 6.650033829806963,
+            "ast": 0.9812238373113811,
+            "three_pm": 0.3765091952860467
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1642271",
+          "name": "Kyle Filipowski",
+          "expected_minutes_if_play": 12.60911,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.151325277066526,
+            "reb": 5.660061123976116,
+            "ast": 1.5529489887332382,
+            "three_pm": 0.41486121596955977
+          }
+        },
+        {
+          "side": "away",
+          "team": "UTA",
+          "player_id": "1629004",
+          "name": "Svi Mykhailiuk",
+          "expected_minutes_if_play": 26.60849,
+          "play_probability_inferred": 0.38,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 2 games · inferred unlikely",
+            "last_observed_game": "2026-11-27",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 12.007936560989261,
+            "reb": 3.381661121526671,
+            "ast": 2.179987644869535,
+            "three_pm": 2.8688145642613523
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1641739",
+          "name": "Toumani Camara",
+          "expected_minutes_if_play": 33.24288,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 13.131030547833587,
+            "reb": 5.014155703313303,
+            "ast": 1.392711373609841,
+            "three_pm": 2.320051028198019
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1630166",
+          "name": "Deni Avdija",
+          "expected_minutes_if_play": 31.16762,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 23.772442785789085,
+            "reb": 9.018807641948024,
+            "ast": 4.896473414979382,
+            "three_pm": 1.8414267085048308
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "201950",
+          "name": "Jrue Holiday",
+          "expected_minutes_if_play": 31.01135,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 15.199005067347825,
+            "reb": 4.133673458242303,
+            "ast": 5.5325176842905615,
+            "three_pm": 2.177505008057111
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1642270",
+          "name": "Donovan Clingan",
+          "expected_minutes_if_play": 30.46261,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 12.917707793583205,
+            "reb": 12.762838527863092,
+            "ast": 2.833599374584861,
+            "three_pm": 0.8052968981001761
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1631321",
+          "name": "Sidy Cissoko",
+          "expected_minutes_if_play": 28.79581,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 9.14575171406581,
+            "reb": 3.9397383642208537,
+            "ast": 1.2742738078820264,
+            "three_pm": 1.4185922123072718
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1630703",
+          "name": "Scoot Henderson",
+          "expected_minutes_if_play": 27.84597,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 14.35978597013611,
+            "reb": 3.566732035289788,
+            "ast": 2.588174503030352,
+            "three_pm": 1.356599043816461
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1629630",
+          "name": "Ja Morant",
+          "expected_minutes_if_play": 27.00521,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 17.40977496964725,
+            "reb": 2.948270623708458,
+            "ast": 5.750400106881073,
+            "three_pm": 1.5524273665052704
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1630695",
+          "name": "Micah Potter",
+          "expected_minutes_if_play": 9.30513,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 3.5702725435730427,
+            "reb": 3.144038524205756,
+            "ast": 0.5566192985692978,
+            "three_pm": 0.6341308999133154
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1642382",
+          "name": "Branden Carlson",
+          "expected_minutes_if_play": 8.1316,
+          "play_probability_inferred": 0.97,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "rotation inferred",
+            "last_observed_game": "2026-12-01",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 1.860072914691081,
+            "reb": 2.039903537254895,
+            "ast": 0.2105814077828702,
+            "three_pm": 0.11408716793898603
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "1629057",
+          "name": "Robert Williams III",
+          "expected_minutes_if_play": 16.96493,
+          "play_probability_inferred": 0.38,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 2 games · inferred unlikely",
+            "last_observed_game": "2026-11-27",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 6.830186903883069,
+            "reb": 5.898857431424857,
+            "ast": 0.9276719766414911,
+            "three_pm": 0
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "203081",
+          "name": "Damian Lillard",
+          "expected_minutes_if_play": 30.63431,
+          "play_probability_inferred": 0.16,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 3+ games · inferred out of rotation",
+            "last_observed_game": "2026-11-25",
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 22.996190811034783,
+            "reb": 3.019417754213263,
+            "ast": 4.587011090787923,
+            "three_pm": 3.2758998868143787
+          }
+        },
+        {
+          "side": "home",
+          "team": "POR",
+          "player_id": "203924",
+          "name": "Jerami Grant",
+          "expected_minutes_if_play": 30.07176,
+          "play_probability_inferred": 0.16,
+          "availability": {
+            "classification": "inferred_only",
+            "source": "inferred from prior appearances; no official pregame injury archive",
+            "status": "missed 21+ games · inferred out of rotation",
+            "last_observed_game": null,
+            "warning": "Conditional projection is not a claim that the player will play. Official injury and confirmed rotation status are unavailable unless separately snapshotted."
+          },
+          "projection_if_play": {
+            "pts": 18.585294075427495,
+            "reb": 3.226283197218175,
+            "ast": 1.0677004054694197,
+            "three_pm": 2.9397913761663426
+          }
+        }
+      ]
+    }
+  ],
+  "integrity": {
+    "algorithm": "sha256",
+    "canonical_payload_without_integrity": "3ac85bb1a76eb0cd5a94d110246f25eb83615caaa748201ac094f66c51516740"
+  }
+}
