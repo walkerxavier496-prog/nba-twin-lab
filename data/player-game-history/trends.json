@@ -1,7 +1,7 @@
 {
   "schema": "nba-twin-lab-player-trends-v1",
-  "generated_at_utc": "2026-12-09T00:18:08.825Z",
-  "as_of_utc": "2026-12-09T00:18:08.825Z",
+  "generated_at_utc": "2026-12-10T04:32:07.082Z",
+  "as_of_utc": "2026-12-10T04:32:07.082Z",
   "methodology": {
     "source": "ESPN public NBA summary (unofficial)",
     "observation_rule": "Latest complete ESPN summary locally retrieved by the as-of timestamp; game event also must precede that timestamp.",
@@ -11,13 +11,13 @@
     "recent_form_rule": "Last 5 appearances are compared with the prior 5 only when both groups are available within 60 days."
   },
   "coverage": {
-    "verified_final_games": 340,
-    "players_meeting_minimum": 385,
+    "verified_final_games": 342,
+    "players_meeting_minimum": 373,
     "identity_conflict_count": 0,
-    "window_start_utc": "2026-11-09T00:18:08.825Z",
-    "window_end_utc": "2026-12-09T00:18:08.825Z",
+    "window_start_utc": "2026-11-10T04:32:07.082Z",
+    "window_end_utc": "2026-12-10T04:32:07.082Z",
     "coverage_start_utc": "2026-10-01T17:54:52.841Z",
-    "observation_count": 395,
+    "observation_count": 397,
     "unavailable_game_count": 0
   },
   "identity_conflicts": [],
@@ -90,54 +90,54 @@
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-26T03:00:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
+        "start_utc": "2026-11-28T02:30:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909325",
         "401909333",
         "401910052",
         "401910088",
-        "401909451"
+        "401909451",
+        "401937080"
       ],
       "metrics": {
         "points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 36.6
+          "average": 34.8
         },
         "rebounds": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 11.8
+          "average": 11.4
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 3
+          "average": 2.6
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.4
+          "average": 2.6
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 72.2
+          "average": 68
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 22,
+        "sample_size": 23,
         "required_games": 10,
-        "points_change": 7.6,
-        "fantasy_points_change": 5.6
+        "points_change": -0.6,
+        "fantasy_points_change": -5.4
       }
     },
     {
@@ -849,65 +849,6 @@
       }
     },
     {
-      "player_id": "4701230",
-      "name": "Jalen Johnson",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 25.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 10
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 45.6
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 19,
-        "required_games": 10,
-        "points_change": 6.6,
-        "fantasy_points_change": 7
-      }
-    },
-    {
       "player_id": "4395651",
       "name": "Coby White",
       "last_recorded_team": {
@@ -1085,6 +1026,65 @@
       }
     },
     {
+      "player_id": "4065648",
+      "name": "Jayson Tatum",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 24.4
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 8.2
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6.6
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 44.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 22,
+        "required_games": 10,
+        "points_change": -2.8,
+        "fantasy_points_change": -1.4
+      }
+    },
+    {
       "player_id": "4278104",
       "name": "Michael Porter Jr.",
       "last_recorded_team": {
@@ -1200,6 +1200,65 @@
         "required_games": 10,
         "points_change": 5.4,
         "fantasy_points_change": 6.6
+      }
+    },
+    {
+      "player_id": "4701230",
+      "name": "Jalen Johnson",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 23.6
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 9
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.6
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 38.6
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 20,
+        "required_games": 10,
+        "points_change": 5.2,
+        "fantasy_points_change": -0.8
       }
     },
     {
@@ -1377,65 +1436,6 @@
         "required_games": 10,
         "points_change": -3.2,
         "fantasy_points_change": 0.8
-      }
-    },
-    {
-      "player_id": "5037871",
-      "name": "Dylan Harper",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-18T01:00:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
-      },
-      "game_ids": [
-        "401910004",
-        "401909333",
-        "401910052",
-        "401910088",
-        "401909451"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 23.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.8
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 34.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 19,
-        "required_games": 10,
-        "points_change": 5.8,
-        "fantasy_points_change": -5.2
       }
     },
     {
@@ -1675,65 +1675,6 @@
       }
     },
     {
-      "player_id": "4065648",
-      "name": "Jayson Tatum",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 21.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 40.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 21,
-        "required_games": 10,
-        "points_change": -7.8,
-        "fantasy_points_change": -7.4
-      }
-    },
-    {
       "player_id": "3917376",
       "name": "Jaylen Brown",
       "last_recorded_team": {
@@ -1919,15 +1860,15 @@
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-26T03:00:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
+        "start_utc": "2026-11-28T02:30:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909325",
         "401909333",
         "401910052",
         "401910066",
-        "401909451"
+        "401909451",
+        "401937080"
       ],
       "metrics": {
         "points": {
@@ -1940,13 +1881,13 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 6.8
+          "average": 6.4
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 7.8
+          "average": 6.8
         },
         "three_pointers": {
           "available": true,
@@ -1958,15 +1899,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 46.8
+          "average": 47.4
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 23,
+        "sample_size": 24,
         "required_games": 10,
         "points_change": 1.2,
-        "fantasy_points_change": 4
+        "fantasy_points_change": 8.6
       }
     },
     {
@@ -2085,6 +2026,65 @@
         "required_games": 10,
         "points_change": 2.4,
         "fantasy_points_change": -3.8
+      }
+    },
+    {
+      "player_id": "5037871",
+      "name": "Dylan Harper",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-28T02:30:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401909333",
+        "401910052",
+        "401910088",
+        "401909451",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 20.4
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 31.6
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 20,
+        "required_games": 10,
+        "points_change": 1.4,
+        "fantasy_points_change": -7
       }
     },
     {
@@ -2439,65 +2439,6 @@
         "required_games": 10,
         "points_change": 7.4,
         "fantasy_points_change": 22
-      }
-    },
-    {
-      "player_id": "4395625",
-      "name": "RJ Barrett",
-      "last_recorded_team": {
-        "id": "28",
-        "abbr": "TOR"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T00:30:00.000Z",
-        "end_utc": "2026-11-18T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909955",
-        "401909968",
-        "401909976",
-        "401909990",
-        "401910002"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 19.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 34.6
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 14,
-        "required_games": 10,
-        "points_change": -1.6,
-        "fantasy_points_change": 4.4
       }
     },
     {
@@ -3689,15 +3630,15 @@
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
       },
       "game_ids": [
-        "401909330",
         "401910056",
         "401910070",
         "401910085",
-        "401909450"
+        "401909450",
+        "401937079"
       ],
       "metrics": {
         "points": {
@@ -3710,33 +3651,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.6
+          "average": 3
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.6
+          "average": 2.8
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2
+          "average": 1.8
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 25.2
+          "average": 25
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 22,
+        "sample_size": 23,
         "required_games": 10,
-        "points_change": -2.6,
-        "fantasy_points_change": -7.2
+        "points_change": -3.4,
+        "fantasy_points_change": -7
       }
     },
     {
@@ -3858,23 +3799,23 @@
       }
     },
     {
-      "player_id": "4251",
-      "name": "Paul George",
+      "player_id": "4066354",
+      "name": "Payton Pritchard",
       "last_recorded_team": {
         "id": "2",
         "abbr": "BOS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-25T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
       },
       "game_ids": [
-        "401909315",
-        "401909330",
         "401910052",
+        "401910065",
         "401910078",
-        "401909452"
+        "401909452",
+        "401937079"
       ],
       "metrics": {
         "points": {
@@ -3887,13 +3828,13 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 4.2
+          "average": 1.8
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 4.4
+          "average": 5.2
         },
         "three_pointers": {
           "available": true,
@@ -3905,15 +3846,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 28.2
+          "average": 30.4
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 19,
+        "sample_size": 24,
         "required_games": 10,
-        "points_change": -1.8,
-        "fantasy_points_change": -9.4
+        "points_change": 6.4,
+        "fantasy_points_change": 11
       }
     },
     {
@@ -3973,65 +3914,6 @@
         "required_games": 10,
         "points_change": 4.6,
         "fantasy_points_change": 9.2
-      }
-    },
-    {
-      "player_id": "4903027",
-      "name": "Cedric Coward",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909331",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 16.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7.4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 29.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": -1.8,
-        "fantasy_points_change": -6
       }
     },
     {
@@ -4566,42 +4448,42 @@
       }
     },
     {
-      "player_id": "4433083",
-      "name": "Cam Spencer",
+      "player_id": "4903027",
+      "name": "Cedric Coward",
       "last_recorded_team": {
         "id": "29",
         "abbr": "MEM"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909331",
         "401910051",
         "401910069",
         "401910076",
-        "401909453"
+        "401909453",
+        "401937080"
       ],
       "metrics": {
         "points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 15.4
+          "average": 15.6
         },
         "rebounds": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 4.4
+          "average": 8.4
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 5.8
+          "average": 3.4
         },
         "three_pointers": {
           "available": true,
@@ -4613,15 +4495,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 32.2
+          "average": 27.4
         }
       },
       "recent_form": {
         "available": true,
         "sample_size": 24,
         "required_games": 10,
-        "points_change": -1.4,
-        "fantasy_points_change": -4.4
+        "points_change": -3.2,
+        "fantasy_points_change": -9.8
       }
     },
     {
@@ -4802,6 +4684,124 @@
       }
     },
     {
+      "player_id": "4397183",
+      "name": "Aaron Wiggins",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 23.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 23,
+        "required_games": 10,
+        "points_change": 3.2,
+        "fantasy_points_change": 0.6
+      }
+    },
+    {
+      "player_id": "4433083",
+      "name": "Cam Spencer",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 30
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 25,
+        "required_games": 10,
+        "points_change": 0.4,
+        "fantasy_points_change": -5.8
+      }
+    },
+    {
       "player_id": "3936099",
       "name": "Derrick Jones Jr.",
       "last_recorded_team": {
@@ -4858,65 +4858,6 @@
         "required_games": 10,
         "points_change": 9.4,
         "fantasy_points_change": 21.4
-      }
-    },
-    {
-      "player_id": "4066354",
-      "name": "Payton Pritchard",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 15
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 27.2
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": 2.2,
-        "fantasy_points_change": 3.8
       }
     },
     {
@@ -5451,6 +5392,65 @@
       }
     },
     {
+      "player_id": "3078576",
+      "name": "Derrick White",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 14.4
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.4
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 36
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 23,
+        "required_games": 10,
+        "points_change": 3.6,
+        "fantasy_points_change": 13.8
+      }
+    },
+    {
       "player_id": "3908845",
       "name": "John Collins",
       "last_recorded_team": {
@@ -5805,65 +5805,6 @@
       }
     },
     {
-      "player_id": "4397183",
-      "name": "Aaron Wiggins",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 14.2
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 24.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 22,
-        "required_games": 10,
-        "points_change": 2.6,
-        "fantasy_points_change": 5
-      }
-    },
-    {
       "player_id": "4683778",
       "name": "Jared McCain",
       "last_recorded_team": {
@@ -5923,62 +5864,62 @@
       }
     },
     {
-      "player_id": "3078576",
-      "name": "Derrick White",
+      "player_id": "4066259",
+      "name": "De'Aaron Fox",
       "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
+        "id": "24",
+        "abbr": "SAS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909330",
         "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
+        "401910066",
+        "401910088",
+        "401909451",
+        "401937080"
       ],
       "metrics": {
         "points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 13.8
+          "average": 14
         },
         "rebounds": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 3.4
+          "average": 4.2
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 5
+          "average": 6.6
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.4
+          "average": 1.2
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 34.4
+          "average": 28.8
         }
       },
       "recent_form": {
         "available": true,
         "sample_size": 22,
         "required_games": 10,
-        "points_change": 2.4,
-        "fantasy_points_change": 9.8
+        "points_change": 6,
+        "fantasy_points_change": 14.8
       }
     },
     {
@@ -6038,65 +5979,6 @@
         "required_games": 10,
         "points_change": -3,
         "fantasy_points_change": -0.2
-      }
-    },
-    {
-      "player_id": "4066259",
-      "name": "De'Aaron Fox",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T02:30:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
-      },
-      "game_ids": [
-        "401909333",
-        "401910052",
-        "401910066",
-        "401910088",
-        "401909451"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 13.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 26
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 21,
-        "required_games": 10,
-        "points_change": 4.8,
-        "fantasy_points_change": 5.4
       }
     },
     {
@@ -6572,6 +6454,124 @@
       }
     },
     {
+      "player_id": "4251",
+      "name": "Paul George",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-28T01:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401909330",
+        "401910052",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 13.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.4
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 20.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 20,
+        "required_games": 10,
+        "points_change": -4,
+        "fantasy_points_change": -18.8
+      }
+    },
+    {
+      "player_id": "4431680",
+      "name": "Onyeka Okongwu",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 13.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 7.8
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.6
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 33.6
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 23,
+        "required_games": 10,
+        "points_change": -0.8,
+        "fantasy_points_change": 7.6
+      }
+    },
+    {
       "player_id": "3995",
       "name": "Jrue Holiday",
       "last_recorded_team": {
@@ -6631,23 +6631,23 @@
       }
     },
     {
-      "player_id": "5279130",
-      "name": "Nolan Traore",
+      "player_id": "4395630",
+      "name": "Devin Vassell",
       "last_recorded_team": {
-        "id": "17",
-        "abbr": "BKN"
+        "id": "24",
+        "abbr": "SAS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-09T00:30:00.000Z",
-        "end_utc": "2026-11-21T00:30:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909948",
-        "401909983",
-        "401909997",
-        "401910011",
-        "401909306"
+        "401910052",
+        "401910066",
+        "401910088",
+        "401909451",
+        "401937080"
       ],
       "metrics": {
         "points": {
@@ -6660,33 +6660,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0.8
+          "average": 2.8
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.8
+          "average": 4.4
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 1
+          "average": 2.6
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 19.6
+          "average": 39.6
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 14,
+        "sample_size": 23,
         "required_games": 10,
-        "points_change": -2.4,
-        "fantasy_points_change": -16
+        "points_change": 0.2,
+        "fantasy_points_change": 10.6
       }
     },
     {
@@ -7339,6 +7339,65 @@
       }
     },
     {
+      "player_id": "4869342",
+      "name": "Dyson Daniels",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 12.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 9
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.8
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 37
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 23,
+        "required_games": 10,
+        "points_change": 4.2,
+        "fantasy_points_change": -3.4
+      }
+    },
+    {
       "player_id": "4278049",
       "name": "Daniel Gafford",
       "last_recorded_team": {
@@ -7988,65 +8047,6 @@
       }
     },
     {
-      "player_id": "4397424",
-      "name": "Neemias Queta",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 11.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 20.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 22,
-        "required_games": 10,
-        "points_change": -2,
-        "fantasy_points_change": -10.2
-      }
-    },
-    {
       "player_id": "4594327",
       "name": "Keegan Murray",
       "last_recorded_team": {
@@ -8103,6 +8103,65 @@
         "required_games": 10,
         "points_change": -0.6,
         "fantasy_points_change": -0.8
+      }
+    },
+    {
+      "player_id": "4684806",
+      "name": "Taylor Hendricks",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 11.4
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.8
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 20
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 20,
+        "required_games": 10,
+        "points_change": 5.2,
+        "fantasy_points_change": 7.6
       }
     },
     {
@@ -8460,65 +8519,6 @@
       }
     },
     {
-      "player_id": "4869342",
-      "name": "Dyson Daniels",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 11
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 38.6
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 22,
-        "required_games": 10,
-        "points_change": 2.8,
-        "fantasy_points_change": -1.2
-      }
-    },
-    {
       "player_id": "5041951",
       "name": "Meleek Thomas",
       "last_recorded_team": {
@@ -8637,23 +8637,23 @@
       }
     },
     {
-      "player_id": "4395630",
-      "name": "Devin Vassell",
+      "player_id": "4397424",
+      "name": "Neemias Queta",
       "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
+        "id": "2",
+        "abbr": "BOS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-28T02:30:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
       },
       "game_ids": [
-        "401909333",
         "401910052",
-        "401910066",
-        "401910088",
-        "401909451"
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
       ],
       "metrics": {
         "points": {
@@ -8666,33 +8666,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 3.2
+          "average": 5.4
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 4
+          "average": 1.4
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.2
+          "average": 0.4
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 33.2
+          "average": 18.2
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 22,
+        "sample_size": 23,
         "required_games": 10,
-        "points_change": -3.4,
-        "fantasy_points_change": 2.4
+        "points_change": -3.2,
+        "fantasy_points_change": -14.2
       }
     },
     {
@@ -8752,124 +8752,6 @@
         "required_games": 10,
         "points_change": 4.6,
         "fantasy_points_change": 8
-      }
-    },
-    {
-      "player_id": "4592479",
-      "name": "Julian Champagnie",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T02:30:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
-      },
-      "game_ids": [
-        "401909333",
-        "401910052",
-        "401910066",
-        "401910088",
-        "401909451"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 10.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 28
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 24,
-        "required_games": 10,
-        "points_change": -4.4,
-        "fantasy_points_change": 0.8
-      }
-    },
-    {
-      "player_id": "4684806",
-      "name": "Taylor Hendricks",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909331",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 10.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 18.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 19,
-        "required_games": 10,
-        "points_change": 2.4,
-        "fantasy_points_change": 0.4
       }
     },
     {
@@ -9050,6 +8932,65 @@
       }
     },
     {
+      "player_id": "4592479",
+      "name": "Julian Champagnie",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910066",
+        "401910088",
+        "401909451",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 10.6
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.8
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.6
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 25
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 25,
+        "required_games": 10,
+        "points_change": -3.2,
+        "fantasy_points_change": -2.2
+      }
+    },
+    {
       "player_id": "4997536",
       "name": "Gui Santos",
       "last_recorded_team": {
@@ -9227,65 +9168,6 @@
       }
     },
     {
-      "player_id": "4432810",
-      "name": "Isaiah Stewart",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-26T01:00:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909321",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 10.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 19.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 18,
-        "required_games": 10,
-        "points_change": 0,
-        "fantasy_points_change": 0.2
-      }
-    },
-    {
       "player_id": "3157465",
       "name": "Duncan Robinson",
       "last_recorded_team": {
@@ -9342,65 +9224,6 @@
         "required_games": 10,
         "points_change": -10.2,
         "fantasy_points_change": -20.2
-      }
-    },
-    {
-      "player_id": "4431680",
-      "name": "Onyeka Okongwu",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 10.2
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 6.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 26.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 22,
-        "required_games": 10,
-        "points_change": -6.4,
-        "fantasy_points_change": -5.6
       }
     },
     {
@@ -9817,6 +9640,65 @@
       }
     },
     {
+      "player_id": "4432810",
+      "name": "Isaiah Stewart",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 10
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.6
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 17.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 19,
+        "required_games": 10,
+        "points_change": 0,
+        "fantasy_points_change": -1.4
+      }
+    },
+    {
       "player_id": "4601025",
       "name": "Pelle Larsson",
       "last_recorded_team": {
@@ -9991,6 +9873,65 @@
         "required_games": 10,
         "points_change": -1.8,
         "fantasy_points_change": -10.6
+      }
+    },
+    {
+      "player_id": "4280151",
+      "name": "Corey Kispert",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 9.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.2
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 16.6
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 16,
+        "required_games": 10,
+        "points_change": -0.4,
+        "fantasy_points_change": -3.2
       }
     },
     {
@@ -10286,65 +10227,6 @@
         "required_games": 10,
         "points_change": 5.4,
         "fantasy_points_change": 10.4
-      }
-    },
-    {
-      "player_id": "5112087",
-      "name": "Jaylen Wells",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909331",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 9.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 21
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 24,
-        "required_games": 10,
-        "points_change": -3,
-        "fantasy_points_change": -0.8
       }
     },
     {
@@ -10879,6 +10761,65 @@
       }
     },
     {
+      "player_id": "5112087",
+      "name": "Jaylen Wells",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 8.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.2
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 18.8
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 25,
+        "required_games": 10,
+        "points_change": -4.6,
+        "fantasy_points_change": -3.6
+      }
+    },
+    {
       "player_id": "2530530",
       "name": "T.J. McConnell",
       "last_recorded_team": {
@@ -11174,65 +11115,6 @@
       }
     },
     {
-      "player_id": "4280151",
-      "name": "Corey Kispert",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 13.2
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 15,
-        "required_games": 10,
-        "points_change": -2.4,
-        "fantasy_points_change": -8.2
-      }
-    },
-    {
       "player_id": "4278594",
       "name": "Naji Marshall",
       "last_recorded_team": {
@@ -11348,6 +11230,65 @@
         "required_games": 10,
         "points_change": -2.6,
         "fantasy_points_change": -4.2
+      }
+    },
+    {
+      "player_id": "4395723",
+      "name": "Keldon Johnson",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910066",
+        "401910088",
+        "401909451",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 8.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.2
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.6
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.6
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 25,
+        "required_games": 10,
+        "points_change": 0.6,
+        "fantasy_points_change": -1.6
       }
     },
     {
@@ -11764,65 +11705,6 @@
       }
     },
     {
-      "player_id": "4594326",
-      "name": "Kris Murray",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909331",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 28.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 20,
-        "required_games": 10,
-        "points_change": 2.2,
-        "fantasy_points_change": 14.2
-      }
-    },
-    {
       "player_id": "3059319",
       "name": "Andrew Wiggins",
       "last_recorded_team": {
@@ -11997,6 +11879,65 @@
         "required_games": 10,
         "points_change": null,
         "fantasy_points_change": null
+      }
+    },
+    {
+      "player_id": "4594326",
+      "name": "Kris Murray",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 7.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.6
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 23.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 21,
+        "required_games": 10,
+        "points_change": 1.8,
+        "fantasy_points_change": 3.4
       }
     },
     {
@@ -12295,124 +12236,6 @@
       }
     },
     {
-      "player_id": "4395723",
-      "name": "Keldon Johnson",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T02:30:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
-      },
-      "game_ids": [
-        "401909333",
-        "401910052",
-        "401910066",
-        "401910088",
-        "401909451"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 13.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 24,
-        "required_games": 10,
-        "points_change": -0.2,
-        "fantasy_points_change": -4.6
-      }
-    },
-    {
-      "player_id": "4593841",
-      "name": "Baylor Scheierman",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 13.6
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": 4.6,
-        "fantasy_points_change": 5.4
-      }
-    },
-    {
       "player_id": "4683689",
       "name": "Jordan Walsh",
       "last_recorded_team": {
@@ -12421,15 +12244,15 @@
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-23T01:30:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
+        "start_utc": "2026-11-25T01:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
       },
       "game_ids": [
-        "401910035",
         "401909315",
         "401910065",
         "401910078",
-        "401909452"
+        "401909452",
+        "401937079"
       ],
       "metrics": {
         "points": {
@@ -12460,15 +12283,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 18
+          "average": 17.6
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 21,
+        "sample_size": 22,
         "required_games": 10,
-        "points_change": 2.8,
-        "fantasy_points_change": 9
+        "points_change": 3.6,
+        "fantasy_points_change": 9.8
       }
     },
     {
@@ -12649,23 +12472,23 @@
       }
     },
     {
-      "player_id": "4600663",
-      "name": "Zach Edey",
+      "player_id": "4593841",
+      "name": "Baylor Scheierman",
       "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
+        "id": "2",
+        "abbr": "BOS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-24T00:00:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
       },
       "game_ids": [
-        "401910036",
-        "401909321",
-        "401909331",
-        "401910076",
-        "401909453"
+        "401910052",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
       ],
       "metrics": {
         "points": {
@@ -12678,33 +12501,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 6.6
+          "average": 3.6
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0.8
+          "average": 1.8
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0
+          "average": 1
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 18.6
+          "average": 15.6
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 18,
+        "sample_size": 24,
         "required_games": 10,
-        "points_change": -3,
-        "fantasy_points_change": -3.2
+        "points_change": 3.8,
+        "fantasy_points_change": 10
       }
     },
     {
@@ -13062,65 +12885,6 @@
       }
     },
     {
-      "player_id": "4781746",
-      "name": "Javon Small",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:30:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909331",
-        "401910051",
-        "401910069",
-        "401910076",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 17.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 16,
-        "required_games": 10,
-        "points_change": -0.8,
-        "fantasy_points_change": -2.2
-      }
-    },
-    {
       "player_id": "4873153",
       "name": "Morez Johnson Jr.",
       "last_recorded_team": {
@@ -13416,6 +13180,65 @@
       }
     },
     {
+      "player_id": "4600663",
+      "name": "Zach Edey",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-26T01:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401909321",
+        "401909331",
+        "401910076",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 6.6
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.8
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 16.8
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 19,
+        "required_games": 10,
+        "points_change": -3.6,
+        "fantasy_points_change": -6.2
+      }
+    },
+    {
       "player_id": "5060701",
       "name": "Christian Anderson",
       "last_recorded_team": {
@@ -13590,65 +13413,6 @@
         "required_games": 10,
         "points_change": 2.8,
         "fantasy_points_change": 7.8
-      }
-    },
-    {
-      "player_id": "4065804",
-      "name": "Sam Hauser",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 6.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 14.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": -1.8,
-        "fantasy_points_change": -3.8
       }
     },
     {
@@ -14891,65 +14655,6 @@
       }
     },
     {
-      "player_id": "5061568",
-      "name": "Carter Bryant",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T02:30:00.000Z",
-        "end_utc": "2026-12-05T02:30:00.000Z"
-      },
-      "game_ids": [
-        "401909333",
-        "401910052",
-        "401910066",
-        "401910088",
-        "401909451"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 18
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": 3.2,
-        "fantasy_points_change": 12
-      }
-    },
-    {
       "player_id": "6478",
       "name": "Nikola Vucevic",
       "last_recorded_team": {
@@ -15006,6 +14711,65 @@
         "required_games": 10,
         "points_change": 0.8,
         "fantasy_points_change": 2
+      }
+    },
+    {
+      "player_id": "4065804",
+      "name": "Sam Hauser",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.6
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.6
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.6
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 14.4
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 24,
+        "required_games": 10,
+        "points_change": -2,
+        "fantasy_points_change": -2.6
       }
     },
     {
@@ -15183,65 +14947,6 @@
         "required_games": 10,
         "points_change": -0.8,
         "fantasy_points_change": 2.6
-      }
-    },
-    {
-      "player_id": "5106262",
-      "name": "Zuby Ejiofor",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 16.6
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 16,
-        "required_games": 10,
-        "points_change": 2.4,
-        "fantasy_points_change": 8.8
       }
     },
     {
@@ -15835,6 +15540,183 @@
       }
     },
     {
+      "player_id": "5061568",
+      "name": "Carter Bryant",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910066",
+        "401910088",
+        "401909451",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.2
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.4
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 17.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 24,
+        "required_games": 10,
+        "points_change": 2,
+        "fantasy_points_change": 8.8
+      }
+    },
+    {
+      "player_id": "5106262",
+      "name": "Zuby Ejiofor",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.2
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 17,
+        "required_games": 10,
+        "points_change": 1.4,
+        "fantasy_points_change": 7
+      }
+    },
+    {
+      "player_id": "5149077",
+      "name": "Kingston Flemings",
+      "last_recorded_team": {
+        "id": "1",
+        "abbr": "ATL"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T23:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910056",
+        "401910070",
+        "401910085",
+        "401909450",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.2
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.8
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 19,
+        "required_games": 10,
+        "points_change": -0.8,
+        "fantasy_points_change": 2
+      }
+    },
+    {
       "player_id": "2990992",
       "name": "Marcus Smart",
       "last_recorded_team": {
@@ -16009,6 +15891,65 @@
         "required_games": 10,
         "points_change": -3.6,
         "fantasy_points_change": -9
+      }
+    },
+    {
+      "player_id": "4351852",
+      "name": "Mitchell Robinson",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-19T02:30:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910015",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 7.4
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 15.8
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 18,
+        "required_games": 10,
+        "points_change": 0.8,
+        "fantasy_points_change": -3.8
       }
     },
     {
@@ -16602,65 +16543,6 @@
       }
     },
     {
-      "player_id": "5149077",
-      "name": "Kingston Flemings",
-      "last_recorded_team": {
-        "id": "1",
-        "abbr": "ATL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-05T00:00:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910056",
-        "401910070",
-        "401910085",
-        "401909450"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 15.2
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 18,
-        "required_games": 10,
-        "points_change": -3.2,
-        "fantasy_points_change": -1.8
-      }
-    },
-    {
       "player_id": "2583632",
       "name": "Royce O'Neale",
       "last_recorded_team": {
@@ -17192,23 +17074,23 @@
       }
     },
     {
-      "player_id": "4351852",
-      "name": "Mitchell Robinson",
+      "player_id": "4781746",
+      "name": "Javon Small",
       "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
+        "id": "29",
+        "abbr": "MEM"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-17T00:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909994",
-        "401910015",
-        "401910065",
-        "401910078",
-        "401909452"
+        "401910051",
+        "401910069",
+        "401910076",
+        "401909453",
+        "401937080"
       ],
       "metrics": {
         "points": {
@@ -17221,33 +17103,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 5.4
+          "average": 3
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0.8
+          "average": 2.2
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0
+          "average": 0.4
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 12.6
+          "average": 12
         }
       },
       "recent_form": {
         "available": true,
         "sample_size": 17,
         "required_games": 10,
-        "points_change": -0.2,
-        "fantasy_points_change": -8
+        "points_change": -5,
+        "fantasy_points_change": -7.6
       }
     },
     {
@@ -17369,65 +17251,6 @@
       }
     },
     {
-      "player_id": "5113969",
-      "name": "Cameron Carr",
-      "last_recorded_team": {
-        "id": "13",
-        "abbr": "LAL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T00:00:00.000Z",
-        "end_utc": "2026-11-24T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909952",
-        "401909971",
-        "401910017",
-        "401909313",
-        "401910044"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.2
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.6
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 8,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
-      }
-    },
-    {
       "player_id": "3913174",
       "name": "Luke Kennard",
       "last_recorded_team": {
@@ -17543,6 +17366,65 @@
         "required_games": 10,
         "points_change": 2.2,
         "fantasy_points_change": 6.6
+      }
+    },
+    {
+      "player_id": "5175647",
+      "name": "Hugo Gonzalez",
+      "last_recorded_team": {
+        "id": "2",
+        "abbr": "BOS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T00:00:00.000Z"
+      },
+      "game_ids": [
+        "401910052",
+        "401910065",
+        "401910078",
+        "401909452",
+        "401937079"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.8
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 11
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 24,
+        "required_games": 10,
+        "points_change": -0.4,
+        "fantasy_points_change": -1.4
       }
     },
     {
@@ -17720,65 +17602,6 @@
         "required_games": 10,
         "points_change": 0.4,
         "fantasy_points_change": 0.8
-      }
-    },
-    {
-      "player_id": "6578",
-      "name": "Harrison Barnes",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-26T03:00:00.000Z",
-        "end_utc": "2026-12-03T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909325",
-        "401909333",
-        "401910052",
-        "401910066",
-        "401910088"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 6.4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 21,
-        "required_games": 10,
-        "points_change": -0.4,
-        "fantasy_points_change": -1.4
       }
     },
     {
@@ -18074,65 +17897,6 @@
         "required_games": 10,
         "points_change": -6,
         "fantasy_points_change": -10.2
-      }
-    },
-    {
-      "player_id": "5175647",
-      "name": "Hugo Gonzalez",
-      "last_recorded_team": {
-        "id": "2",
-        "abbr": "BOS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-28T01:00:00.000Z",
-        "end_utc": "2026-12-06T00:30:00.000Z"
-      },
-      "game_ids": [
-        "401909330",
-        "401910052",
-        "401910065",
-        "401910078",
-        "401909452"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 11.2
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 23,
-        "required_games": 10,
-        "points_change": 1,
-        "fantasy_points_change": 3.2
       }
     },
     {
@@ -18546,6 +18310,65 @@
         "required_games": 10,
         "points_change": null,
         "fantasy_points_change": null
+      }
+    },
+    {
+      "player_id": "3134916",
+      "name": "Jordan McLaughlin",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-26T03:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401909325",
+        "401910052",
+        "401910066",
+        "401910088",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 3.2
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.6
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.4
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 9
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 17,
+        "required_games": 10,
+        "points_change": -0.8,
+        "fantasy_points_change": -8.4
       }
     },
     {
@@ -19080,65 +18903,6 @@
       }
     },
     {
-      "player_id": "3134916",
-      "name": "Jordan McLaughlin",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-24T03:00:00.000Z",
-        "end_utc": "2026-12-03T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401910045",
-        "401909325",
-        "401910052",
-        "401910066",
-        "401910088"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 16,
-        "required_games": 10,
-        "points_change": -0.8,
-        "fantasy_points_change": -9.8
-      }
-    },
-    {
       "player_id": "4065673",
       "name": "Tony Bradley",
       "last_recorded_team": {
@@ -19372,65 +19136,6 @@
         "required_games": 10,
         "points_change": -1.6,
         "fantasy_points_change": -7.4
-      }
-    },
-    {
-      "player_id": "4595400",
-      "name": "Olivier-Maxence Prosper",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-26T01:00:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401909321",
-        "401909331",
-        "401910051",
-        "401910069",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 5.2
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 17,
-        "required_games": 10,
-        "points_change": -6.4,
-        "fantasy_points_change": -6.8
       }
     },
     {
@@ -19788,6 +19493,124 @@
       }
     },
     {
+      "player_id": "6578",
+      "name": "Harrison Barnes",
+      "last_recorded_team": {
+        "id": "24",
+        "abbr": "SAS"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-28T02:30:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401909333",
+        "401910052",
+        "401910066",
+        "401910088",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.8
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.2
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.6
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 5
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 22,
+        "required_games": 10,
+        "points_change": -2.4,
+        "fantasy_points_change": -4
+      }
+    },
+    {
+      "player_id": "4595400",
+      "name": "Olivier-Maxence Prosper",
+      "last_recorded_team": {
+        "id": "29",
+        "abbr": "MEM"
+      },
+      "sample_size": 5,
+      "date_range": {
+        "start_utc": "2026-11-28T01:30:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
+      },
+      "game_ids": [
+        "401909331",
+        "401910051",
+        "401910069",
+        "401909453",
+        "401937080"
+      ],
+      "metrics": {
+        "points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 2.6
+        },
+        "rebounds": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 1.8
+        },
+        "assists": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.4
+        },
+        "three_pointers": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 0.4
+        },
+        "fantasy_points": {
+          "available": true,
+          "sample_size": 5,
+          "required_games": 5,
+          "average": 4.2
+        }
+      },
+      "recent_form": {
+        "available": true,
+        "sample_size": 18,
+        "required_games": 10,
+        "points_change": -6,
+        "fantasy_points_change": -6.6
+      }
+    },
+    {
       "player_id": "4702384",
       "name": "Nique Clifford",
       "last_recorded_team": {
@@ -19962,124 +19785,6 @@
         "required_games": 10,
         "points_change": 0.8,
         "fantasy_points_change": -0.8
-      }
-    },
-    {
-      "player_id": "4397784",
-      "name": "Malachi Smith",
-      "last_recorded_team": {
-        "id": "28",
-        "abbr": "TOR"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T00:30:00.000Z",
-        "end_utc": "2026-12-03T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909955",
-        "401909976",
-        "401910012",
-        "401909308",
-        "401910088"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4.4
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 5,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
-      }
-    },
-    {
-      "player_id": "4432107",
-      "name": "Marcus Sasser",
-      "last_recorded_team": {
-        "id": "6",
-        "abbr": "DAL"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-09T00:30:00.000Z",
-        "end_utc": "2026-12-01T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909948",
-        "401909978",
-        "401909989",
-        "401910016",
-        "401910065"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 13,
-        "required_games": 10,
-        "points_change": -0.4,
-        "fantasy_points_change": -1.6
       }
     },
     {
@@ -20437,65 +20142,6 @@
       }
     },
     {
-      "player_id": "4280245",
-      "name": "Jamaree Bouyea",
-      "last_recorded_team": {
-        "id": "21",
-        "abbr": "PHX"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T02:00:00.000Z",
-        "end_utc": "2026-12-06T20:30:00.000Z"
-      },
-      "game_ids": [
-        "401909958",
-        "401909962",
-        "401910018",
-        "401910083",
-        "401937096"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 6.4
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 9,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
-      }
-    },
-    {
       "player_id": "2991043",
       "name": "Caris LeVert",
       "last_recorded_team": {
@@ -20552,65 +20198,6 @@
         "required_games": 10,
         "points_change": null,
         "fantasy_points_change": null
-      }
-    },
-    {
-      "player_id": "2993874",
-      "name": "Kyle Anderson",
-      "last_recorded_team": {
-        "id": "28",
-        "abbr": "TOR"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T00:30:00.000Z",
-        "end_utc": "2026-12-03T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909955",
-        "401909968",
-        "401909976",
-        "401910012",
-        "401910088"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 7.8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 11,
-        "required_games": 10,
-        "points_change": 0.8,
-        "fantasy_points_change": 1.6
       }
     },
     {
@@ -20850,65 +20437,6 @@
       }
     },
     {
-      "player_id": "4593016",
-      "name": "Quinten Post",
-      "last_recorded_team": {
-        "id": "29",
-        "abbr": "MEM"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-20T01:00:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
-      },
-      "game_ids": [
-        "401910019",
-        "401910036",
-        "401909321",
-        "401909331",
-        "401909453"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.2
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 4
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 15,
-        "required_games": 10,
-        "points_change": -0.2,
-        "fantasy_points_change": 0.4
-      }
-    },
-    {
       "player_id": "4593043",
       "name": "John Tonje",
       "last_recorded_team": {
@@ -21145,65 +20673,6 @@
       }
     },
     {
-      "player_id": "5105809",
-      "name": "Tarris Reed Jr.",
-      "last_recorded_team": {
-        "id": "24",
-        "abbr": "SAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-14T02:30:00.000Z",
-        "end_utc": "2026-12-01T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909302",
-        "401910027",
-        "401910045",
-        "401910052",
-        "401910066"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.8
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 3.8
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 8
-        }
-      },
-      "recent_form": {
-        "available": true,
-        "sample_size": 13,
-        "required_games": 10,
-        "points_change": -0.2,
-        "fantasy_points_change": 2.4
-      }
-    },
-    {
       "player_id": "6609",
       "name": "Khris Middleton",
       "last_recorded_team": {
@@ -21330,15 +20799,15 @@
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-26T01:00:00.000Z",
-        "end_utc": "2026-12-06T03:00:00.000Z"
+        "start_utc": "2026-11-29T21:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909321",
         "401910051",
         "401910069",
         "401910076",
-        "401909453"
+        "401909453",
+        "401937080"
       ],
       "metrics": {
         "points": {
@@ -21351,13 +20820,13 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.6
+          "average": 3
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 1
+          "average": 1.4
         },
         "three_pointers": {
           "available": true,
@@ -21369,15 +20838,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 12
+          "average": 13
         }
       },
       "recent_form": {
         "available": true,
-        "sample_size": 12,
+        "sample_size": 13,
         "required_games": 10,
         "points_change": 1,
-        "fantasy_points_change": 5.6
+        "fantasy_points_change": 6.6
       }
     },
     {
@@ -21437,65 +20906,6 @@
         "required_games": 10,
         "points_change": -9.6,
         "fantasy_points_change": -11.2
-      }
-    },
-    {
-      "player_id": "5105977",
-      "name": "Rasheer Fleming",
-      "last_recorded_team": {
-        "id": "21",
-        "abbr": "PHX"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T02:00:00.000Z",
-        "end_utc": "2026-12-06T20:30:00.000Z"
-      },
-      "game_ids": [
-        "401909958",
-        "401909962",
-        "401910018",
-        "401910083",
-        "401937096"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.6
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.8
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 7,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
       }
     },
     {
@@ -21617,65 +21027,6 @@
       }
     },
     {
-      "player_id": "2581184",
-      "name": "Anthony Gill",
-      "last_recorded_team": {
-        "id": "27",
-        "abbr": "WAS"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T00:00:00.000Z",
-        "end_utc": "2026-11-28T22:00:00.000Z"
-      },
-      "game_ids": [
-        "401909954",
-        "401909991",
-        "401909996",
-        "401910031",
-        "401910046"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1.4
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.4
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 7,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
-      }
-    },
-    {
       "player_id": "4596528",
       "name": "Lawson Lovering",
       "last_recorded_team": {
@@ -21735,101 +21086,42 @@
       }
     },
     {
-      "player_id": "4845363",
-      "name": "Cam Christie",
+      "player_id": "5105809",
+      "name": "Tarris Reed Jr.",
       "last_recorded_team": {
-        "id": "12",
-        "abbr": "LAC"
+        "id": "24",
+        "abbr": "SAS"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-09T02:00:00.000Z",
-        "end_utc": "2026-11-26T01:00:00.000Z"
+        "start_utc": "2026-11-22T01:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909950",
-        "401910006",
-        "401910022",
-        "401910025",
-        "401909321"
+        "401910027",
+        "401910045",
+        "401910052",
+        "401910066",
+        "401937080"
       ],
       "metrics": {
         "points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 1.2
+          "average": 1.4
         },
         "rebounds": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0.2
+          "average": 4.2
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
           "average": 0.2
-        },
-        "three_pointers": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.4
-        },
-        "fantasy_points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 2.6
-        }
-      },
-      "recent_form": {
-        "available": false,
-        "sample_size": 9,
-        "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
-      }
-    },
-    {
-      "player_id": "5170947",
-      "name": "AJ Johnson",
-      "last_recorded_team": {
-        "id": "3",
-        "abbr": "NOP"
-      },
-      "sample_size": 5,
-      "date_range": {
-        "start_utc": "2026-11-10T03:00:00.000Z",
-        "end_utc": "2026-11-22T01:00:00.000Z"
-      },
-      "game_ids": [
-        "401909959",
-        "401909972",
-        "401909300",
-        "401910000",
-        "401910027"
-      ],
-      "metrics": {
-        "points": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 1
-        },
-        "rebounds": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.6
-        },
-        "assists": {
-          "available": true,
-          "sample_size": 5,
-          "required_games": 5,
-          "average": 0.8
         },
         "three_pointers": {
           "available": true,
@@ -21841,15 +21133,15 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 2.6
+          "average": 5
         }
       },
       "recent_form": {
-        "available": false,
-        "sample_size": 7,
+        "available": true,
+        "sample_size": 14,
         "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
+        "points_change": -0.2,
+        "fantasy_points_change": -0.6
       }
     },
     {
@@ -22030,23 +21322,23 @@
       }
     },
     {
-      "player_id": "4683742",
-      "name": "Julian Reese",
+      "player_id": "4593016",
+      "name": "Quinten Post",
       "last_recorded_team": {
-        "id": "3",
-        "abbr": "NOP"
+        "id": "29",
+        "abbr": "MEM"
       },
       "sample_size": 5,
       "date_range": {
-        "start_utc": "2026-11-09T02:00:00.000Z",
-        "end_utc": "2026-11-17T01:00:00.000Z"
+        "start_utc": "2026-11-24T00:00:00.000Z",
+        "end_utc": "2026-12-09T02:30:00.000Z"
       },
       "game_ids": [
-        "401909950",
-        "401909959",
-        "401909972",
-        "401909300",
-        "401910000"
+        "401910036",
+        "401909321",
+        "401909331",
+        "401909453",
+        "401937080"
       ],
       "metrics": {
         "points": {
@@ -22059,33 +21351,33 @@
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 1
+          "average": 2.2
         },
         "assists": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0.2
+          "average": 0.4
         },
         "three_pointers": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 0
+          "average": 0.2
         },
         "fantasy_points": {
           "available": true,
           "sample_size": 5,
           "required_games": 5,
-          "average": 4.2
+          "average": 3.2
         }
       },
       "recent_form": {
-        "available": false,
-        "sample_size": 6,
+        "available": true,
+        "sample_size": 16,
         "required_games": 10,
-        "points_change": null,
-        "fantasy_points_change": null
+        "points_change": -1.8,
+        "fantasy_points_change": -0.6
       }
     },
     {
@@ -22740,6 +22032,6 @@
   ],
   "source": {
     "index_path": "data/player-game-history/index.json",
-    "index_sha256": "4b99b0e6618b5e301283c8fe2ca27bb95e8db98bfd758f39654f4156c48c4ce5"
+    "index_sha256": "1e89aaeb7e341fb085ccc982e675a60a8ec6d84de14a6473c66a4bdd35433c13"
   }
 }
