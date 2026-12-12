@@ -9,6 +9,8 @@ on:
       - '.github/workflows/daily-audit.yml'
       - 'tests/home_rail_states.test.cjs'
       - 'scripts/daily_tracker.cjs'
+      - 'build_predictions.py'
+      - 'scripts/build_official_availability.py'
       - 'tests/daily_audit.test.cjs'
   # The game-data producer can finish after an audit starts. Re-run this
   # audited lock pipeline on its successful completion, using fresh main.
@@ -69,6 +71,20 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_official_availability.py -v
           node --test tests/roster_strength_v18.test.cjs
+      - name: Revalidate stale schedule for an eligible unlocked slate
+        shell: bash
+        run: |
+          set -euo pipefail
+          needs_refresh=$(node scripts/daily_tracker.cjs needs-schedule-refresh)
+          if [ "$needs_refresh" != true ]; then exit 0; fi
+          feed="$RUNNER_TEMP/pretip-games.json"
+          cp data/games.json "$feed"
+          if python -m pip install --disable-pip-version-check 'requests>=2,<3' &&
+            timeout 180s python build_predictions.py --output "$feed"; then
+            printf 'NBA_LOCK_GAMES_FILE=%s\n' "$feed" >> "$GITHUB_ENV"
+          else
+            echo '::warning title=Pre-tip schedule refresh failed::Existing freshness guards remain active; final result ingestion can continue.'
+          fi
       - name: Refresh official NBA roster/injury evidence (fail closed)
         run: python scripts/build_official_availability.py
       - name: Test lock, timezone and scoring rules

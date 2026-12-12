@@ -81,3 +81,20 @@ def test_postponed_zero_zero_and_nba_cup_final_excluded():
     cup = event("401809839")
     cup["competitions"][0]["notes"] = [{"headline": "NBA Cup Championship"}]
     assert pred.parse_events({"events": [postponed, cup]}) == []
+
+
+def test_successful_revalidation_advances_timestamp_even_when_schedule_is_unchanged(tmp_path, monkeypatch):
+    import json
+    import sys
+
+    output = tmp_path / "games.json"
+    games = [{"id": "1", "status": "scheduled"}]
+    old = {"built_at_utc": "2026-12-10T01:46:15Z", "games": games, "coverage": {"baseline_season": 2026}, "source": {}}
+    new = {**old, "built_at_utc": "2026-12-10T21:25:00Z"}
+    output.write_text(json.dumps(old))
+    monkeypatch.setattr(pred, "build", lambda *_: new)
+    monkeypatch.setattr(sys, "argv", ["build_predictions.py", "--output", str(output)])
+
+    pred.main()
+
+    assert json.loads(output.read_text()) == new

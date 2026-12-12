@@ -240,7 +240,8 @@ def unavailable(reason):
       "note":f"Official roster/injury ingestion did not pass strict validation: {reason}"[:320]}
 
 def build(now):
-    schedule=json.loads((ROOT/"data"/"games.json").read_text())
+    schedule_path = Path(os.environ.get("NBA_LOCK_GAMES_FILE") or ROOT/"data"/"games.json")
+    schedule=json.loads(schedule_path.read_text())
     games=[g for g in schedule.get("games",[]) if g.get("status")=="scheduled" and
            0< (datetime.fromisoformat(g["date"].replace("Z","+00:00"))-now).total_seconds()<24*3600]
     if not games:raise ValueError("No scheduled games in next 24 hours")

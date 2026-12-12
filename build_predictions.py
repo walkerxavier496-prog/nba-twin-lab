@@ -215,11 +215,7 @@ def main():
         try:
             old = json.loads(args.output.read_text(encoding="utf-8"))
             record_final_observations(payload, old)
-            if (old.get("games") == payload["games"] and
-                    old.get("coverage") == payload["coverage"] and
-                    old.get("source") == payload["source"]):
-                print("No changes in verified schedule or results; keeping existing file")
-                return
+            # The timestamp records successful validation, even on no-change days.
         except (ValueError, OSError):
             pass
     args.output.parent.mkdir(parents=True, exist_ok=True)

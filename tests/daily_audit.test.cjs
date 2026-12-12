@@ -245,3 +245,16 @@ test('new daily locks verify embedded challenger probabilities without a legacy 
   assert.throws(() => T.verifyReviewProbabilities(missing, null, review),
     /Unexpected graded challenge model.*m1_elo/);
 });
+
+test('stale schedule gets one refresh opportunity only within the unlocked pretip window', () => {
+  const date = '2026-12-11';
+  const first = '2026-12-11T00:00:00Z';
+  const feed = { built_at_utc: '2026-12-10T01:46:15Z', games: [{ date: first, status: 'scheduled' }] };
+  const beforeTip = Date.parse('2026-12-10T21:25:00Z');
+  assert.equal(T.needsScheduleRefresh(feed, date, beforeTip), true);
+  assert.equal(T.needsScheduleRefresh({ ...feed, built_at_utc: '2026-12-10T21:00:00Z' }, date, beforeTip), false);
+  assert.equal(T.needsScheduleRefresh(feed, date, Date.parse('2026-12-10T19:59:00Z')), false);
+  assert.equal(T.needsScheduleRefresh(feed, date, Date.parse(first)), false);
+  assert.equal(T.needsScheduleRefresh(feed, date, beforeTip, true), false);
+  assert.equal(T.needsScheduleRefresh({ ...feed, games: [{ date: first, status: 'live' }] }, date, beforeTip), false);
+});

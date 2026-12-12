@@ -14,6 +14,7 @@ const SM = require('../predict/score-machine.js');
 const ROOT = path.join(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const AUDIT = path.join(ROOT, 'audit');
+const GAME_FEED = process.env.NBA_LOCK_GAMES_FILE || path.join(DATA, 'games.json');
 const SUMMARY_ENDPOINT = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary';
 // Github scheduled jobs can arrive late or be skipped; use a wider but strictly
 // pre-tip lock window. Source freshness and first-tip checks remain mandatory.
@@ -231,8 +232,23 @@ function assertFresh(label, source, now, maxHours, firstTip, field = 'built_at_u
   return new Date(timestamp).toISOString();
 }
 
+function needsScheduleRefresh(gameData, date, now, alreadyLocked = false) {
+  if (alreadyLocked) return false;
+  const target = (gameData.games || []).filter(game => A.melbourneDate(game.date) === date);
+  if (!target.length || target.some(game => game.status !== 'scheduled')) return false;
+  const firstTip = Math.min(...target.map(game => Date.parse(game.date)));
+  const minutesBefore = (firstTip - now) / 60000;
+  if (!(minutesBefore >= LOCK_MINUTES_BEFORE_TIP && minutesBefore <= LOCK_MAX_MINUTES_BEFORE_TIP)) return false;
+  try {
+    assertFresh('Schedule/results', gameData, now, MAX_GAME_FEED_AGE_HOURS, firstTip);
+    return false;
+  } catch {
+    return true;
+  }
+}
+
 function buildLock({ date, now, simulations = DEFAULT_SIMULATIONS }) {
-  const gameData = readJson(path.join(DATA, 'games.json'));
+  const gameData = readJson(GAME_FEED);
   const snapshot = readJson(path.join(DATA, 'v7-current.json'));
   const context = readJson(path.join(DATA, 'context.json'));
   const rosterPriors = readJson(path.join(DATA, 'roster-priors.json'));
@@ -708,7 +724,7 @@ async function run(options) {
     } catch (error) {
       if (error.code === 'OUTSIDE_WINDOW') console.log(`No lock written: ${error.message}`);
       else {
-        const gameData = readJson(path.join(DATA, 'games.json'));
+        const gameData = readJson(GAME_FEED);
         const target = (gameData.games || []).filter(game => A.melbourneDate(game.date) === date);
         const firstTip = target.length ? Math.min(...target.map(game => Date.parse(game.date))) : null;
         if (firstTip && now > firstTip + 10 * 60000) console.error(`LOCK GAP ${date}: ${error.message}`);
@@ -733,6 +749,11 @@ async function main() {
     date: options.date || A.melbourneDate(options.now || Date.now()),
     now: Date.parse(options.now || new Date().toISOString()), simulations: options.simulations || DEFAULT_SIMULATIONS,
   }), null, 2));
+  else if (options.command === 'needs-schedule-refresh') {
+    const now = Date.now();
+    const date = options.date || process.env.TRACKER_DATE || A.melbourneDate(now);
+    console.log(needsScheduleRefresh(readJson(GAME_FEED), date, now, Boolean(lockForDate(date))));
+  }
   else if (options.command === 'index') buildLedger(Date.parse(options.now || new Date().toISOString()));
   else if (options.command === 'verify') verifyAll();
   else throw new Error(`Unknown command: ${options.command}`);
@@ -741,7 +762,7 @@ async function main() {
 if (require.main === module) main().catch(error => { console.error(error.stack || error.message); process.exit(1); });
 
 module.exports = {
-  buildLock, buildReview, buildLedger, buildPerformanceCentre, processFinalGames, derivedReviewForDate,
+  needsScheduleRefresh, buildLock, buildReview, buildLedger, buildPerformanceCentre, processFinalGames, derivedReviewForDate,
   verifyAll, verifyChallengeLink, verifyReviewProbabilities, reviewWindowOpen, v9Projections, contextProfiles, trainedScoreMachine, gameReviewFile,
   LOCK_MINUTES_BEFORE_TIP, LOCK_MAX_MINUTES_BEFORE_TIP,
 };
