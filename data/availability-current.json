@@ -1,9 +1,613 @@
 {
   "schema": "nba-twin-lab-availability-v18",
-  "status": "unavailable",
+  "status": "verified",
   "strict_no_future_data": true,
-  "published_at_utc": null,
-  "source": null,
-  "games": [],
-  "note": "Official roster/injury ingestion did not pass strict validation: Ambiguous NBA official injury name Jordan Miller on LAL"
+  "published_at_utc": "2026-12-12T19:30:00Z",
+  "built_at_utc": "2026-12-12T19:36:22.664702Z",
+  "source": {
+    "type": "official",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf",
+    "league_roster": "https://www.nba.com/team/{team-id}/roster",
+    "sha256": "a31571aa75cbaec1a673cd25a5b27552dce0210aec8c94e72b6d21b5b622053e",
+    "team_rosters": [
+      "https://www.nba.com/team/1610612737/roster",
+      "https://www.nba.com/team/1610612766/roster",
+      "https://www.nba.com/team/1610612739/roster",
+      "https://www.nba.com/team/1610612743/roster",
+      "https://www.nba.com/team/1610612744/roster",
+      "https://www.nba.com/team/1610612763/roster",
+      "https://www.nba.com/team/1610612748/roster",
+      "https://www.nba.com/team/1610612749/roster",
+      "https://www.nba.com/team/1610612750/roster",
+      "https://www.nba.com/team/1610612752/roster",
+      "https://www.nba.com/team/1610612753/roster",
+      "https://www.nba.com/team/1610612755/roster",
+      "https://www.nba.com/team/1610612756/roster",
+      "https://www.nba.com/team/1610612757/roster",
+      "https://www.nba.com/team/1610612762/roster",
+      "https://www.nba.com/team/1610612764/roster"
+    ]
+  },
+  "games": [
+    {
+      "game_id": "401910090",
+      "injury_report_verified": true,
+      "teams": {
+        "MIL": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1630579",
+            "1643415",
+            "1626167",
+            "1629018",
+            "1642276",
+            "1629639",
+            "1627747",
+            "1631157",
+            "1643417",
+            "1628398",
+            "1642880",
+            "1631260",
+            "1631172",
+            "1642881",
+            "1631170",
+            "1642857",
+            "1642504",
+            "1631250"
+          ],
+          "injuries": [
+            {
+              "player_id": "1642857",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642880",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1628398",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642881",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629018",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1626167",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612749/roster"
+        },
+        "MEM": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1642377",
+            "1630590",
+            "1629660",
+            "203924",
+            "1643563",
+            "1642914",
+            "1641744",
+            "1631200",
+            "1641765",
+            "1642942",
+            "1641707",
+            "1642907",
+            "1642285",
+            "1643409",
+            "1630191",
+            "1643510",
+            "1642366",
+            "1641713"
+          ],
+          "injuries": [
+            {
+              "player_id": "1643409",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641713",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629660",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643510",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643563",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612763/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910091",
+      "injury_report_verified": true,
+      "teams": {
+        "CHA": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1626220",
+            "1629675",
+            "1629684",
+            "1629632",
+            "1642883",
+            "1643515",
+            "1642851",
+            "1628960",
+            "1642369",
+            "1641750",
+            "1631217",
+            "1641790",
+            "203471",
+            "1643573",
+            "1643419",
+            "1641706",
+            "1642275",
+            "1642862"
+          ],
+          "injuries": [
+            {
+              "player_id": "1642369",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643573",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641790",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642851",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643419",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612766/roster"
+        },
+        "WAS": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1641731",
+            "1641774",
+            "1630544",
+            "1629027",
+            "1643407",
+            "1642364",
+            "1642267",
+            "1629028",
+            "1630551",
+            "1642848",
+            "1630264",
+            "1642273",
+            "1642578",
+            "1642259",
+            "203114",
+            "203076",
+            "1642860",
+            "1643590"
+          ],
+          "injuries": [
+            {
+              "player_id": "1629028",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1630551",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641774",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642364",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612764/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910092",
+      "injury_report_verified": true,
+      "teams": {
+        "ORL": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1641710",
+            "1628371",
+            "1628975",
+            "1630217",
+            "1630591",
+            "1631094",
+            "1629645",
+            "1631288",
+            "202696",
+            "1642859",
+            "1630658",
+            "1630532",
+            "1641783",
+            "1643593",
+            "1631457",
+            "1628976",
+            "1629048",
+            "1642869"
+          ],
+          "injuries": [
+            {
+              "player_id": "1631094",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1630658",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1628371",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1631457",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1643593",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642869",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612753/roster"
+        },
+        "PHI": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1630178",
+            "1642889",
+            "203484",
+            "1629014",
+            "1627759",
+            "1631126",
+            "1642348",
+            "1641712",
+            "203954",
+            "2544",
+            "1631230",
+            "1641737",
+            "1631133",
+            "1629731",
+            "1630574",
+            "1642845",
+            "1629605"
+          ],
+          "injuries": [
+            {
+              "player_id": "1627759",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642348",
+              "status": "AVAILABLE"
+            },
+            {
+              "player_id": "1630574",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612755/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910093",
+      "injury_report_verified": true,
+      "teams": {
+        "GSW": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1627780",
+            "1642865",
+            "1641764",
+            "1642954",
+            "1630541",
+            "204001",
+            "1629001",
+            "202710",
+            "1630314",
+            "1630611",
+            "1643018",
+            "201143",
+            "203110",
+            "1629646",
+            "201939",
+            "1627777",
+            "1642502",
+            "1643633"
+          ],
+          "injuries": [
+            {
+              "player_id": "1629646",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "202710",
+              "status": "OUT"
+            },
+            {
+              "player_id": "203110",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629001",
+              "status": "PROBABLE"
+            },
+            {
+              "player_id": "1630541",
+              "status": "OUT"
+            },
+            {
+              "player_id": "204001",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612744/roster"
+        },
+        "CLE": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "201935",
+            "1628418",
+            "1630596",
+            "1630241",
+            "1631212",
+            "1641854",
+            "1643509",
+            "1631215",
+            "1642281",
+            "1642878",
+            "1628386",
+            "1626209",
+            "1641772",
+            "1628378",
+            "1643113",
+            "1641807",
+            "1643640"
+          ],
+          "injuries": [
+            {
+              "player_id": "1631215",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641854",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1643509",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1641772",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643640",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612739/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910095",
+      "injury_report_verified": true,
+      "teams": {
+        "MIN": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1628978",
+            "1630163",
+            "1630183",
+            "1630545",
+            "1630162",
+            "1641740",
+            "1630538",
+            "1642262",
+            "1630245",
+            "1642389",
+            "1642866",
+            "1641780",
+            "1630228",
+            "203497",
+            "1642912",
+            "1626168",
+            "1642911"
+          ],
+          "injuries": [
+            {
+              "player_id": "1630163",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642866",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1641740",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1628978",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1630162",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1630545",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "1642911",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612750/roster"
+        },
+        "PHX": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1642346",
+            "1631166",
+            "1628415",
+            "1627749",
+            "1628379",
+            "1642863",
+            "1642345",
+            "1631221",
+            "1626164",
+            "1631123",
+            "1643520",
+            "1642853",
+            "1628970",
+            "1630692",
+            "1631109",
+            "1641871",
+            "1630311"
+          ],
+          "injuries": [
+            {
+              "player_id": "1628379",
+              "status": "DOUBTFUL"
+            },
+            {
+              "player_id": "1631109",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612756/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910096",
+      "injury_report_verified": true,
+      "teams": {
+        "DEN": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1631128",
+            "1641715",
+            "1631124",
+            "1628963",
+            "1626145",
+            "1642350",
+            "1642948",
+            "201942",
+            "1643813",
+            "1643624",
+            "1641747",
+            "203999",
+            "1642461",
+            "1630192",
+            "1629661",
+            "1627750",
+            "203932"
+          ],
+          "injuries": [
+            {
+              "player_id": "1641747",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643624",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1642461",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641715",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612743/roster"
+        },
+        "UTA": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1643265",
+            "1631127",
+            "1641723",
+            "1642271",
+            "1641718",
+            "1630182",
+            "1642268",
+            "1629004",
+            "1629637",
+            "1642846",
+            "1628991",
+            "1629006",
+            "1643408",
+            "1628374",
+            "1630560",
+            "1641729",
+            "203994",
+            "1628964"
+          ],
+          "injuries": [
+            {
+              "player_id": "1643265",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1641723",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1631127",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1628991",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629004",
+              "status": "QUESTIONABLE"
+            },
+            {
+              "player_id": "203994",
+              "status": "QUESTIONABLE"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612762/roster"
+        }
+      }
+    }
+  ],
+  "note": "NBA.com active roster and NBA official PDF at recorded cutoff; unlisted not assumed healthy"
 }
