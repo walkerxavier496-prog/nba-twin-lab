@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-audit-ledger-v2",
-  "generated_at_utc": "2026-12-13T05:19:34.038Z",
+  "generated_at_utc": "2026-12-13T05:40:33.476Z",
   "timezone": "Australia/Melbourne",
   "production_policy": "production_elo_v7 remains production; research models are comparisons only and are never promoted automatically",
   "entries": [
@@ -12935,10 +12935,10 @@
     },
     {
       "melbourne_date": "2026-12-13",
-      "status": "partially_reviewed",
+      "status": "reviewed",
       "game_count": 8,
-      "reviewed_game_count": 7,
-      "pending_game_count": 1,
+      "reviewed_game_count": 8,
+      "pending_game_count": 0,
       "player_projection_count": 190,
       "locked_at_utc": "2026-12-12T19:36:39.825Z",
       "locked_at_melbourne": "Sunday 13 December 2026 at 6:36:39 am AEDT",
@@ -12946,19 +12946,19 @@
       "lock_sha256": "51d7e29dc19a536c94abb711c9ad876438800fb49229464e68e881683d861abb",
       "lock_integrity_sha256": "d50bb4ac4df44689c24199864b2b10b62803f3ac9c2e901fd3657d03b83b398f",
       "review_path": "audit/reviews/2026-12-13/review.json",
-      "review_sha256": "86dfec23ff176953769d1953b24cfbafa05c61f97c793d759934a2f461925215",
+      "review_sha256": "ae33ea455da7923077389e9c32631af6c24ac809e7a18866217463140ce16a9a",
       "summary": {
         "models": {
           "production_elo_v7": {
             "label": "Production Elo v7",
-            "count": 7,
-            "accuracy": 0.5714285714285714,
-            "brier": 0.20376325640545814,
-            "log_loss": 0.5889805563626657,
-            "score_mae_per_team": 12.48186378886021,
-            "margin_mae": 11.99277347477197,
-            "mean_confidence": 0.6548369906413259,
-            "confidence_gap": 0.08340841921275455,
+            "count": 8,
+            "accuracy": 0.5,
+            "brier": 0.22157485323872217,
+            "log_loss": 0.6263315986358458,
+            "score_mae_per_team": 11.488514558025221,
+            "margin_mae": 11.62744427597055,
+            "mean_confidence": 0.6465367717471889,
+            "confidence_gap": 0.14653677174718893,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -12971,8 +12971,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 2,
-                "mean_probability": 0.5473435936587487,
+                "count": 3,
+                "mean_probability": 0.5610408089352424,
                 "observed_rate": 0
               },
               {
@@ -12993,14 +12993,14 @@
           },
           "possession_monte_carlo_v5": {
             "label": "Possession Monte Carlo v5",
-            "count": 7,
-            "accuracy": 0.7142857142857143,
-            "brier": 0.2137418325,
-            "log_loss": 0.6191252501081274,
-            "score_mae_per_team": 12.664360714285715,
-            "margin_mae": 12.30065,
-            "mean_confidence": 0.5790357142857142,
-            "confidence_gap": -0.1352500000000001,
+            "count": 8,
+            "accuracy": 0.625,
+            "brier": 0.2201257484375,
+            "log_loss": 0.6320823420558159,
+            "score_mae_per_team": 11.55214375,
+            "margin_mae": 11.704725,
+            "mean_confidence": 0.5709812499999999,
+            "confidence_gap": -0.054018750000000115,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13020,9 +13020,9 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 3,
-                "mean_probability": 0.5668333333333333,
-                "observed_rate": 0.3333333333333333
+                "count": 4,
+                "mean_probability": 0.5537749999999999,
+                "observed_rate": 0.25
               },
               {
                 "low": 0.6,
@@ -13035,14 +13035,14 @@
           },
           "joint_score_margin_v1": {
             "label": "One Machine · Joint score and margin research v1",
-            "count": 7,
-            "accuracy": 0.8571428571428571,
-            "brier": 0.18953104438026908,
-            "log_loss": 0.5647932799205874,
-            "score_mae_per_team": 12.093109949188346,
-            "margin_mae": 11.457740121334334,
-            "mean_confidence": 0.597208094673139,
-            "confidence_gap": -0.25993476246971814,
+            "count": 8,
+            "accuracy": 0.75,
+            "brier": 0.2024479889379584,
+            "log_loss": 0.5915789691880359,
+            "score_mae_per_team": 11.101501087352597,
+            "margin_mae": 11.06558236979313,
+            "mean_confidence": 0.5902035213125251,
+            "confidence_gap": -0.15979647868747493,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13062,8 +13062,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 1,
-                "mean_probability": 0.5687740998666017,
+                "count": 2,
+                "mean_probability": 0.5549728038274147,
                 "observed_rate": 0
               },
               {
@@ -13084,14 +13084,14 @@
           },
           "roster_beta_v1": {
             "label": "Roster-aware beta v1",
-            "count": 7,
-            "accuracy": 0.5714285714285714,
-            "brier": 0.2167374584382658,
-            "log_loss": 0.6170139362009781,
+            "count": 8,
+            "accuracy": 0.5,
+            "brier": 0.23240257595970018,
+            "log_loss": 0.649778901292239,
             "score_mae_per_team": null,
             "margin_mae": null,
-            "mean_confidence": 0.6313983449570403,
-            "confidence_gap": 0.059969773528468884,
+            "mean_confidence": 0.6255807503767962,
+            "confidence_gap": 0.12558075037679617,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13111,8 +13111,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 1,
-                "mean_probability": 0.5161126118633896,
+                "count": 2,
+                "mean_probability": 0.5504851000892388,
                 "observed_rate": 0
               },
               {
@@ -13133,14 +13133,14 @@
           },
           "m1_elo": {
             "label": "M1 · Elo baseline",
-            "count": 7,
-            "accuracy": 0.5714285714285714,
-            "brier": 0.20376325640545814,
-            "log_loss": 0.5889805563626657,
-            "score_mae_per_team": 12.48186378886021,
-            "margin_mae": 11.99277347477197,
-            "mean_confidence": 0.6548369906413259,
-            "confidence_gap": 0.08340841921275455,
+            "count": 8,
+            "accuracy": 0.5,
+            "brier": 0.22157485323872217,
+            "log_loss": 0.6263315986358458,
+            "score_mae_per_team": 11.488514558025221,
+            "margin_mae": 11.62744427597055,
+            "mean_confidence": 0.6465367717471889,
+            "confidence_gap": 0.14653677174718893,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13153,8 +13153,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 2,
-                "mean_probability": 0.5473435936587487,
+                "count": 3,
+                "mean_probability": 0.5610408089352424,
                 "observed_rate": 0
               },
               {
@@ -13175,14 +13175,14 @@
           },
           "m2_science": {
             "label": "M2 · Basketball Science",
-            "count": 7,
-            "accuracy": 0.7142857142857143,
-            "brier": 0.18720338773335457,
-            "log_loss": 0.5566916269614142,
+            "count": 8,
+            "accuracy": 0.75,
+            "brier": 0.1926603730959028,
+            "log_loss": 0.5689609793065116,
             "score_mae_per_team": null,
             "margin_mae": null,
-            "mean_confidence": 0.6261372222636724,
-            "confidence_gap": -0.08814849202204189,
+            "mean_confidence": 0.612810298388474,
+            "confidence_gap": -0.137189701611526,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13195,8 +13195,8 @@
               {
                 "low": 0.4,
                 "high": 0.5,
-                "count": 1,
-                "mean_probability": 0.4695802475901699,
+                "count": 2,
+                "mean_probability": 0.47502920816404254,
                 "observed_rate": 0
               },
               {
@@ -13224,14 +13224,14 @@
           },
           "m3_player_roster": {
             "label": "M3 · Player / Roster",
-            "count": 7,
-            "accuracy": 0.5714285714285714,
-            "brier": 0.21679616485766512,
-            "log_loss": 0.6173706096525422,
+            "count": 8,
+            "accuracy": 0.5,
+            "brier": 0.23172016171430224,
+            "log_loss": 0.6485825010656548,
             "score_mae_per_team": null,
             "margin_mae": null,
-            "mean_confidence": 0.6286698644484235,
-            "confidence_gap": 0.057241293019852146,
+            "mean_confidence": 0.6225632980242186,
+            "confidence_gap": 0.12256329802421861,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13251,8 +13251,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 2,
-                "mean_probability": 0.5580914919589185,
+                "count": 3,
+                "mean_probability": 0.5653334389908736,
                 "observed_rate": 0
               },
               {
@@ -13273,14 +13273,14 @@
           },
           "m4_monte_carlo": {
             "label": "M4 · Possession Monte Carlo",
-            "count": 7,
-            "accuracy": 0.42857142857142855,
-            "brier": 0.24533227964285706,
-            "log_loss": 0.6827493501227384,
-            "score_mae_per_team": 12.754325000000003,
-            "margin_mae": 13.683621428571428,
-            "mean_confidence": 0.5683642857142858,
-            "confidence_gap": 0.13979285714285722,
+            "count": 8,
+            "accuracy": 0.375,
+            "brier": 0.24810918999999992,
+            "log_loss": 0.6884377260665853,
+            "score_mae_per_team": 11.76463125,
+            "margin_mae": 12.936237499999999,
+            "mean_confidence": 0.561975,
+            "confidence_gap": 0.186975,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13293,8 +13293,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 4,
-                "mean_probability": 0.550225,
+                "count": 5,
+                "mean_probability": 0.54363,
                 "observed_rate": 0
               },
               {
@@ -13308,14 +13308,14 @@
           },
           "m5_regularized_ml": {
             "label": "M5 · Regularized ML",
-            "count": 7,
-            "accuracy": 0.7142857142857143,
-            "brier": 0.1914175356545282,
-            "log_loss": 0.5668448792949744,
+            "count": 8,
+            "accuracy": 0.625,
+            "brier": 0.20471717413983004,
+            "log_loss": 0.5946205511551159,
             "score_mae_per_team": null,
             "margin_mae": null,
-            "mean_confidence": 0.63226272662745,
-            "confidence_gap": -0.08202298765826432,
+            "mean_confidence": 0.6214453811447592,
+            "confidence_gap": -0.0035546188552407765,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13335,8 +13335,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 1,
-                "mean_probability": 0.5553281370108006,
+                "count": 2,
+                "mean_probability": 0.550526049888362,
                 "observed_rate": 0
               },
               {
@@ -13357,14 +13357,14 @@
           },
           "m6_ensemble": {
             "label": "M6 · Nested weighted ensemble",
-            "count": 7,
-            "accuracy": 0.7142857142857143,
-            "brier": 0.1998953732874118,
-            "log_loss": 0.5835579077470984,
+            "count": 8,
+            "accuracy": 0.625,
+            "brier": 0.21413969206174532,
+            "log_loss": 0.61329913547654,
             "score_mae_per_team": null,
             "margin_mae": null,
-            "mean_confidence": 0.631415189214005,
-            "confidence_gap": -0.08287052507170933,
+            "mean_confidence": 0.6225161782528559,
+            "confidence_gap": -0.0024838217471441215,
             "confidence_assessment": "insufficient_sample",
             "calibration": [
               {
@@ -13384,8 +13384,8 @@
               {
                 "low": 0.5,
                 "high": 0.6,
-                "count": 1,
-                "mean_probability": 0.5704256280496448,
+                "count": 2,
+                "mean_probability": 0.5653243647872284,
                 "observed_rate": 0
               },
               {
@@ -13407,24 +13407,24 @@
         },
         "player_stats": {
           "pts": {
-            "count": 144,
-            "mae": 4.794246102814757
+            "count": 162,
+            "mae": 4.973001917776206
           },
           "reb": {
-            "count": 144,
-            "mae": 1.8828236059469583
+            "count": 162,
+            "mae": 2.0085073106660554
           },
           "ast": {
-            "count": 144,
-            "mae": 1.4728677623269588
+            "count": 162,
+            "mae": 1.540108720415435
           },
           "three_pm": {
-            "count": 144,
-            "mae": 0.9662223940897958
+            "count": 162,
+            "mae": 0.9900741106204051
           },
           "minutes": {
-            "count": 144,
-            "mae": 4.013220763888891
+            "count": 162,
+            "mae": 4.427191111111114
           }
         },
         "v18_roster_strength": {
@@ -13442,14 +13442,14 @@
     "models": {
       "production_elo_v7": {
         "label": "Production Elo v7",
-        "count": 181,
-        "accuracy": 0.6629834254143646,
-        "brier": 0.21171006808411744,
-        "log_loss": 0.6142933718663071,
-        "score_mae_per_team": 9.952273855239149,
-        "margin_mae": 11.772836361536884,
-        "mean_confidence": 0.7097756002811092,
-        "confidence_gap": 0.046792174866744585,
+        "count": 182,
+        "accuracy": 0.6593406593406593,
+        "brier": 0.21244933161701554,
+        "log_loss": 0.6157960945184049,
+        "score_mae_per_team": 9.92250899857399,
+        "margin_mae": 11.757986380893058,
+        "mean_confidence": 0.7091088950020275,
+        "confidence_gap": 0.04976823566136812,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13490,9 +13490,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 25,
-            "mean_probability": 0.5502605576637463,
-            "observed_rate": 0.48
+            "count": 26,
+            "mean_probability": 0.5517288146569956,
+            "observed_rate": 0.46153846153846156
           },
           {
             "low": 0.6,
@@ -13526,14 +13526,14 @@
       },
       "possession_monte_carlo_v5": {
         "label": "Possession Monte Carlo v5",
-        "count": 181,
-        "accuracy": 0.6961325966850829,
-        "brier": 0.21148519110331496,
-        "log_loss": 0.6131859115881786,
-        "score_mae_per_team": 9.986501574585633,
-        "margin_mae": 11.70532966850828,
-        "mean_confidence": 0.6099708839779004,
-        "confidence_gap": -0.08616171270718243,
+        "count": 182,
+        "accuracy": 0.6923076923076923,
+        "brier": 0.21177820192142863,
+        "log_loss": 0.6137880878195052,
+        "score_mae_per_team": 9.952326428571427,
+        "margin_mae": 11.682406153846147,
+        "mean_confidence": 0.609446868131868,
+        "confidence_gap": -0.0828608241758243,
         "confidence_assessment": "underconfident",
         "calibration": [
           {
@@ -13560,9 +13560,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 48,
-            "mean_probability": 0.5483564583333334,
-            "observed_rate": 0.6041666666666666
+            "count": 49,
+            "mean_probability": 0.5476675510204082,
+            "observed_rate": 0.5918367346938775
           },
           {
             "low": 0.6,
@@ -13582,14 +13582,14 @@
       },
       "roster_beta_v1": {
         "label": "Roster-aware beta v1",
-        "count": 181,
-        "accuracy": 0.6629834254143646,
-        "brier": 0.2099545008690231,
-        "log_loss": 0.6080043593416264,
+        "count": 182,
+        "accuracy": 0.6593406593406593,
+        "brier": 0.21068034646100509,
+        "log_loss": 0.609494080756953,
         "score_mae_per_team": null,
         "margin_mae": null,
-        "mean_confidence": 0.6823642118652065,
-        "confidence_gap": 0.019380786450841847,
+        "mean_confidence": 0.6818284611863596,
+        "confidence_gap": 0.022487801845700317,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13623,9 +13623,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 25,
-            "mean_probability": 0.5536694288023759,
-            "observed_rate": 0.48
+            "count": 26,
+            "mean_probability": 0.5548689733990186,
+            "observed_rate": 0.46153846153846156
           },
           {
             "low": 0.6,
@@ -13659,14 +13659,14 @@
       },
       "m1_elo": {
         "label": "M1 · Elo baseline",
-        "count": 181,
-        "accuracy": 0.6629834254143646,
-        "brier": 0.21171006808411744,
-        "log_loss": 0.6142933718663071,
-        "score_mae_per_team": 9.952273855239149,
-        "margin_mae": 11.772836361536884,
-        "mean_confidence": 0.7097756002811092,
-        "confidence_gap": 0.046792174866744585,
+        "count": 182,
+        "accuracy": 0.6593406593406593,
+        "brier": 0.21244933161701554,
+        "log_loss": 0.6157960945184049,
+        "score_mae_per_team": 9.92250899857399,
+        "margin_mae": 11.757986380893058,
+        "mean_confidence": 0.7091088950020275,
+        "confidence_gap": 0.04976823566136812,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13707,9 +13707,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 25,
-            "mean_probability": 0.5502605576637463,
-            "observed_rate": 0.48
+            "count": 26,
+            "mean_probability": 0.5517288146569956,
+            "observed_rate": 0.46153846153846156
           },
           {
             "low": 0.6,
@@ -13743,14 +13743,14 @@
       },
       "m2_science": {
         "label": "M2 · Basketball Science",
-        "count": 181,
-        "accuracy": 0.6795580110497238,
-        "brier": 0.2079951149455157,
-        "log_loss": 0.6036378871003196,
+        "count": 182,
+        "accuracy": 0.6813186813186813,
+        "brier": 0.20812074217457188,
+        "log_loss": 0.6039192528070333,
         "score_mae_per_team": null,
         "margin_mae": null,
-        "mean_confidence": 0.6877767957283968,
-        "confidence_gap": 0.008218784678672986,
+        "mean_confidence": 0.6868523179016588,
+        "confidence_gap": 0.0055336365829774525,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13784,9 +13784,9 @@
           {
             "low": 0.4,
             "high": 0.5,
-            "count": 27,
-            "mean_probability": 0.4602036263040982,
-            "observed_rate": 0.48148148148148145
+            "count": 28,
+            "mean_probability": 0.460927717105306,
+            "observed_rate": 0.4642857142857143
           },
           {
             "low": 0.5,
@@ -13827,14 +13827,14 @@
       },
       "m3_player_roster": {
         "label": "M3 · Player / Roster",
-        "count": 181,
-        "accuracy": 0.6685082872928176,
-        "brier": 0.2100478154358735,
-        "log_loss": 0.6080994038582779,
+        "count": 182,
+        "accuracy": 0.6648351648351648,
+        "brier": 0.2107408941406806,
+        "log_loss": 0.6095222958203612,
         "score_mae_per_team": null,
         "margin_mae": null,
-        "mean_confidence": 0.6834888254837976,
-        "confidence_gap": 0.014980538190979997,
+        "mean_confidence": 0.6829192018990228,
+        "confidence_gap": 0.01808403706385797,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13868,9 +13868,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 25,
-            "mean_probability": 0.55301383739372,
-            "observed_rate": 0.44
+            "count": 26,
+            "mean_probability": 0.5540447410729917,
+            "observed_rate": 0.4230769230769231
           },
           {
             "low": 0.6,
@@ -13904,14 +13904,14 @@
       },
       "m4_monte_carlo": {
         "label": "M4 · Possession Monte Carlo",
-        "count": 181,
-        "accuracy": 0.6408839779005525,
-        "brier": 0.2261912024447514,
-        "log_loss": 0.6439768482051645,
-        "score_mae_per_team": 9.983553867403316,
-        "margin_mae": 12.284485082872935,
-        "mean_confidence": 0.6083328729281771,
-        "confidence_gap": -0.032551104972375455,
+        "count": 182,
+        "accuracy": 0.6373626373626373,
+        "brier": 0.22641843519230773,
+        "log_loss": 0.6444399224330126,
+        "score_mae_per_team": 9.955274862637363,
+        "margin_mae": 12.25932060439561,
+        "mean_confidence": 0.6078324175824179,
+        "confidence_gap": -0.029530219780219413,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -13931,9 +13931,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 49,
-            "mean_probability": 0.5474040816326533,
-            "observed_rate": 0.40816326530612246
+            "count": 50,
+            "mean_probability": 0.5468010000000002,
+            "observed_rate": 0.4
           },
           {
             "low": 0.6,
@@ -13953,14 +13953,14 @@
       },
       "m5_regularized_ml": {
         "label": "M5 · Regularized ML",
-        "count": 181,
-        "accuracy": 0.6740331491712708,
-        "brier": 0.20729749278712092,
-        "log_loss": 0.6030360807626386,
+        "count": 182,
+        "accuracy": 0.6703296703296703,
+        "brier": 0.20779483976926283,
+        "log_loss": 0.6040581366605148,
         "score_mae_per_team": null,
         "margin_mae": null,
-        "mean_confidence": 0.6885360248906992,
-        "confidence_gap": 0.014502875719428432,
+        "mean_confidence": 0.6877513432306729,
+        "confidence_gap": 0.017421672901002605,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -14001,9 +14001,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 24,
-            "mean_probability": 0.5545486040031768,
-            "observed_rate": 0.5
+            "count": 25,
+            "mean_probability": 0.5541956183536867,
+            "observed_rate": 0.48
           },
           {
             "low": 0.6,
@@ -14037,14 +14037,14 @@
       },
       "m6_ensemble": {
         "label": "M6 · Nested weighted ensemble",
-        "count": 181,
-        "accuracy": 0.6629834254143646,
-        "brier": 0.2081350112438042,
-        "log_loss": 0.6045702983085224,
+        "count": 182,
+        "accuracy": 0.6593406593406593,
+        "brier": 0.20871586240994858,
+        "log_loss": 0.605762152326512,
         "score_mae_per_team": null,
         "margin_mae": null,
-        "mean_confidence": 0.6882308708685551,
-        "confidence_gap": 0.025247445454190443,
+        "mean_confidence": 0.6875275314765564,
+        "confidence_gap": 0.0281868721358971,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -14085,9 +14085,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 23,
-            "mean_probability": 0.5564280358389067,
-            "observed_rate": 0.43478260869565216
+            "count": 24,
+            "mean_probability": 0.5565861635758194,
+            "observed_rate": 0.4166666666666667
           },
           {
             "low": 0.6,
@@ -14121,14 +14121,14 @@
       },
       "joint_score_margin_v1": {
         "label": "One Machine · Joint score and margin research v1",
-        "count": 164,
-        "accuracy": 0.6890243902439024,
-        "brier": 0.20647474368741298,
-        "log_loss": 0.6022937170981554,
-        "score_mae_per_team": 9.83769731947749,
-        "margin_mae": 11.623209580174699,
-        "mean_confidence": 0.6947413600672436,
-        "confidence_gap": 0.005716969823341245,
+        "count": 165,
+        "accuracy": 0.6848484848484848,
+        "brier": 0.20699833070046975,
+        "log_loss": 0.6033651418070161,
+        "score_mae_per_team": 9.803288481507943,
+        "margin_mae": 11.603193025803971,
+        "mean_confidence": 0.693810633689795,
+        "confidence_gap": 0.008962148841310191,
         "confidence_assessment": "approximately_calibrated",
         "calibration": [
           {
@@ -14162,9 +14162,9 @@
           {
             "low": 0.5,
             "high": 0.6,
-            "count": 18,
-            "mean_probability": 0.5501242970338502,
-            "observed_rate": 0.4444444444444444
+            "count": 19,
+            "mean_probability": 0.5496530975998701,
+            "observed_rate": 0.42105263157894735
           },
           {
             "low": 0.6,
@@ -14199,24 +14199,24 @@
     },
     "player_stats": {
       "pts": {
-        "count": 3536,
-        "mae": 4.794912238600217
+        "count": 3554,
+        "mae": 4.803056991436351
       },
       "reb": {
-        "count": 3536,
-        "mae": 1.9371820495338887
+        "count": 3554,
+        "mae": 1.9426357096858105
       },
       "ast": {
-        "count": 3536,
-        "mae": 1.3926022309070656
+        "count": 3554,
+        "mae": 1.3960737601068103
       },
       "three_pm": {
-        "count": 3536,
-        "mae": 0.9584548221359316
+        "count": 3554,
+        "mae": 0.9595813821733903
       },
       "minutes": {
-        "count": 3536,
-        "mae": 4.730002378393685
+        "count": 3554,
+        "mae": 4.745241862689945
       }
     },
     "v18_roster_strength": {
