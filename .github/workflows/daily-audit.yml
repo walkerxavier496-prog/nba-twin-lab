@@ -1,12 +1,13 @@
 name: Daily immutable prediction and results ledger
 
 on:
-  # Run this exact audited publication pipeline after its own definition changes.
-  # Restrict push to this workflow file so data publication commits cannot loop.
+  # Code changes and an explicit clock nudge may start the audited pipeline.
+  # Generated data is not a push trigger, so publication cannot loop.
   push:
     branches: [main]
     paths:
       - '.github/workflows/daily-audit.yml'
+      - '.github/courthesis-forecast-wake.json'
       - 'tests/home_rail_states.test.cjs'
       - 'scripts/daily_tracker.cjs'
       - 'build_predictions.py'
@@ -29,7 +30,8 @@ on:
   schedule:
     # GitHub cron is UTC and cannot follow Australian DST. Poll every 15 minutes;
     # each final game is append-only and idempotent, while incomplete boxes stay pending.
-    - cron: '*/15 * * * *'
+    # Avoid the top of the hour, when GitHub documents queued runs may be dropped.
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
   contents: write
