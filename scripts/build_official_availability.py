@@ -225,6 +225,15 @@ def report_for_game(row,parsed,rosters):
         for item in source["injuries"]:
             key=namekey(item["name"])
             ids=id_by_name.get(key,[])
+            # The official report normalizes "Yang, Hansen" to "Hansen Yang",
+            # while Portland's official roster lists "Yang Hansen" (NBA ID 1642905).
+            if (code,key)==("POR","hansenyang"):
+                alternate=id_by_name.get("yanghansen",[])
+                if ("1642905" in roster["ids"] and ids in ([],["1642905"])
+                        and alternate in ([],["1642905"]) and (ids or alternate)):
+                    ids=["1642905"]
+                else:
+                    ids=[]
             if len(ids)!=1:raise ValueError(f"Ambiguous NBA official injury name {item['name']} on {code}")
             id=ids[0]
             if id in seen:raise ValueError(f"Duplicate official injury entry on {code} for {id}")

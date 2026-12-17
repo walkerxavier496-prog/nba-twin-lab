@@ -53,6 +53,34 @@ class OfficialAvailabilityTests(unittest.TestCase):
             o.report_for_game(game,bad,p)
         parsed["CHA@WAS"]["teams"]["WAS"]["submitted"]=False
         self.assertIsNone(o.report_for_game(game,parsed,p))
+    def test_yang_hansen_report_order_resolves_only_to_verified_portland_id(self):
+        game={"id":"401910130","away":{"abbr":"POR"},"home":{"abbr":"IND"}}
+        name=o.reversed_nba_name("Yang, Hansen")
+        injury={"name":name,"status":"OUT"}
+        parsed={"POR@IND":{"teams":{"POR":{"submitted":True,"injuries":[injury]},
+                                  "IND":{"submitted":True,"injuries":[]}}}}
+        por={"ids":["1642905","101"],"name_ids":{"yanghansen":["1642905"]},
+             "source_url":"https://www.nba.com/team/1610612757/roster"}
+        ind={"ids":["201"],"name_ids":{},"source_url":"https://www.nba.com/team/1610612754/roster"}
+        g=o.report_for_game(game,parsed,{"POR":por,"IND":ind})
+        self.assertEqual(g["teams"]["POR"]["injuries"],[{"player_id":"1642905","status":"OUT"}])
+        for bad_por in (
+            {**por,"ids":["101"]},
+            {**por,"name_ids":{}},
+            {**por,"name_ids":{"yanghansen":["101"]}},
+            {**por,"name_ids":{"yanghansen":["1642905","101"]}},
+            {**por,"name_ids":{**por["name_ids"],"hansenyang":["101"]}},
+        ):
+            with self.subTest(roster=bad_por), self.assertRaisesRegex(ValueError,"Ambiguous"):
+                o.report_for_game(game,parsed,{"POR":bad_por,"IND":ind})
+        parsed["POR@IND"]["teams"]["POR"]["injuries"]=[injury,{"name":"Yang Hansen","status":"OUT"}]
+        with self.assertRaisesRegex(ValueError,"Duplicate"):
+            o.report_for_game(game,parsed,{"POR":por,"IND":ind})
+        parsed["POR@IND"]["teams"]["POR"]["injuries"]=[]
+        parsed["POR@IND"]["teams"]["IND"]["injuries"]=[injury]
+        with self.assertRaisesRegex(ValueError,"Ambiguous"):
+            o.report_for_game(game,parsed,{"POR":por,"IND":por})
+
     def test_pdf_column_parser_preserves_away_and_home_across_rows(self):
         def line(top,entries):
             return [dict(top=top,x0=x,text=value) for x,value in entries]
