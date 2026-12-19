@@ -2,22 +2,24 @@
   "schema": "nba-twin-lab-availability-v18",
   "status": "verified",
   "strict_no_future_data": true,
-  "published_at_utc": "2026-12-19T19:15:00Z",
-  "built_at_utc": "2026-12-19T19:21:54.650775Z",
+  "published_at_utc": "2026-12-19T20:00:00Z",
+  "built_at_utc": "2026-12-19T20:13:01.082078Z",
   "source": {
     "type": "official",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_00PM.pdf",
     "league_roster": "https://www.nba.com/team/{team-id}/roster",
-    "sha256": "0739ecba4fdd93fd799f37bf341f07ffb74d63b0b893a89cdd8a30a9256f67d6",
+    "sha256": "147aba717ff2ecf5adb31dcc1020b20dd8409151b8894cf1f49f33427887327a",
     "team_rosters": [
       "https://www.nba.com/team/1610612737/roster",
+      "https://www.nba.com/team/1610612751/roster",
       "https://www.nba.com/team/1610612766/roster",
       "https://www.nba.com/team/1610612741/roster",
       "https://www.nba.com/team/1610612742/roster",
       "https://www.nba.com/team/1610612743/roster",
       "https://www.nba.com/team/1610612747/roster",
       "https://www.nba.com/team/1610612753/roster",
-      "https://www.nba.com/team/1610612757/roster"
+      "https://www.nba.com/team/1610612757/roster",
+      "https://www.nba.com/team/1610612764/roster"
     ]
   },
   "games": [
@@ -363,6 +365,108 @@
             }
           ],
           "roster_source_url": "https://www.nba.com/team/1610612742/roster"
+        }
+      }
+    },
+    {
+      "game_id": "401910148",
+      "injury_report_verified": true,
+      "teams": {
+        "LAL": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1642876",
+            "1629020",
+            "1629680",
+            "1629656",
+            "1630702",
+            "1642355",
+            "1629012",
+            "1630533",
+            "1631222",
+            "1631117",
+            "1630559",
+            "1643721",
+            "1643024",
+            "1643418",
+            "1641751",
+            "1630572",
+            "1626172",
+            "1629029"
+          ],
+          "injuries": [
+            {
+              "player_id": "1629029",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629656",
+              "status": "AVAILABLE"
+            },
+            {
+              "player_id": "1642355",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1629680",
+              "status": "QUESTIONABLE"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612747/roster"
+        },
+        "DEN": {
+          "roster_verified": true,
+          "roster_player_ids": [
+            "1631128",
+            "1641715",
+            "1631124",
+            "1628963",
+            "1627884",
+            "1626145",
+            "1642350",
+            "1627739",
+            "1642948",
+            "201942",
+            "1643813",
+            "1643624",
+            "1641747",
+            "203999",
+            "1642461",
+            "1629661",
+            "1627750",
+            "1629060"
+          ],
+          "injuries": [
+            {
+              "player_id": "1642350",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1627739",
+              "status": "AVAILABLE"
+            },
+            {
+              "player_id": "1629060",
+              "status": "AVAILABLE"
+            },
+            {
+              "player_id": "1641747",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1643624",
+              "status": "OUT"
+            },
+            {
+              "player_id": "1627884",
+              "status": "AVAILABLE"
+            },
+            {
+              "player_id": "1641715",
+              "status": "OUT"
+            }
+          ],
+          "roster_source_url": "https://www.nba.com/team/1610612743/roster"
         }
       }
     }
