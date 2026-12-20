@@ -1,13 +1,19 @@
 {
   "workflow": "daily-audit",
-  "generation_observed_at_utc": "2026-12-20T16:21:49.158225+00:00",
+  "generation_observed_at_utc": "2026-12-20T17:53:51.529113+00:00",
   "artifact_generation_timestamps": {
+    "audit/snapshots/2026-12-21/forecast.lock.json": {
+      "locked_at_utc": "2026-12-20T17:53:27.664Z"
+    },
+    "data/audit-ledger.json": {
+      "generated_at_utc": "2026-12-20T17:53:27.664Z"
+    },
     "data/availability-current.json": {
-      "built_at_utc": "2026-12-20T16:21:30.366865Z"
+      "built_at_utc": "2026-12-20T17:53:14.761665Z"
     }
   },
-  "source_revision": "f17712c90ef7f72b645c81b7ac47f7d4ff86b058",
-  "run_id": "50649596465",
+  "source_revision": "679e183ab4fce39658d82e7520cb51ed89801900",
+  "run_id": "50659420885",
   "run_attempt": "1",
   "changed_artifacts": [
     "audit/anchors/2026-10-31.json",
@@ -42,6 +48,9 @@
     "audit/anchors/2026-12-18.json",
     "audit/anchors/2026-12-19.json",
     "audit/anchors/2026-12-20.json",
+    "audit/anchors/2026-12-21.json",
+    "audit/snapshots/2026-12-21/forecast.lock.json",
+    "data/audit-ledger.json",
     "data/availability-current.json"
   ]
 }
