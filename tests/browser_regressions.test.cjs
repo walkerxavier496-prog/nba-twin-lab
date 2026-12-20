@@ -28,7 +28,7 @@ test('lineup grid can shrink inside its container and the game page states provi
  assert.match(read('assets/game-page.js'),/Forecast and grading are unavailable until the game feed responds/);
 });
 test('edited assets carry a fresh cache-busting version on every page that loads them',()=>{
- for(const [asset,pages,version] of [['concept3-hub.js',['predict/index.html','challenge/daily.html'],'v30_0'],['game-page.js',['game/index.html'],'v27_1'],['home.js',['index.html'],'v27_1'],['concept3-fidelity.css',['predict/index.html','index.html'],'v27_2']])
+ for(const [asset,pages,version] of [['concept3-hub.js',['predict/index.html','challenge/daily.html'],'v30_1'],['game-page.js',['game/index.html'],'v27_1'],['home.js',['index.html'],'v27_1'],['concept3-fidelity.css',['predict/index.html','index.html'],'v27_2']])
   for(const page of pages)assert.match(read(page),new RegExp(asset.replace('.','\\.')+'\\?'+version),page+' '+asset);
 });
 test('lineup table overrides the global 690px table minimum so STATUS is never clipped',()=>{
