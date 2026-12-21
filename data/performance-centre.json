@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-performance-centre-v1",
-  "generated_at_utc": "2026-12-21T05:16:10.062Z",
+  "generated_at_utc": "2026-12-21T13:09:59.817Z",
   "source": "Append-only verified ESPN final-game reviews; live games are layered in the browser and labelled live.",
   "fantasy_formula": "ESPN default: PTS + 3PM + 2 FGM - FGA + FTM - FTA + REB + 2 AST + 4 STL + 4 BLK - 2 TOV",
   "days": [
@@ -152074,8 +152074,8 @@
     },
     {
       "melbourne_date": "2026-12-21",
-      "status": "partial",
-      "completed_games": 9,
+      "status": "complete",
+      "completed_games": 10,
       "expected_games": 10,
       "games": [
         {
@@ -158154,6 +158154,635 @@
                   "ast": 1.9693251092162996,
                   "three_pm": 0.6183866659804252,
                   "minutes": 0.025249999999999773
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game_id": "401910158",
+          "tip_utc": "2026-12-21T03:00:00.000Z",
+          "home": {
+            "abbr": "LAC",
+            "score": 124
+          },
+          "away": {
+            "abbr": "IND",
+            "score": 132
+          },
+          "players": [
+            {
+              "id": "3149673",
+              "name": "Pascal Siakam",
+              "team": "IND",
+              "minutes": 36,
+              "pts": 24,
+              "reb": 5,
+              "ast": 3,
+              "three": 2,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 1,
+              "fpts": 34,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 20.05209414764074,
+                  "reb": 3.521043183073921,
+                  "ast": 3.029821244700797,
+                  "three_pm": 1.993186893300739
+                },
+                "absolute_errors": {
+                  "pts": 3.947905852359259,
+                  "reb": 1.478956816926079,
+                  "ast": 0.029821244700797056,
+                  "three_pm": 0.00681310669926094,
+                  "minutes": 5.998529999999999
+                }
+              }
+            },
+            {
+              "id": "4398207",
+              "name": "Jalen Slawson",
+              "team": "IND",
+              "minutes": 13,
+              "pts": 0,
+              "reb": 2,
+              "ast": 1,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 1,
+              "fpts": 2,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.540181887539466,
+                  "reb": 3.8626839538891895,
+                  "ast": 2.1446308893893895,
+                  "three_pm": 0.7820510884122479
+                },
+                "absolute_errors": {
+                  "pts": 5.540181887539466,
+                  "reb": 1.8626839538891895,
+                  "ast": 1.1446308893893895,
+                  "three_pm": 0.7820510884122479,
+                  "minutes": 3.699159999999999
+                }
+              }
+            },
+            {
+              "id": "4017837",
+              "name": "Ivica Zubac",
+              "team": "IND",
+              "minutes": 29,
+              "pts": 16,
+              "reb": 13,
+              "ast": 1,
+              "three": 0,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 37,
+              "double_double": true,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 14.134563991385575,
+                  "reb": 11.29040555189873,
+                  "ast": 2.2647536036384537,
+                  "three_pm": 0
+                },
+                "absolute_errors": {
+                  "pts": 1.8654360086144255,
+                  "reb": 1.7095944481012708,
+                  "ast": 1.2647536036384537,
+                  "three_pm": 0,
+                  "minutes": 1.09816
+                }
+              }
+            },
+            {
+              "id": "4395712",
+              "name": "Andrew Nembhard",
+              "team": "IND",
+              "minutes": 33,
+              "pts": 21,
+              "reb": 5,
+              "ast": 10,
+              "three": 3,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 4,
+              "fpts": 40,
+              "double_double": true,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 8.790002175693173,
+                  "reb": 2.954604588438762,
+                  "ast": 7.090737898521257,
+                  "three_pm": 1.2301307107051587
+                },
+                "absolute_errors": {
+                  "pts": 12.209997824306827,
+                  "reb": 2.045395411561238,
+                  "ast": 2.9092621014787428,
+                  "three_pm": 1.7698692892948413,
+                  "minutes": 0.48597999999999786
+                }
+              }
+            },
+            {
+              "id": "4396909",
+              "name": "Aaron Nesmith",
+              "team": "IND",
+              "minutes": 31,
+              "pts": 16,
+              "reb": 4,
+              "ast": 2,
+              "three": 3,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 23,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 16.94503330411836,
+                  "reb": 3.427019885580778,
+                  "ast": 2.3733723608436215,
+                  "three_pm": 2.633583744073407
+                },
+                "absolute_errors": {
+                  "pts": 0.9450333041183612,
+                  "reb": 0.5729801144192219,
+                  "ast": 0.37337236084362146,
+                  "three_pm": 0.3664162559265929,
+                  "minutes": 0.10264000000000095
+                }
+              }
+            },
+            {
+              "id": "2580365",
+              "name": "Larry Nance Jr.",
+              "team": "IND",
+              "minutes": 16,
+              "pts": 7,
+              "reb": 3,
+              "ast": 2,
+              "three": 1,
+              "stl": 2,
+              "blk": 1,
+              "stocks": 3,
+              "tov": 1,
+              "fpts": 26,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": null
+            },
+            {
+              "id": "4278355",
+              "name": "Obi Toppin",
+              "team": "IND",
+              "minutes": 17,
+              "pts": 16,
+              "reb": 7,
+              "ast": 2,
+              "three": 4,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 33,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 10.534229225375249,
+                  "reb": 3.418795695790567,
+                  "ast": 1.6949757897752213,
+                  "three_pm": 1.813780651925373
+                },
+                "absolute_errors": {
+                  "pts": 5.465770774624751,
+                  "reb": 3.581204304209433,
+                  "ast": 0.30502421022477866,
+                  "three_pm": 2.1862193480746273,
+                  "minutes": 3.4753299999999996
+                }
+              }
+            },
+            {
+              "id": "2530530",
+              "name": "T.J. McConnell",
+              "team": "IND",
+              "minutes": 16,
+              "pts": 13,
+              "reb": 2,
+              "ast": 6,
+              "three": 0,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 1,
+              "fpts": 31,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.546372926704589,
+                  "reb": 1.9077345887817312,
+                  "ast": 4.136995363711108,
+                  "three_pm": 0.09041654438032792
+                },
+                "absolute_errors": {
+                  "pts": 5.453627073295411,
+                  "reb": 0.09226541121826881,
+                  "ast": 1.863004636288892,
+                  "three_pm": 0.09041654438032792,
+                  "minutes": 0.15969000000000122
+                }
+              }
+            },
+            {
+              "id": "3133603",
+              "name": "Kelly Oubre Jr.",
+              "team": "IND",
+              "minutes": 26,
+              "pts": 12,
+              "reb": 1,
+              "ast": 2,
+              "three": 1,
+              "stl": 1,
+              "blk": 2,
+              "stocks": 3,
+              "tov": 0,
+              "fpts": 29,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 16.12269559307873,
+                  "reb": 3.7848117761045326,
+                  "ast": 0.9059390943724934,
+                  "three_pm": 2.5495781042644845
+                },
+                "absolute_errors": {
+                  "pts": 4.122695593078731,
+                  "reb": 2.7848117761045326,
+                  "ast": 1.0940609056275066,
+                  "three_pm": 1.5495781042644845,
+                  "minutes": 2.7754499999999993
+                }
+              }
+            },
+            {
+              "id": "4683935",
+              "name": "Blake Wesley",
+              "team": "IND",
+              "minutes": 16,
+              "pts": 7,
+              "reb": 1,
+              "ast": 1,
+              "three": 1,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 13,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": null
+            },
+            {
+              "id": "5157066",
+              "name": "Johnny Furphy",
+              "team": "IND",
+              "minutes": 7,
+              "pts": 0,
+              "reb": 3,
+              "ast": 0,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 2,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": null
+            },
+            {
+              "id": "3913176",
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "minutes": 30,
+              "pts": 22,
+              "reb": 3,
+              "ast": 2,
+              "three": 3,
+              "stl": 2,
+              "blk": 1,
+              "stocks": 3,
+              "tov": 3,
+              "fpts": 40,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 16.141320208168143,
+                  "reb": 6.083366194641099,
+                  "ast": 5.0446513683173375,
+                  "three_pm": 0.992912623689938
+                },
+                "absolute_errors": {
+                  "pts": 5.858679791831857,
+                  "reb": 3.0833661946410986,
+                  "ast": 3.0446513683173375,
+                  "three_pm": 2.007087376310062,
+                  "minutes": 1.9662800000000011
+                }
+              }
+            },
+            {
+              "id": "5075626",
+              "name": "Baba Miller",
+              "team": "LAC",
+              "minutes": 26,
+              "pts": 15,
+              "reb": 9,
+              "ast": 3,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 32,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.320464432507186,
+                  "reb": 2.4411625258334406,
+                  "ast": 0.9595753219491897,
+                  "three_pm": 0.24084005272108341
+                },
+                "absolute_errors": {
+                  "pts": 9.679535567492813,
+                  "reb": 6.558837474166559,
+                  "ast": 2.0404246780508104,
+                  "three_pm": 0.24084005272108341,
+                  "minutes": 12.4276
+                }
+              }
+            },
+            {
+              "id": "3448",
+              "name": "Brook Lopez",
+              "team": "LAC",
+              "minutes": 28,
+              "pts": 21,
+              "reb": 8,
+              "ast": 1,
+              "three": 3,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 40,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 8.559602690113046,
+                  "reb": 3.973113985148008,
+                  "ast": 1.5233320055795994,
+                  "three_pm": 1.561251546191162
+                },
+                "absolute_errors": {
+                  "pts": 12.440397309886954,
+                  "reb": 4.026886014851992,
+                  "ast": 0.5233320055795994,
+                  "three_pm": 1.438748453808838,
+                  "minutes": 5.126270000000002
+                }
+              }
+            },
+            {
+              "id": "4396907",
+              "name": "Darius Garland",
+              "team": "LAC",
+              "minutes": 37,
+              "pts": 18,
+              "reb": 3,
+              "ast": 13,
+              "three": 1,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 4,
+              "fpts": 35,
+              "double_double": true,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 17.16236390766663,
+                  "reb": 2.0747045326142177,
+                  "ast": 7.253078550269483,
+                  "three_pm": 2.063793959443843
+                },
+                "absolute_errors": {
+                  "pts": 0.8376360923333692,
+                  "reb": 0.9252954673857823,
+                  "ast": 5.746921449730517,
+                  "three_pm": 1.063793959443843,
+                  "minutes": 7.097249999999999
+                }
+              }
+            },
+            {
+              "id": "4702352",
+              "name": "Kobe Sanders",
+              "team": "LAC",
+              "minutes": 29,
+              "pts": 9,
+              "reb": 0,
+              "ast": 2,
+              "three": 1,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 11,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.481999456340558,
+                  "reb": 2.337759360125306,
+                  "ast": 0.5305304052984254,
+                  "three_pm": 1.282017580111978
+                },
+                "absolute_errors": {
+                  "pts": 3.5180005436594417,
+                  "reb": 2.337759360125306,
+                  "ast": 1.4694695947015746,
+                  "three_pm": 0.282017580111978,
+                  "minutes": 11.978819999999999
+                }
+              }
+            },
+            {
+              "id": "4432170",
+              "name": "Isaiah Jackson",
+              "team": "LAC",
+              "minutes": 8,
+              "pts": 0,
+              "reb": 3,
+              "ast": 0,
+              "three": 0,
+              "stl": 2,
+              "blk": 1,
+              "stocks": 3,
+              "tov": 0,
+              "fpts": 14,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.283950498067999,
+                  "reb": 4.339238908140938,
+                  "ast": 1.1819854888154118,
+                  "three_pm": 0.06241534179981476
+                },
+                "absolute_errors": {
+                  "pts": 7.283950498067999,
+                  "reb": 1.3392389081409384,
+                  "ast": 1.1819854888154118,
+                  "three_pm": 0.06241534179981476,
+                  "minutes": 6.17601
+                }
+              }
+            },
+            {
+              "id": "4065778",
+              "name": "Max Strus",
+              "team": "LAC",
+              "minutes": 36,
+              "pts": 25,
+              "reb": 5,
+              "ast": 2,
+              "three": 7,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 1,
+              "fpts": 43,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.702093505097433,
+                  "reb": 4.524920512780523,
+                  "ast": 1.9597549323946042,
+                  "three_pm": 1.4313440648998594
+                },
+                "absolute_errors": {
+                  "pts": 19.297906494902566,
+                  "reb": 0.47507948721947724,
+                  "ast": 0.04024506760539581,
+                  "three_pm": 5.568655935100141,
+                  "minutes": 12.092939999999999
+                }
+              }
+            },
+            {
+              "id": "5106258",
+              "name": "Gradey Dick",
+              "team": "LAC",
+              "minutes": 17,
+              "pts": 5,
+              "reb": 6,
+              "ast": 2,
+              "three": 1,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 11,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.862669221318001,
+                  "reb": 1.933230430737115,
+                  "ast": 0.641745581768697,
+                  "three_pm": 0.6285136100514336
+                },
+                "absolute_errors": {
+                  "pts": 0.8626692213180007,
+                  "reb": 4.066769569262885,
+                  "ast": 1.358254418231303,
+                  "three_pm": 0.3714863899485664,
+                  "minutes": 3.3900500000000005
+                }
+              }
+            },
+            {
+              "id": "5254165",
+              "name": "Keaton Wagler",
+              "team": "LAC",
+              "minutes": 28,
+              "pts": 9,
+              "reb": 3,
+              "ast": 2,
+              "three": 1,
+              "stl": 2,
+              "blk": 0,
+              "stocks": 2,
+              "tov": 0,
+              "fpts": 23,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 12.750147166636353,
+                  "reb": 3.5453912563652543,
+                  "ast": 1.7836011548344222,
+                  "three_pm": 1.2490739068204844
+                },
+                "absolute_errors": {
+                  "pts": 3.750147166636353,
+                  "reb": 0.5453912563652543,
+                  "ast": 0.21639884516557784,
+                  "three_pm": 0.24907390682048436,
+                  "minutes": 7.41817
                 }
               }
             }
@@ -234812,6 +235441,41 @@
       "team": "IND",
       "games": [
         {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4398207",
+          "name": "Jalen Slawson",
+          "team": "IND",
+          "minutes": 13,
+          "pts": 0,
+          "reb": 2,
+          "ast": 1,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 1,
+          "fpts": 2,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.540181887539466,
+              "reb": 3.8626839538891895,
+              "ast": 2.1446308893893895,
+              "three_pm": 0.7820510884122479
+            },
+            "absolute_errors": {
+              "pts": 5.540181887539466,
+              "reb": 1.8626839538891895,
+              "ast": 1.1446308893893895,
+              "three_pm": 0.7820510884122479,
+              "minutes": 3.699159999999999
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
           "id": "4398207",
@@ -235220,21 +235884,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 4.6,
+          "pts": 3.8,
           "reb": 4.4,
-          "ast": 2.6,
+          "ast": 2.4,
           "three": 0.4,
-          "fpts": 22
+          "fpts": 18.2
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 4.3,
-          "reb": 3.9,
-          "ast": 2,
+          "pts": 3.9,
+          "reb": 4,
+          "ast": 1.9,
           "three": 0.4,
-          "fpts": 17.7
+          "fpts": 16.5
         }
       }
     },
@@ -296081,6 +296745,41 @@
       "team": "LAC",
       "games": [
         {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "3448",
+          "name": "Brook Lopez",
+          "team": "LAC",
+          "minutes": 28,
+          "pts": 21,
+          "reb": 8,
+          "ast": 1,
+          "three": 3,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 40,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 8.559602690113046,
+              "reb": 3.973113985148008,
+              "ast": 1.5233320055795994,
+              "three_pm": 1.561251546191162
+            },
+            "absolute_errors": {
+              "pts": 12.440397309886954,
+              "reb": 4.026886014851992,
+              "ast": 0.5233320055795994,
+              "three_pm": 1.438748453808838,
+              "minutes": 5.126270000000002
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
           "id": "3448",
@@ -296469,21 +297168,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 17.6,
-          "reb": 5,
-          "ast": 2,
-          "three": 3.4,
-          "fpts": 34
+          "pts": 17.2,
+          "reb": 5.4,
+          "ast": 1.8,
+          "three": 3.2,
+          "fpts": 33.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 16.1,
-          "reb": 5.4,
+          "pts": 17,
+          "reb": 5.6,
           "ast": 2.5,
-          "three": 2.4,
-          "fpts": 32.3
+          "three": 2.6,
+          "fpts": 33.5
         }
       }
     },
@@ -296890,6 +297589,41 @@
       "team": "LAC",
       "games": [
         {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4396907",
+          "name": "Darius Garland",
+          "team": "LAC",
+          "minutes": 37,
+          "pts": 18,
+          "reb": 3,
+          "ast": 13,
+          "three": 1,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 4,
+          "fpts": 35,
+          "double_double": true,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 17.16236390766663,
+              "reb": 2.0747045326142177,
+              "ast": 7.253078550269483,
+              "three_pm": 2.063793959443843
+            },
+            "absolute_errors": {
+              "pts": 0.8376360923333692,
+              "reb": 0.9252954673857823,
+              "ast": 5.746921449730517,
+              "three_pm": 1.063793959443843,
+              "minutes": 7.097249999999999
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
           "id": "4396907",
@@ -297278,21 +298012,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 15.4,
+          "pts": 15,
           "reb": 1.8,
-          "ast": 6.6,
-          "three": 2,
-          "fpts": 34.4
+          "ast": 7.8,
+          "three": 1.8,
+          "fpts": 33.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 18.1,
-          "reb": 2.8,
-          "ast": 7.1,
+          "pts": 18.3,
+          "reb": 2.7,
+          "ast": 7.6,
           "three": 2.1,
-          "fpts": 34
+          "fpts": 35.7
         }
       }
     },
@@ -297301,6 +298035,41 @@
       "name": "Kobe Sanders",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4702352",
+          "name": "Kobe Sanders",
+          "team": "LAC",
+          "minutes": 29,
+          "pts": 9,
+          "reb": 0,
+          "ast": 2,
+          "three": 1,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 11,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.481999456340558,
+              "reb": 2.337759360125306,
+              "ast": 0.5305304052984254,
+              "three_pm": 1.282017580111978
+            },
+            "absolute_errors": {
+              "pts": 3.5180005436594417,
+              "reb": 2.337759360125306,
+              "ast": 1.4694695947015746,
+              "three_pm": 0.282017580111978,
+              "minutes": 11.978819999999999
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -297690,21 +298459,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 5.4,
-          "reb": 2.4,
-          "ast": 1.6,
-          "three": 0.8,
-          "fpts": 14.4
+          "pts": 6.2,
+          "reb": 2.2,
+          "ast": 1.4,
+          "three": 1,
+          "fpts": 13.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 7.7,
-          "reb": 2.7,
-          "ast": 2.7,
-          "three": 1.3,
-          "fpts": 17.9
+          "pts": 6,
+          "reb": 2.3,
+          "ast": 2.6,
+          "three": 0.9,
+          "fpts": 14.6
         }
       }
     },
@@ -297713,6 +298482,41 @@
       "name": "Gradey Dick",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "5106258",
+          "name": "Gradey Dick",
+          "team": "LAC",
+          "minutes": 17,
+          "pts": 5,
+          "reb": 6,
+          "ast": 2,
+          "three": 1,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 11,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.862669221318001,
+              "reb": 1.933230430737115,
+              "ast": 0.641745581768697,
+              "three_pm": 0.6285136100514336
+            },
+            "absolute_errors": {
+              "pts": 0.8626692213180007,
+              "reb": 4.066769569262885,
+              "ast": 1.358254418231303,
+              "three_pm": 0.3714863899485664,
+              "minutes": 3.3900500000000005
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -298072,21 +298876,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 3.6,
-          "reb": 1.2,
-          "ast": 0.6,
-          "three": 0.4,
-          "fpts": 6.2
+          "pts": 4.6,
+          "reb": 2.4,
+          "ast": 0.8,
+          "three": 0.6,
+          "fpts": 8.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 8,
-          "reb": 2.2,
-          "ast": 0.8,
-          "three": 0.9,
-          "fpts": 14.8
+          "pts": 7.3,
+          "reb": 2.4,
+          "ast": 0.7,
+          "three": 1,
+          "fpts": 13.2
         }
       }
     },
@@ -298095,6 +298899,41 @@
       "name": "Isaiah Jackson",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4432170",
+          "name": "Isaiah Jackson",
+          "team": "LAC",
+          "minutes": 8,
+          "pts": 0,
+          "reb": 3,
+          "ast": 0,
+          "three": 0,
+          "stl": 2,
+          "blk": 1,
+          "stocks": 3,
+          "tov": 0,
+          "fpts": 14,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.283950498067999,
+              "reb": 4.339238908140938,
+              "ast": 1.1819854888154118,
+              "three_pm": 0.06241534179981476
+            },
+            "absolute_errors": {
+              "pts": 7.283950498067999,
+              "reb": 1.3392389081409384,
+              "ast": 1.1819854888154118,
+              "three_pm": 0.06241534179981476,
+              "minutes": 6.17601
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -298449,21 +299288,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 6.2,
-          "reb": 4.2,
+          "pts": 4.6,
+          "reb": 3.8,
           "ast": 1.4,
           "three": 0,
-          "fpts": 21.4
+          "fpts": 20
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 8.2,
-          "reb": 4.5,
-          "ast": 1.8,
+          "pts": 7.2,
+          "reb": 4.1,
+          "ast": 1.4,
           "three": 0.2,
-          "fpts": 25.6
+          "fpts": 21.9
         }
       }
     },
@@ -298472,6 +299311,41 @@
       "name": "Baba Miller",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "5075626",
+          "name": "Baba Miller",
+          "team": "LAC",
+          "minutes": 26,
+          "pts": 15,
+          "reb": 9,
+          "ast": 3,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 32,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.320464432507186,
+              "reb": 2.4411625258334406,
+              "ast": 0.9595753219491897,
+              "three_pm": 0.24084005272108341
+            },
+            "absolute_errors": {
+              "pts": 9.679535567492813,
+              "reb": 6.558837474166559,
+              "ast": 2.0404246780508104,
+              "three_pm": 0.24084005272108341,
+              "minutes": 12.4276
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -298811,21 +299685,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 3.6,
-          "reb": 2.6,
-          "ast": 1.2,
-          "three": 0.6,
-          "fpts": 11.2
+          "pts": 6,
+          "reb": 4.4,
+          "ast": 1.8,
+          "three": 0.4,
+          "fpts": 17.6
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 4.9,
-          "reb": 2.3,
-          "ast": 1.1,
+          "pts": 6.4,
+          "reb": 3.1,
+          "ast": 1.4,
           "three": 0.5,
-          "fpts": 13
+          "fpts": 15.7
         }
       }
     },
@@ -298834,6 +299708,41 @@
       "name": "Max Strus",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4065778",
+          "name": "Max Strus",
+          "team": "LAC",
+          "minutes": 36,
+          "pts": 25,
+          "reb": 5,
+          "ast": 2,
+          "three": 7,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 1,
+          "fpts": 43,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.702093505097433,
+              "reb": 4.524920512780523,
+              "ast": 1.9597549323946042,
+              "three_pm": 1.4313440648998594
+            },
+            "absolute_errors": {
+              "pts": 19.297906494902566,
+              "reb": 0.47507948721947724,
+              "ast": 0.04024506760539581,
+              "three_pm": 5.568655935100141,
+              "minutes": 12.092939999999999
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -299158,21 +300067,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 7,
-          "reb": 3.4,
-          "ast": 2,
-          "three": 2,
-          "fpts": 12.8
+          "pts": 11.4,
+          "reb": 4,
+          "ast": 2.2,
+          "three": 3.2,
+          "fpts": 18.2
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 8.2,
-          "reb": 3.3,
-          "ast": 2.8,
-          "three": 2,
-          "fpts": 18
+          "pts": 9.6,
+          "reb": 3.4,
+          "ast": 2.4,
+          "three": 2.4,
+          "fpts": 19.6
         }
       }
     },
@@ -299181,6 +300090,41 @@
       "name": "Keaton Wagler",
       "team": "LAC",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "5254165",
+          "name": "Keaton Wagler",
+          "team": "LAC",
+          "minutes": 28,
+          "pts": 9,
+          "reb": 3,
+          "ast": 2,
+          "three": 1,
+          "stl": 2,
+          "blk": 0,
+          "stocks": 2,
+          "tov": 0,
+          "fpts": 23,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 12.750147166636353,
+              "reb": 3.5453912563652543,
+              "ast": 1.7836011548344222,
+              "three_pm": 1.2490739068204844
+            },
+            "absolute_errors": {
+              "pts": 3.750147166636353,
+              "reb": 0.5453912563652543,
+              "ast": 0.21639884516557784,
+              "three_pm": 0.24907390682048436,
+              "minutes": 7.41817
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
@@ -299570,21 +300514,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 17,
-          "reb": 3.4,
-          "ast": 1.8,
+          "pts": 15.8,
+          "reb": 3.6,
+          "ast": 2.2,
           "three": 2,
-          "fpts": 22.8
+          "fpts": 24.2
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 14.3,
-          "reb": 2.9,
-          "ast": 2.7,
-          "three": 1.8,
-          "fpts": 22.4
+          "pts": 14.6,
+          "reb": 2.8,
+          "ast": 2.5,
+          "three": 1.9,
+          "fpts": 23
         }
       }
     },
@@ -317997,6 +318941,41 @@
       "team": "IND",
       "games": [
         {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "3149673",
+          "name": "Pascal Siakam",
+          "team": "IND",
+          "minutes": 36,
+          "pts": 24,
+          "reb": 5,
+          "ast": 3,
+          "three": 2,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 1,
+          "fpts": 34,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 20.05209414764074,
+              "reb": 3.521043183073921,
+              "ast": 3.029821244700797,
+              "three_pm": 1.993186893300739
+            },
+            "absolute_errors": {
+              "pts": 3.947905852359259,
+              "reb": 1.478956816926079,
+              "ast": 0.029821244700797056,
+              "three_pm": 0.00681310669926094,
+              "minutes": 5.998529999999999
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
           "id": "3149673",
@@ -318420,21 +319399,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 18.2,
-          "reb": 4.6,
-          "ast": 2.6,
+          "pts": 18.8,
+          "reb": 4.2,
+          "ast": 2.8,
           "three": 1.6,
-          "fpts": 27.4
+          "fpts": 29
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 22.2,
-          "reb": 4.9,
-          "ast": 3.3,
-          "three": 1.9,
-          "fpts": 35.9
+          "pts": 21.7,
+          "reb": 4.5,
+          "ast": 2.8,
+          "three": 1.6,
+          "fpts": 32.6
         }
       }
     },
@@ -318443,6 +319422,41 @@
       "name": "Ivica Zubac",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4017837",
+          "name": "Ivica Zubac",
+          "team": "IND",
+          "minutes": 29,
+          "pts": 16,
+          "reb": 13,
+          "ast": 1,
+          "three": 0,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 37,
+          "double_double": true,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 14.134563991385575,
+              "reb": 11.29040555189873,
+              "ast": 2.2647536036384537,
+              "three_pm": 0
+            },
+            "absolute_errors": {
+              "pts": 1.8654360086144255,
+              "reb": 1.7095944481012708,
+              "ast": 1.2647536036384537,
+              "three_pm": 0,
+              "minutes": 1.09816
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -318832,21 +319846,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 14,
-          "reb": 9.6,
-          "ast": 2.4,
+          "pts": 13,
+          "reb": 10.2,
+          "ast": 2.2,
           "three": 0,
-          "fpts": 32
+          "fpts": 30
         }
       },
       "last10": {
         "games": 10,
         "averages": {
           "pts": 13,
-          "reb": 8.4,
-          "ast": 2,
+          "reb": 9.4,
+          "ast": 2.1,
           "three": 0,
-          "fpts": 28
+          "fpts": 29.9
         }
       }
     },
@@ -318855,6 +319869,41 @@
       "name": "Andrew Nembhard",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4395712",
+          "name": "Andrew Nembhard",
+          "team": "IND",
+          "minutes": 33,
+          "pts": 21,
+          "reb": 5,
+          "ast": 10,
+          "three": 3,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 4,
+          "fpts": 40,
+          "double_double": true,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 8.790002175693173,
+              "reb": 2.954604588438762,
+              "ast": 7.090737898521257,
+              "three_pm": 1.2301307107051587
+            },
+            "absolute_errors": {
+              "pts": 12.209997824306827,
+              "reb": 2.045395411561238,
+              "ast": 2.9092621014787428,
+              "three_pm": 1.7698692892948413,
+              "minutes": 0.48597999999999786
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -319209,21 +320258,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 9.8,
-          "reb": 2.6,
-          "ast": 8.8,
+          "pts": 11.6,
+          "reb": 3,
+          "ast": 9.2,
           "three": 1.4,
-          "fpts": 28
+          "fpts": 30.2
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 12.1,
-          "reb": 2.5,
-          "ast": 8.9,
-          "three": 2,
-          "fpts": 29.6
+          "pts": 12,
+          "reb": 2.8,
+          "ast": 9,
+          "three": 1.8,
+          "fpts": 29.3
         }
       }
     },
@@ -319232,6 +320281,41 @@
       "name": "Aaron Nesmith",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4396909",
+          "name": "Aaron Nesmith",
+          "team": "IND",
+          "minutes": 31,
+          "pts": 16,
+          "reb": 4,
+          "ast": 2,
+          "three": 3,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 23,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 16.94503330411836,
+              "reb": 3.427019885580778,
+              "ast": 2.3733723608436215,
+              "three_pm": 2.633583744073407
+            },
+            "absolute_errors": {
+              "pts": 0.9450333041183612,
+              "reb": 0.5729801144192219,
+              "ast": 0.37337236084362146,
+              "three_pm": 0.3664162559265929,
+              "minutes": 0.10264000000000095
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -319656,21 +320740,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 14.4,
-          "reb": 4.6,
-          "ast": 3.4,
-          "three": 2.2,
-          "fpts": 27.2
+          "pts": 17.2,
+          "reb": 3.4,
+          "ast": 2.4,
+          "three": 2.8,
+          "fpts": 26
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 12.4,
-          "reb": 4,
+          "pts": 12.2,
+          "reb": 4.2,
           "ast": 2.8,
-          "three": 1.7,
-          "fpts": 22.5
+          "three": 1.6,
+          "fpts": 22.2
         }
       }
     },
@@ -319679,6 +320763,26 @@
       "name": "Larry Nance Jr.",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "2580365",
+          "name": "Larry Nance Jr.",
+          "team": "IND",
+          "minutes": 16,
+          "pts": 7,
+          "reb": 3,
+          "ast": 2,
+          "three": 1,
+          "stl": 2,
+          "blk": 1,
+          "stocks": 3,
+          "tov": 1,
+          "fpts": 26,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        },
         {
           "melbourne_date": "2026-12-17",
           "game_id": "401910120",
@@ -320038,21 +321142,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 4.4,
-          "reb": 2.4,
-          "ast": 0.2,
+          "pts": 5.2,
+          "reb": 2.8,
+          "ast": 0.6,
           "three": 0.6,
-          "fpts": 8.6
+          "fpts": 13
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 5.2,
-          "reb": 1.8,
-          "ast": 0.5,
-          "three": 1,
-          "fpts": 10.7
+          "pts": 4.4,
+          "reb": 1.9,
+          "ast": 0.6,
+          "three": 0.6,
+          "fpts": 10.8
         }
       }
     },
@@ -320061,6 +321165,41 @@
       "name": "Obi Toppin",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4278355",
+          "name": "Obi Toppin",
+          "team": "IND",
+          "minutes": 17,
+          "pts": 16,
+          "reb": 7,
+          "ast": 2,
+          "three": 4,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 33,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 10.534229225375249,
+              "reb": 3.418795695790567,
+              "ast": 1.6949757897752213,
+              "three_pm": 1.813780651925373
+            },
+            "absolute_errors": {
+              "pts": 5.465770774624751,
+              "reb": 3.581204304209433,
+              "ast": 0.30502421022477866,
+              "three_pm": 2.1862193480746273,
+              "minutes": 3.4753299999999996
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -320450,21 +321589,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 12.8,
-          "reb": 2.4,
+          "pts": 12.6,
+          "reb": 3.2,
           "ast": 1.8,
-          "three": 2.6,
-          "fpts": 21.6
+          "three": 3,
+          "fpts": 23.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 10.2,
-          "reb": 2.3,
-          "ast": 1.7,
-          "three": 1.6,
-          "fpts": 17
+          "pts": 10.8,
+          "reb": 2.8,
+          "ast": 1.5,
+          "three": 2,
+          "fpts": 18.1
         }
       }
     },
@@ -320473,6 +321612,41 @@
       "name": "T.J. McConnell",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "2530530",
+          "name": "T.J. McConnell",
+          "team": "IND",
+          "minutes": 16,
+          "pts": 13,
+          "reb": 2,
+          "ast": 6,
+          "three": 0,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 1,
+          "fpts": 31,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.546372926704589,
+              "reb": 1.9077345887817312,
+              "ast": 4.136995363711108,
+              "three_pm": 0.09041654438032792
+            },
+            "absolute_errors": {
+              "pts": 5.453627073295411,
+              "reb": 0.09226541121826881,
+              "ast": 1.863004636288892,
+              "three_pm": 0.09041654438032792,
+              "minutes": 0.15969000000000122
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -320797,21 +321971,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 7.6,
+          "pts": 7.4,
           "reb": 1.6,
-          "ast": 3.8,
+          "ast": 4,
           "three": 0,
-          "fpts": 20.6
+          "fpts": 20
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 7.1,
+          "pts": 7.8,
           "reb": 2.1,
-          "ast": 4.2,
+          "ast": 4.7,
           "three": 0,
-          "fpts": 20.1
+          "fpts": 21.9
         }
       }
     },
@@ -320820,6 +321994,41 @@
       "name": "Kelly Oubre Jr.",
       "team": "IND",
       "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "3133603",
+          "name": "Kelly Oubre Jr.",
+          "team": "IND",
+          "minutes": 26,
+          "pts": 12,
+          "reb": 1,
+          "ast": 2,
+          "three": 1,
+          "stl": 1,
+          "blk": 2,
+          "stocks": 3,
+          "tov": 0,
+          "fpts": 29,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 16.12269559307873,
+              "reb": 3.7848117761045326,
+              "ast": 0.9059390943724934,
+              "three_pm": 2.5495781042644845
+            },
+            "absolute_errors": {
+              "pts": 4.122695593078731,
+              "reb": 2.7848117761045326,
+              "ast": 1.0940609056275066,
+              "three_pm": 1.5495781042644845,
+              "minutes": 2.7754499999999993
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-18",
           "game_id": "401910130",
@@ -321229,21 +322438,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 18.4,
-          "reb": 3.6,
-          "ast": 0.6,
-          "three": 2.8,
-          "fpts": 34.4
+          "pts": 17.4,
+          "reb": 2.6,
+          "ast": 1,
+          "three": 2.4,
+          "fpts": 33.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 16.9,
-          "reb": 3.9,
+          "pts": 16.7,
+          "reb": 3.8,
           "ast": 0.8,
           "three": 2,
-          "fpts": 31.9
+          "fpts": 32.8
         }
       }
     },
@@ -334999,6 +336208,41 @@
       "team": "LAC",
       "games": [
         {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "3913176",
+          "name": "Brandon Ingram",
+          "team": "LAC",
+          "minutes": 30,
+          "pts": 22,
+          "reb": 3,
+          "ast": 2,
+          "three": 3,
+          "stl": 2,
+          "blk": 1,
+          "stocks": 3,
+          "tov": 3,
+          "fpts": 40,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 16.141320208168143,
+              "reb": 6.083366194641099,
+              "ast": 5.0446513683173375,
+              "three_pm": 0.992912623689938
+            },
+            "absolute_errors": {
+              "pts": 5.858679791831857,
+              "reb": 3.0833661946410986,
+              "ast": 3.0446513683173375,
+              "three_pm": 2.007087376310062,
+              "minutes": 1.9662800000000011
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-19",
           "game_id": "401910134",
           "id": "3913176",
@@ -335070,23 +336314,23 @@
         }
       ],
       "last5": {
-        "games": 2,
+        "games": 3,
         "averages": {
-          "pts": 8.5,
-          "reb": 4,
+          "pts": 13,
+          "reb": 3.6666666666666665,
           "ast": 2,
-          "three": 0.5,
-          "fpts": 11.5
+          "three": 1.3333333333333333,
+          "fpts": 21
         }
       },
       "last10": {
-        "games": 2,
+        "games": 3,
         "averages": {
-          "pts": 8.5,
-          "reb": 4,
+          "pts": 13,
+          "reb": 3.6666666666666665,
           "ast": 2,
-          "three": 0.5,
-          "fpts": 11.5
+          "three": 1.3333333333333333,
+          "fpts": 21
         }
       }
     },
@@ -335520,6 +336764,120 @@
       }
     },
     {
+      "id": "4683935",
+      "name": "Blake Wesley",
+      "team": "IND",
+      "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "4683935",
+          "name": "Blake Wesley",
+          "team": "IND",
+          "minutes": 16,
+          "pts": 7,
+          "reb": 1,
+          "ast": 1,
+          "three": 1,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 13,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        },
+        {
+          "melbourne_date": "2026-10-31",
+          "game_id": "401909284",
+          "id": "4683935",
+          "name": "Blake Wesley",
+          "team": "LAC",
+          "minutes": 5,
+          "pts": 0,
+          "reb": 4,
+          "ast": 0,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 0,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        }
+      ],
+      "last5": {
+        "games": 2,
+        "averages": {
+          "pts": 3.5,
+          "reb": 2.5,
+          "ast": 0.5,
+          "three": 0.5,
+          "fpts": 6.5
+        }
+      },
+      "last10": {
+        "games": 2,
+        "averages": {
+          "pts": 3.5,
+          "reb": 2.5,
+          "ast": 0.5,
+          "three": 0.5,
+          "fpts": 6.5
+        }
+      }
+    },
+    {
+      "id": "5157066",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "games": [
+        {
+          "melbourne_date": "2026-12-21",
+          "game_id": "401910158",
+          "id": "5157066",
+          "name": "Johnny Furphy",
+          "team": "IND",
+          "minutes": 7,
+          "pts": 0,
+          "reb": 3,
+          "ast": 0,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 2,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        }
+      ],
+      "last5": {
+        "games": 1,
+        "averages": {
+          "pts": 0,
+          "reb": 3,
+          "ast": 0,
+          "three": 0,
+          "fpts": 2
+        }
+      },
+      "last10": {
+        "games": 1,
+        "averages": {
+          "pts": 0,
+          "reb": 3,
+          "ast": 0,
+          "three": 0,
+          "fpts": 2
+        }
+      }
+    },
+    {
       "id": "4701225",
       "name": "PJ Hall",
       "team": "CHA",
@@ -335560,53 +336918,6 @@
         "averages": {
           "pts": 0,
           "reb": 1,
-          "ast": 0,
-          "three": 0,
-          "fpts": 0
-        }
-      }
-    },
-    {
-      "id": "4683935",
-      "name": "Blake Wesley",
-      "team": "LAC",
-      "games": [
-        {
-          "melbourne_date": "2026-10-31",
-          "game_id": "401909284",
-          "id": "4683935",
-          "name": "Blake Wesley",
-          "team": "LAC",
-          "minutes": 5,
-          "pts": 0,
-          "reb": 4,
-          "ast": 0,
-          "three": 0,
-          "stl": 0,
-          "blk": 0,
-          "stocks": 0,
-          "tov": 0,
-          "fpts": 0,
-          "double_double": false,
-          "triple_double": false,
-          "projection_grade": null
-        }
-      ],
-      "last5": {
-        "games": 1,
-        "averages": {
-          "pts": 0,
-          "reb": 4,
-          "ast": 0,
-          "three": 0,
-          "fpts": 0
-        }
-      },
-      "last10": {
-        "games": 1,
-        "averages": {
-          "pts": 0,
-          "reb": 4,
           "ast": 0,
           "three": 0,
           "fpts": 0
