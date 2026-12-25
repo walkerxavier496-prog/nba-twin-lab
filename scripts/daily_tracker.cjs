@@ -247,6 +247,24 @@ function needsScheduleRefresh(gameData, date, now, alreadyLocked = false) {
   }
 }
 
+// A missing/stale player build can be recovered only while the same slate
+// is eligible and its schedule is fresh. buildLock rechecks real time and
+// both source timestamps after the refresh, so recovery cannot relax a guard.
+function needsPlayerRefresh(gameData, snapshot, date, now, alreadyLocked = false) {
+  if (alreadyLocked) return false;
+  const target = (gameData.games || []).filter(game => A.melbourneDate(game.date) === date);
+  if (!target.length || target.some(game => game.status !== 'scheduled')) return false;
+  const firstTip = Math.min(...target.map(game => Date.parse(game.date)));
+  const minutesBefore = (firstTip - now) / 60000;
+  if (!(minutesBefore >= LOCK_MINUTES_BEFORE_TIP && minutesBefore <= LOCK_MAX_MINUTES_BEFORE_TIP)) return false;
+  try { assertFresh('Schedule/results', gameData, now, MAX_GAME_FEED_AGE_HOURS, firstTip); }
+  catch { return false; }
+  try {
+    assertFresh('V9 player/rotation', snapshot, now, MAX_PLAYER_FEED_AGE_HOURS, firstTip);
+    return false;
+  } catch { return true; }
+}
+
 function buildLock({ date, now, simulations = DEFAULT_SIMULATIONS }) {
   const gameData = readJson(GAME_FEED);
   const snapshot = readJson(path.join(DATA, 'v7-current.json'));
@@ -754,6 +772,13 @@ async function main() {
     const date = options.date || process.env.TRACKER_DATE || A.melbourneDate(now);
     console.log(needsScheduleRefresh(readJson(GAME_FEED), date, now, Boolean(lockForDate(date))));
   }
+  else if (options.command === 'needs-player-refresh') {
+    const now = Date.now();
+    const date = options.date || process.env.TRACKER_DATE || A.melbourneDate(now);
+    let snapshot = null;
+    try { snapshot = readJson(path.join(DATA, 'v7-current.json')); } catch {}
+    console.log(needsPlayerRefresh(readJson(GAME_FEED), snapshot, date, now, Boolean(lockForDate(date))));
+  }
   else if (options.command === 'index') buildLedger(Date.parse(options.now || new Date().toISOString()));
   else if (options.command === 'verify') verifyAll();
   else throw new Error(`Unknown command: ${options.command}`);
@@ -762,7 +787,7 @@ async function main() {
 if (require.main === module) main().catch(error => { console.error(error.stack || error.message); process.exit(1); });
 
 module.exports = {
-  needsScheduleRefresh, buildLock, buildReview, buildLedger, buildPerformanceCentre, processFinalGames, derivedReviewForDate,
+  needsScheduleRefresh, needsPlayerRefresh, buildLock, buildReview, buildLedger, buildPerformanceCentre, processFinalGames, derivedReviewForDate,
   verifyAll, verifyChallengeLink, verifyReviewProbabilities, reviewWindowOpen, v9Projections, contextProfiles, trainedScoreMachine, gameReviewFile,
   LOCK_MINUTES_BEFORE_TIP, LOCK_MAX_MINUTES_BEFORE_TIP,
 };

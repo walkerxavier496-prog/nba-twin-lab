@@ -37,6 +37,23 @@ def test_daily_publication_isolated_from_unrelated_website_tests():
     assert "scripts/validate_release.sh" not in gate
 
 
+
+def test_daily_player_recovery_is_guarded_and_publishes_only_approved_outputs():
+    workflow = yaml.safe_load((ROOT / ".github/workflows/daily-audit.yml").read_text())
+    steps = workflow["jobs"]["track"]["steps"]
+    names = [step.get("name") for step in steps]
+    recovery = names.index("Recover stale player snapshot for an eligible unlocked slate")
+    assert names.index("Revalidate stale schedule for an eligible unlocked slate") < recovery
+    assert recovery < names.index("Lock eligible slate or ingest each complete final independently")
+    command = steps[recovery]["run"]
+    assert "needs-player-refresh" in command and "timeout 300s" in command
+    allowed = json.loads((ROOT / "scripts/publication.json").read_text())["daily-audit"]
+    assert "data/v7-current.json" in allowed
+    assert "research-reviews/chronology-v1/runs/*/v9-player-report.json" in allowed
+    assert "research-reviews/**/*.json" not in allowed
+    assert pub.immutable("research-reviews/chronology-v1/runs/example/v9-player-report.json")
+
+
 def git(cwd, *args):
     return subprocess.check_output(["git", "-C", str(cwd), *args], text=True).strip()
 

@@ -258,3 +258,19 @@ test('stale schedule gets one refresh opportunity only within the unlocked preti
   assert.equal(T.needsScheduleRefresh(feed, date, beforeTip, true), false);
   assert.equal(T.needsScheduleRefresh({ ...feed, games: [{ date: first, status: 'live' }] }, date, beforeTip), false);
 });
+
+test('Christmas stale V9 can refresh only for a fresh scheduled unlocked slate before cutoff', () => {
+  const date = '2026-12-26';
+  const first = '2026-12-25T17:00:00Z';
+  const feed = { built_at_utc: '2026-12-24T21:56:20Z', games: [{ date: first, status: 'scheduled' }] };
+  const stale = { built_at_utc: '2026-12-24T20:00:57Z' };
+  const now = Date.parse('2026-12-25T15:38:18Z');
+  assert.equal(T.needsPlayerRefresh(feed, stale, date, now), true);
+  assert.equal(T.needsPlayerRefresh(feed, { built_at_utc: '2026-12-25T14:10:00Z' }, date, now), false);
+  assert.equal(T.needsPlayerRefresh(feed, stale, date, now, true), false);
+  assert.equal(T.needsPlayerRefresh(feed, stale, date, Date.parse('2026-12-25T12:59:00Z')), false);
+  assert.equal(T.needsPlayerRefresh({ ...feed, built_at_utc: '2026-12-25T16:30:00Z' }, stale, date, Date.parse('2026-12-25T16:41:00Z')), false);
+  assert.equal(T.needsPlayerRefresh({ ...feed, built_at_utc: '2026-12-24T11:00:00Z' }, stale, date, now), false);
+  assert.equal(T.needsPlayerRefresh({ ...feed, games: [{ date: first, status: 'live' }] }, stale, date, now), false);
+  assert.equal(T.needsPlayerRefresh(feed, {}, date, now), true);
+});

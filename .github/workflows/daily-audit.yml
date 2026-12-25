@@ -10,6 +10,7 @@ on:
       - '.github/courthesis-forecast-wake.json'
       - 'tests/home_rail_states.test.cjs'
       - 'scripts/daily_tracker.cjs'
+      - 'scripts/refresh_pretip_player.sh'
       - 'build_predictions.py'
       - 'scripts/build_official_availability.py'
       - 'tests/daily_audit.test.cjs'
@@ -86,6 +87,16 @@ jobs:
             printf 'NBA_LOCK_GAMES_FILE=%s\n' "$feed" >> "$GITHUB_ENV"
           else
             echo '::warning title=Pre-tip schedule refresh failed::Existing freshness guards remain active; final result ingestion can continue.'
+          fi
+      - name: Recover stale player snapshot for an eligible unlocked slate
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$(node scripts/daily_tracker.cjs needs-player-refresh)" != true ]; then exit 0; fi
+          if timeout 300s bash scripts/refresh_pretip_player.sh "$RUNNER_TEMP/pretip-player"; then
+            echo 'Fresh V9 snapshot validated and ready for the immutable lock.'
+          else
+            echo '::warning title=Pre-tip player refresh failed::Existing freshness guards remain active; final result ingestion can continue.'
           fi
       - name: Refresh official NBA roster/injury evidence (fail closed)
         run: python scripts/build_official_availability.py
