@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-performance-centre-v1",
-  "generated_at_utc": "2026-12-26T20:48:18.663Z",
+  "generated_at_utc": "2026-12-26T23:32:17.586Z",
   "source": "Append-only verified ESPN final-game reviews; live games are layered in the browser and labelled live.",
   "fantasy_formula": "ESPN default: PTS + 3PM + 2 FGM - FGA + FTM - FTA + REB + 2 AST + 4 STL + 4 BLK - 2 TOV",
   "days": [
@@ -178460,7 +178460,7 @@
     {
       "melbourne_date": "2026-12-27",
       "status": "partial",
-      "completed_games": 1,
+      "completed_games": 2,
       "expected_games": 8,
       "games": [
         {
@@ -179120,6 +179120,650 @@
                   "ast": 1.1582480843678131,
                   "three_pm": 1.3245369157321845,
                   "minutes": 5.636189999999999
+                }
+              }
+            }
+          ]
+        },
+        {
+          "game_id": "401910188",
+          "tip_utc": "2026-12-26T20:30:00.000Z",
+          "home": {
+            "abbr": "ATL",
+            "score": 107
+          },
+          "away": {
+            "abbr": "CHA",
+            "score": 111
+          },
+          "players": [
+            {
+              "id": "4433287",
+              "name": "Brandon Miller",
+              "team": "CHA",
+              "minutes": 36,
+              "pts": 19,
+              "reb": 5,
+              "ast": 7,
+              "three": 2,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 3,
+              "fpts": 33,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 19.733501669487136,
+                  "reb": 5.703394958469081,
+                  "ast": 3.845854469201498,
+                  "three_pm": 2.3776126354687737
+                },
+                "absolute_errors": {
+                  "pts": 0.7335016694871364,
+                  "reb": 0.7033949584690813,
+                  "ast": 3.154145530798502,
+                  "three_pm": 0.37761263546877366,
+                  "minutes": 3.3157500000000013
+                }
+              }
+            },
+            {
+              "id": "4396971",
+              "name": "Naz Reid",
+              "team": "CHA",
+              "minutes": 34,
+              "pts": 31,
+              "reb": 10,
+              "ast": 3,
+              "three": 3,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 3,
+              "fpts": 51,
+              "double_double": true,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 16.67049498417924,
+                  "reb": 10.18805936551542,
+                  "ast": 3.2269699559597615,
+                  "three_pm": 2.775399191856818
+                },
+                "absolute_errors": {
+                  "pts": 14.32950501582076,
+                  "reb": 0.18805936551541969,
+                  "ast": 0.22696995595976155,
+                  "three_pm": 0.22460080814318184,
+                  "minutes": 2.2732499999999973
+                }
+              }
+            },
+            {
+              "id": "4576060",
+              "name": "Ryan Kalkbrenner",
+              "team": "CHA",
+              "minutes": 26,
+              "pts": 3,
+              "reb": 5,
+              "ast": 4,
+              "three": 1,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 2,
+              "fpts": 14,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 6.48244264386117,
+                  "reb": 7.126350798706864,
+                  "ast": 1.9227519073656285,
+                  "three_pm": 0
+                },
+                "absolute_errors": {
+                  "pts": 3.4824426438611704,
+                  "reb": 2.1263507987068637,
+                  "ast": 2.0772480926343713,
+                  "three_pm": 1,
+                  "minutes": 4.13308
+                }
+              }
+            },
+            {
+              "id": "3032979",
+              "name": "Dennis Schroder",
+              "team": "CHA",
+              "minutes": 33,
+              "pts": 20,
+              "reb": 2,
+              "ast": 5,
+              "three": 3,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 2,
+              "fpts": 33,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.019534837231785,
+                  "reb": 2.4736094533806203,
+                  "ast": 3.6663709472719894,
+                  "three_pm": 0.8722529947243676
+                },
+                "absolute_errors": {
+                  "pts": 12.980465162768215,
+                  "reb": 0.4736094533806203,
+                  "ast": 1.3336290527280106,
+                  "three_pm": 2.1277470052756327,
+                  "minutes": 13.426279999999998
+                }
+              }
+            },
+            {
+              "id": "5060701",
+              "name": "Christian Anderson",
+              "team": "CHA",
+              "minutes": 26,
+              "pts": 6,
+              "reb": 1,
+              "ast": 1,
+              "three": 2,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 1,
+              "fpts": 10,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.252050361704652,
+                  "reb": 2.7135189912260618,
+                  "ast": 2.2281719509454976,
+                  "three_pm": 1.7325424839934556
+                },
+                "absolute_errors": {
+                  "pts": 1.2520503617046517,
+                  "reb": 1.7135189912260618,
+                  "ast": 1.2281719509454976,
+                  "three_pm": 0.26745751600654444,
+                  "minutes": 7.388919999999999
+                }
+              }
+            },
+            {
+              "id": "2583632",
+              "name": "Royce O'Neale",
+              "team": "CHA",
+              "minutes": 14,
+              "pts": 8,
+              "reb": 0,
+              "ast": 1,
+              "three": 2,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 17,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": null
+            },
+            {
+              "id": "4066218",
+              "name": "Grant Williams",
+              "team": "CHA",
+              "minutes": 24,
+              "pts": 3,
+              "reb": 3,
+              "ast": 1,
+              "three": 1,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 2,
+              "fpts": 3,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.403517501062048,
+                  "reb": 1.8701537368294858,
+                  "ast": 0.7358793459009528,
+                  "three_pm": 1.5690343671934543
+                },
+                "absolute_errors": {
+                  "pts": 4.403517501062048,
+                  "reb": 1.1298462631705142,
+                  "ast": 0.26412065409904717,
+                  "three_pm": 0.5690343671934543,
+                  "minutes": 4.124929999999999
+                }
+              }
+            },
+            {
+              "id": "5211176",
+              "name": "Tidjane Salaun",
+              "team": "CHA",
+              "minutes": 12,
+              "pts": 0,
+              "reb": 4,
+              "ast": 2,
+              "three": 0,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 7,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 7.236177323663157,
+                  "reb": 2.768685190088381,
+                  "ast": 0.4974858729709645,
+                  "three_pm": 1.9680069607602548
+                },
+                "absolute_errors": {
+                  "pts": 7.236177323663157,
+                  "reb": 1.231314809911619,
+                  "ast": 1.5025141270290354,
+                  "three_pm": 1.9680069607602548,
+                  "minutes": 1.5945400000000003
+                }
+              }
+            },
+            {
+              "id": "5281370",
+              "name": "Hannes Steinbach",
+              "team": "CHA",
+              "minutes": 16,
+              "pts": 6,
+              "reb": 5,
+              "ast": 0,
+              "three": 0,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 1,
+              "fpts": 14,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 4.573658813465175,
+                  "reb": 4.650214570467154,
+                  "ast": 0.9165901584763044,
+                  "three_pm": 0
+                },
+                "absolute_errors": {
+                  "pts": 1.4263411865348248,
+                  "reb": 0.3497854295328464,
+                  "ast": 0.9165901584763044,
+                  "three_pm": 0,
+                  "minutes": 3.6165199999999995
+                }
+              }
+            },
+            {
+              "id": "4602025",
+              "name": "Sion James",
+              "team": "CHA",
+              "minutes": 20,
+              "pts": 15,
+              "reb": 2,
+              "ast": 1,
+              "three": 3,
+              "stl": 2,
+              "blk": 0,
+              "stocks": 2,
+              "tov": 1,
+              "fpts": 32,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 2.1866538067534917,
+                  "reb": 1.5249034707769533,
+                  "ast": 0.9394755193429125,
+                  "three_pm": 0.186764758870394
+                },
+                "absolute_errors": {
+                  "pts": 12.813346193246508,
+                  "reb": 0.4750965292230467,
+                  "ast": 0.06052448065708749,
+                  "three_pm": 2.8132352411296058,
+                  "minutes": 11.85666
+                }
+              }
+            },
+            {
+              "id": "4431680",
+              "name": "Onyeka Okongwu",
+              "team": "ATL",
+              "minutes": 33,
+              "pts": 29,
+              "reb": 8,
+              "ast": 3,
+              "three": 3,
+              "stl": 0,
+              "blk": 1,
+              "stocks": 1,
+              "tov": 3,
+              "fpts": 50,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 18.009750027601786,
+                  "reb": 6.86815437744272,
+                  "ast": 2.8762951326980994,
+                  "three_pm": 2.786639283281105
+                },
+                "absolute_errors": {
+                  "pts": 10.990249972398214,
+                  "reb": 1.1318456225572797,
+                  "ast": 0.12370486730190056,
+                  "three_pm": 0.21336071671889512,
+                  "minutes": 3.4925800000000002
+                }
+              }
+            },
+            {
+              "id": "4278039",
+              "name": "Nickeil Alexander-Walker",
+              "team": "ATL",
+              "minutes": 31,
+              "pts": 12,
+              "reb": 4,
+              "ast": 4,
+              "three": 1,
+              "stl": 2,
+              "blk": 2,
+              "stocks": 4,
+              "tov": 0,
+              "fpts": 33,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 20.9706550252775,
+                  "reb": 3.2728267083074876,
+                  "ast": 3.570191422113148,
+                  "three_pm": 2.4376821798347503
+                },
+                "absolute_errors": {
+                  "pts": 8.970655025277502,
+                  "reb": 0.7271732916925124,
+                  "ast": 0.4298085778868521,
+                  "three_pm": 1.4376821798347503,
+                  "minutes": 2.1108699999999985
+                }
+              }
+            },
+            {
+              "id": "4397020",
+              "name": "Luguentz Dort",
+              "team": "ATL",
+              "minutes": 33,
+              "pts": 19,
+              "reb": 2,
+              "ast": 0,
+              "three": 4,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 31,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 12.92543332642,
+                  "reb": 4.293076889078377,
+                  "ast": 1.7513849952144083,
+                  "three_pm": 1.9828616854552308
+                },
+                "absolute_errors": {
+                  "pts": 6.07456667358,
+                  "reb": 2.2930768890783773,
+                  "ast": 1.7513849952144083,
+                  "three_pm": 2.017138314544769,
+                  "minutes": 5.072559999999999
+                }
+              }
+            },
+            {
+              "id": "4869342",
+              "name": "Dyson Daniels",
+              "team": "ATL",
+              "minutes": 35,
+              "pts": 22,
+              "reb": 14,
+              "ast": 4,
+              "three": 2,
+              "stl": 3,
+              "blk": 0,
+              "stocks": 3,
+              "tov": 1,
+              "fpts": 60,
+              "double_double": true,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 6.9493266875939845,
+                  "reb": 8.131721488364448,
+                  "ast": 6.231954994802301,
+                  "three_pm": 0.052242632324277734
+                },
+                "absolute_errors": {
+                  "pts": 15.050673312406015,
+                  "reb": 5.868278511635552,
+                  "ast": 2.231954994802301,
+                  "three_pm": 1.9477573676757223,
+                  "minutes": 1.9996599999999987
+                }
+              }
+            },
+            {
+              "id": "5149077",
+              "name": "Kingston Flemings",
+              "team": "ATL",
+              "minutes": 35,
+              "pts": 12,
+              "reb": 1,
+              "ast": 8,
+              "three": 0,
+              "stl": 2,
+              "blk": 0,
+              "stocks": 2,
+              "tov": 2,
+              "fpts": 34,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 11.969354895353016,
+                  "reb": 3.45084762688899,
+                  "ast": 6.0660654695712255,
+                  "three_pm": 0.5350817927859426
+                },
+                "absolute_errors": {
+                  "pts": 0.030645104646984223,
+                  "reb": 2.45084762688899,
+                  "ast": 1.9339345304287745,
+                  "three_pm": 0.5350817927859426,
+                  "minutes": 3.6614700000000013
+                }
+              }
+            },
+            {
+              "id": "2578185",
+              "name": "Dorian Finney-Smith",
+              "team": "ATL",
+              "minutes": 8,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": -1,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": null
+            },
+            {
+              "id": "4280151",
+              "name": "Corey Kispert",
+              "team": "ATL",
+              "minutes": 18,
+              "pts": 0,
+              "reb": 2,
+              "ast": 2,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": -2,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 11.804157629906554,
+                  "reb": 3.945546437490032,
+                  "ast": 1.405125913649188,
+                  "three_pm": 1.9996903543109428
+                },
+                "absolute_errors": {
+                  "pts": 11.804157629906554,
+                  "reb": 1.945546437490032,
+                  "ast": 0.594874086350812,
+                  "three_pm": 1.9996903543109428,
+                  "minutes": 5.6632
+                }
+              }
+            },
+            {
+              "id": "5106262",
+              "name": "Zuby Ejiofor",
+              "team": "ATL",
+              "minutes": 20,
+              "pts": 6,
+              "reb": 3,
+              "ast": 3,
+              "three": 0,
+              "stl": 1,
+              "blk": 0,
+              "stocks": 1,
+              "tov": 0,
+              "fpts": 18,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 8.630046953951116,
+                  "reb": 4.644149707525047,
+                  "ast": 0.7125204044866242,
+                  "three_pm": 1.100074749016697
+                },
+                "absolute_errors": {
+                  "pts": 2.6300469539511155,
+                  "reb": 1.644149707525047,
+                  "ast": 2.2874795955133758,
+                  "three_pm": 1.100074749016697,
+                  "minutes": 1.066320000000001
+                }
+              }
+            },
+            {
+              "id": "3146557",
+              "name": "Jock Landale",
+              "team": "ATL",
+              "minutes": 15,
+              "pts": 5,
+              "reb": 3,
+              "ast": 1,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 0,
+              "fpts": 10,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 6.657027941389502,
+                  "reb": 4.336565507960986,
+                  "ast": 1.4791565284308321,
+                  "three_pm": 0.619525995619593
+                },
+                "absolute_errors": {
+                  "pts": 1.6570279413895017,
+                  "reb": 1.3365655079609864,
+                  "ast": 0.4791565284308321,
+                  "three_pm": 0.619525995619593,
+                  "minutes": 1.2775800000000004
+                }
+              }
+            },
+            {
+              "id": "4431941",
+              "name": "RayJ Dennis",
+              "team": "ATL",
+              "minutes": 13,
+              "pts": 2,
+              "reb": 2,
+              "ast": 2,
+              "three": 0,
+              "stl": 0,
+              "blk": 0,
+              "stocks": 0,
+              "tov": 2,
+              "fpts": 2,
+              "double_double": false,
+              "triple_double": false,
+              "projection_grade": {
+                "disposition": "played_scored",
+                "projection_if_play": {
+                  "pts": 5.068521854137841,
+                  "reb": 1.6739284749506036,
+                  "ast": 2.226993845239219,
+                  "three_pm": 0.4906517777793396
+                },
+                "absolute_errors": {
+                  "pts": 3.068521854137841,
+                  "reb": 0.3260715250493964,
+                  "ast": 0.22699384523921884,
+                  "three_pm": 0.4906517777793396,
+                  "minutes": 1.3994199999999992
                 }
               }
             }
@@ -196632,6 +197276,41 @@
       "team": "CHA",
       "games": [
         {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4433287",
+          "name": "Brandon Miller",
+          "team": "CHA",
+          "minutes": 36,
+          "pts": 19,
+          "reb": 5,
+          "ast": 7,
+          "three": 2,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 3,
+          "fpts": 33,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 19.733501669487136,
+              "reb": 5.703394958469081,
+              "ast": 3.845854469201498,
+              "three_pm": 2.3776126354687737
+            },
+            "absolute_errors": {
+              "pts": 0.7335016694871364,
+              "reb": 0.7033949584690813,
+              "ast": 3.154145530798502,
+              "three_pm": 0.37761263546877366,
+              "minutes": 3.3157500000000013
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
           "id": "4433287",
@@ -197160,21 +197839,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 19.4,
-          "reb": 5.6,
-          "ast": 4,
-          "three": 2,
-          "fpts": 32.6
+          "pts": 18.6,
+          "reb": 4,
+          "ast": 4.2,
+          "three": 2.2,
+          "fpts": 30.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 18.5,
-          "reb": 5.1,
-          "ast": 3.4,
-          "three": 2.6,
-          "fpts": 28.6
+          "pts": 17.6,
+          "reb": 5.4,
+          "ast": 3.7,
+          "three": 2.3,
+          "fpts": 28.1
         }
       }
     },
@@ -197183,6 +197862,41 @@
       "name": "Naz Reid",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4396971",
+          "name": "Naz Reid",
+          "team": "CHA",
+          "minutes": 34,
+          "pts": 31,
+          "reb": 10,
+          "ast": 3,
+          "three": 3,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 3,
+          "fpts": 51,
+          "double_double": true,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 16.67049498417924,
+              "reb": 10.18805936551542,
+              "ast": 3.2269699559597615,
+              "three_pm": 2.775399191856818
+            },
+            "absolute_errors": {
+              "pts": 14.32950501582076,
+              "reb": 0.18805936551541969,
+              "ast": 0.22696995595976155,
+              "three_pm": 0.22460080814318184,
+              "minutes": 2.2732499999999973
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -197782,21 +198496,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 17.8,
-          "reb": 9.4,
+          "pts": 22.6,
+          "reb": 10.2,
           "ast": 3.8,
-          "three": 2.8,
-          "fpts": 37.2
+          "three": 3.2,
+          "fpts": 44.6
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 16.8,
-          "reb": 8.9,
-          "ast": 3,
-          "three": 2.4,
-          "fpts": 31.4
+          "pts": 17.6,
+          "reb": 8.8,
+          "ast": 2.9,
+          "three": 2.3,
+          "fpts": 30.6
         }
       }
     },
@@ -197805,6 +198519,41 @@
       "name": "Dennis Schroder",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "3032979",
+          "name": "Dennis Schroder",
+          "team": "CHA",
+          "minutes": 33,
+          "pts": 20,
+          "reb": 2,
+          "ast": 5,
+          "three": 3,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 2,
+          "fpts": 33,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.019534837231785,
+              "reb": 2.4736094533806203,
+              "ast": 3.6663709472719894,
+              "three_pm": 0.8722529947243676
+            },
+            "absolute_errors": {
+              "pts": 12.980465162768215,
+              "reb": 0.4736094533806203,
+              "ast": 1.3336290527280106,
+              "three_pm": 2.1277470052756327,
+              "minutes": 13.426279999999998
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -198124,21 +198873,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 7.6,
+          "pts": 10.6,
           "reb": 2.4,
-          "ast": 3.8,
-          "three": 1,
-          "fpts": 18
+          "ast": 4.4,
+          "three": 1.6,
+          "fpts": 22.8
         }
       },
       "last10": {
-        "games": 9,
+        "games": 10,
         "averages": {
-          "pts": 7.444444444444445,
-          "reb": 2.2222222222222223,
-          "ast": 4.111111111111111,
-          "three": 0.8888888888888888,
-          "fpts": 16.333333333333332
+          "pts": 8.7,
+          "reb": 2.2,
+          "ast": 4.2,
+          "three": 1.1,
+          "fpts": 18
         }
       }
     },
@@ -198147,6 +198896,41 @@
       "name": "Sion James",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4602025",
+          "name": "Sion James",
+          "team": "CHA",
+          "minutes": 20,
+          "pts": 15,
+          "reb": 2,
+          "ast": 1,
+          "three": 3,
+          "stl": 2,
+          "blk": 0,
+          "stocks": 2,
+          "tov": 1,
+          "fpts": 32,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 2.1866538067534917,
+              "reb": 1.5249034707769533,
+              "ast": 0.9394755193429125,
+              "three_pm": 0.186764758870394
+            },
+            "absolute_errors": {
+              "pts": 12.813346193246508,
+              "reb": 0.4750965292230467,
+              "ast": 0.06052448065708749,
+              "three_pm": 2.8132352411296058,
+              "minutes": 11.85666
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -198676,21 +199460,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 2.8,
-          "reb": 2,
+          "pts": 4.6,
+          "reb": 1.2,
           "ast": 1.2,
-          "three": 0.2,
-          "fpts": 7
+          "three": 0.8,
+          "fpts": 10.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 3.4,
-          "reb": 3.5,
-          "ast": 2.6,
-          "three": 0.3,
-          "fpts": 10
+          "pts": 4.6,
+          "reb": 2.9,
+          "ast": 2.1,
+          "three": 0.6,
+          "fpts": 11.9
         }
       }
     },
@@ -198699,6 +199483,26 @@
       "name": "Royce O'Neale",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "2583632",
+          "name": "Royce O'Neale",
+          "team": "CHA",
+          "minutes": 14,
+          "pts": 8,
+          "reb": 0,
+          "ast": 1,
+          "three": 2,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 17,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        },
         {
           "melbourne_date": "2026-11-29",
           "game_id": "401910047",
@@ -199053,21 +199857,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 6.4,
-          "reb": 2.8,
-          "ast": 0.4,
+          "pts": 6.6,
+          "reb": 2,
+          "ast": 0.6,
           "three": 2,
-          "fpts": 9.6
+          "fpts": 11.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 6.6,
-          "reb": 3.4,
+          "pts": 6.7,
+          "reb": 3.1,
           "ast": 0.7,
           "three": 1.7,
-          "fpts": 12.4
+          "fpts": 13.3
         }
       }
     },
@@ -199076,6 +199880,41 @@
       "name": "Tidjane Salaun",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "5211176",
+          "name": "Tidjane Salaun",
+          "team": "CHA",
+          "minutes": 12,
+          "pts": 0,
+          "reb": 4,
+          "ast": 2,
+          "three": 0,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 7,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.236177323663157,
+              "reb": 2.768685190088381,
+              "ast": 0.4974858729709645,
+              "three_pm": 1.9680069607602548
+            },
+            "absolute_errors": {
+              "pts": 7.236177323663157,
+              "reb": 1.231314809911619,
+              "ast": 1.5025141270290354,
+              "three_pm": 1.9680069607602548,
+              "minutes": 1.5945400000000003
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -199605,21 +200444,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 8.6,
-          "reb": 2.8,
-          "ast": 0.8,
-          "three": 2.6,
-          "fpts": 21.6
+          "pts": 6.8,
+          "reb": 2.6,
+          "ast": 1.2,
+          "three": 2,
+          "fpts": 19.2
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 5.5,
+          "pts": 5.3,
           "reb": 2.4,
-          "ast": 0.6,
+          "ast": 0.8,
           "three": 1.4,
-          "fpts": 13.4
+          "fpts": 13.6
         }
       }
     },
@@ -199628,6 +200467,41 @@
       "name": "Ryan Kalkbrenner",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4576060",
+          "name": "Ryan Kalkbrenner",
+          "team": "CHA",
+          "minutes": 26,
+          "pts": 3,
+          "reb": 5,
+          "ast": 4,
+          "three": 1,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 2,
+          "fpts": 14,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 6.48244264386117,
+              "reb": 7.126350798706864,
+              "ast": 1.9227519073656285,
+              "three_pm": 0
+            },
+            "absolute_errors": {
+              "pts": 3.4824426438611704,
+              "reb": 2.1263507987068637,
+              "ast": 2.0772480926343713,
+              "three_pm": 1,
+              "minutes": 4.13308
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -200227,21 +201101,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 8.8,
-          "reb": 9,
-          "ast": 1.8,
-          "three": 0,
-          "fpts": 30
+          "pts": 8,
+          "reb": 8,
+          "ast": 2.6,
+          "three": 0.2,
+          "fpts": 28.4
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 7,
-          "reb": 6.6,
-          "ast": 1.3,
-          "three": 0,
-          "fpts": 23.2
+          "pts": 6.7,
+          "reb": 6.8,
+          "ast": 1.6,
+          "three": 0.1,
+          "fpts": 23.1
         }
       }
     },
@@ -200787,6 +201661,41 @@
       "name": "Christian Anderson",
       "team": "CHA",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "5060701",
+          "name": "Christian Anderson",
+          "team": "CHA",
+          "minutes": 26,
+          "pts": 6,
+          "reb": 1,
+          "ast": 1,
+          "three": 2,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 1,
+          "fpts": 10,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.252050361704652,
+              "reb": 2.7135189912260618,
+              "ast": 2.2281719509454976,
+              "three_pm": 1.7325424839934556
+            },
+            "absolute_errors": {
+              "pts": 1.2520503617046517,
+              "reb": 1.7135189912260618,
+              "ast": 1.2281719509454976,
+              "three_pm": 0.26745751600654444,
+              "minutes": 7.388919999999999
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
@@ -201371,21 +202280,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 8.2,
-          "reb": 2.8,
+          "pts": 6.6,
+          "reb": 2.6,
           "ast": 2.8,
-          "three": 2,
-          "fpts": 15.4
+          "three": 1.6,
+          "fpts": 13
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 6.9,
+          "pts": 7,
           "reb": 2.7,
-          "ast": 3.2,
-          "three": 1.4,
-          "fpts": 15.6
+          "ast": 2.9,
+          "three": 1.5,
+          "fpts": 15.2
         }
       }
     },
@@ -201394,6 +202303,41 @@
       "name": "Onyeka Okongwu",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4431680",
+          "name": "Onyeka Okongwu",
+          "team": "ATL",
+          "minutes": 33,
+          "pts": 29,
+          "reb": 8,
+          "ast": 3,
+          "three": 3,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 3,
+          "fpts": 50,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 18.009750027601786,
+              "reb": 6.86815437744272,
+              "ast": 2.8762951326980994,
+              "three_pm": 2.786639283281105
+            },
+            "absolute_errors": {
+              "pts": 10.990249972398214,
+              "reb": 1.1318456225572797,
+              "ast": 0.12370486730190056,
+              "three_pm": 0.21336071671889512,
+              "minutes": 3.4925800000000002
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -201993,21 +202937,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 19.4,
-          "reb": 7.2,
+          "pts": 20.8,
+          "reb": 7.8,
           "ast": 3,
-          "three": 3,
-          "fpts": 41.4
+          "three": 3.2,
+          "fpts": 43.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 18.1,
-          "reb": 7.3,
-          "ast": 2.9,
-          "three": 2.8,
-          "fpts": 36.5
+          "pts": 18.2,
+          "reb": 7.2,
+          "ast": 3,
+          "three": 2.6,
+          "fpts": 37.6
         }
       }
     },
@@ -202701,6 +203645,41 @@
       "team": "ATL",
       "games": [
         {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4278039",
+          "name": "Nickeil Alexander-Walker",
+          "team": "ATL",
+          "minutes": 31,
+          "pts": 12,
+          "reb": 4,
+          "ast": 4,
+          "three": 1,
+          "stl": 2,
+          "blk": 2,
+          "stocks": 4,
+          "tov": 0,
+          "fpts": 33,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 20.9706550252775,
+              "reb": 3.2728267083074876,
+              "ast": 3.570191422113148,
+              "three_pm": 2.4376821798347503
+            },
+            "absolute_errors": {
+              "pts": 8.970655025277502,
+              "reb": 0.7271732916925124,
+              "ast": 0.4298085778868521,
+              "three_pm": 1.4376821798347503,
+              "minutes": 2.1108699999999985
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
           "id": "4278039",
@@ -203299,21 +204278,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 24.2,
-          "reb": 3.8,
-          "ast": 3.8,
-          "three": 3,
-          "fpts": 37.2
+          "pts": 21.8,
+          "reb": 4,
+          "ast": 4.2,
+          "three": 2.6,
+          "fpts": 35.6
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 20.7,
+          "pts": 20,
           "reb": 3.8,
-          "ast": 3.8,
-          "three": 2.4,
-          "fpts": 32.8
+          "ast": 3.5,
+          "three": 2.2,
+          "fpts": 31.9
         }
       }
     },
@@ -203322,6 +204301,41 @@
       "name": "Dyson Daniels",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4869342",
+          "name": "Dyson Daniels",
+          "team": "ATL",
+          "minutes": 35,
+          "pts": 22,
+          "reb": 14,
+          "ast": 4,
+          "three": 2,
+          "stl": 3,
+          "blk": 0,
+          "stocks": 3,
+          "tov": 1,
+          "fpts": 60,
+          "double_double": true,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 6.9493266875939845,
+              "reb": 8.131721488364448,
+              "ast": 6.231954994802301,
+              "three_pm": 0.052242632324277734
+            },
+            "absolute_errors": {
+              "pts": 15.050673312406015,
+              "reb": 5.868278511635552,
+              "ast": 2.231954994802301,
+              "three_pm": 1.9477573676757223,
+              "minutes": 1.9996599999999987
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -203921,21 +204935,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 6,
-          "reb": 7.2,
-          "ast": 6.2,
-          "three": 0,
-          "fpts": 38.4
+          "pts": 10,
+          "reb": 9.2,
+          "ast": 6.4,
+          "three": 0.4,
+          "fpts": 45.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 9.5,
-          "reb": 8.1,
+          "pts": 10.7,
+          "reb": 8.5,
           "ast": 5.8,
-          "three": 0.2,
-          "fpts": 38.4
+          "three": 0.4,
+          "fpts": 40.9
         }
       }
     },
@@ -203944,6 +204958,26 @@
       "name": "Dorian Finney-Smith",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "2578185",
+          "name": "Dorian Finney-Smith",
+          "team": "ATL",
+          "minutes": 8,
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": -1,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": null
+        },
         {
           "melbourne_date": "2026-12-21",
           "game_id": "401910154",
@@ -204026,23 +205060,23 @@
         }
       ],
       "last5": {
-        "games": 4,
+        "games": 5,
         "averages": {
-          "pts": 0.5,
-          "reb": 0.75,
-          "ast": 0.25,
+          "pts": 0.4,
+          "reb": 0.6,
+          "ast": 0.2,
           "three": 0,
-          "fpts": 3.5
+          "fpts": 2.6
         }
       },
       "last10": {
-        "games": 4,
+        "games": 5,
         "averages": {
-          "pts": 0.5,
-          "reb": 0.75,
-          "ast": 0.25,
+          "pts": 0.4,
+          "reb": 0.6,
+          "ast": 0.2,
           "three": 0,
-          "fpts": 3.5
+          "fpts": 2.6
         }
       }
     },
@@ -204051,6 +205085,41 @@
       "name": "Corey Kispert",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4280151",
+          "name": "Corey Kispert",
+          "team": "ATL",
+          "minutes": 18,
+          "pts": 0,
+          "reb": 2,
+          "ast": 2,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": -2,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 11.804157629906554,
+              "reb": 3.945546437490032,
+              "ast": 1.405125913649188,
+              "three_pm": 1.9996903543109428
+            },
+            "absolute_errors": {
+              "pts": 11.804157629906554,
+              "reb": 1.945546437490032,
+              "ast": 0.594874086350812,
+              "three_pm": 1.9996903543109428,
+              "minutes": 5.6632
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -204530,21 +205599,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 13.2,
-          "reb": 4.4,
-          "ast": 2,
-          "three": 2.2,
-          "fpts": 22.2
+          "pts": 11.2,
+          "reb": 3.2,
+          "ast": 2.2,
+          "three": 1.8,
+          "fpts": 18.6
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 11.5,
-          "reb": 4.2,
+          "pts": 10.7,
+          "reb": 4.3,
           "ast": 1.3,
-          "three": 2,
-          "fpts": 20.6
+          "three": 1.8,
+          "fpts": 18.2
         }
       }
     },
@@ -204635,6 +205704,41 @@
       "name": "Jock Landale",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "3146557",
+          "name": "Jock Landale",
+          "team": "ATL",
+          "minutes": 15,
+          "pts": 5,
+          "reb": 3,
+          "ast": 1,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 0,
+          "fpts": 10,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 6.657027941389502,
+              "reb": 4.336565507960986,
+              "ast": 1.4791565284308321,
+              "three_pm": 0.619525995619593
+            },
+            "absolute_errors": {
+              "pts": 1.6570279413895017,
+              "reb": 1.3365655079609864,
+              "ast": 0.4791565284308321,
+              "three_pm": 0.619525995619593,
+              "minutes": 1.2775800000000004
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -204924,21 +206028,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 8.6,
-          "reb": 5.4,
-          "ast": 2.2,
-          "three": 1,
-          "fpts": 22.8
+          "pts": 5.8,
+          "reb": 4.4,
+          "ast": 2,
+          "three": 0,
+          "fpts": 16.4
         }
       },
       "last10": {
-        "games": 9,
+        "games": 10,
         "averages": {
-          "pts": 6.888888888888889,
-          "reb": 4.111111111111111,
-          "ast": 1.3333333333333333,
-          "three": 0.7777777777777778,
-          "fpts": 16.333333333333332
+          "pts": 6.7,
+          "reb": 4,
+          "ast": 1.3,
+          "three": 0.7,
+          "fpts": 15.7
         }
       }
     },
@@ -204947,6 +206051,41 @@
       "name": "Luguentz Dort",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4397020",
+          "name": "Luguentz Dort",
+          "team": "ATL",
+          "minutes": 33,
+          "pts": 19,
+          "reb": 2,
+          "ast": 0,
+          "three": 4,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 31,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 12.92543332642,
+              "reb": 4.293076889078377,
+              "ast": 1.7513849952144083,
+              "three_pm": 1.9828616854552308
+            },
+            "absolute_errors": {
+              "pts": 6.07456667358,
+              "reb": 2.2930768890783773,
+              "ast": 1.7513849952144083,
+              "three_pm": 2.017138314544769,
+              "minutes": 5.072559999999999
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -205476,21 +206615,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 12.4,
-          "reb": 4.6,
+          "pts": 15.6,
+          "reb": 5,
           "ast": 2,
-          "three": 2,
-          "fpts": 24.8
+          "three": 2.6,
+          "fpts": 30
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 10,
-          "reb": 3.2,
-          "ast": 1.3,
-          "three": 1.5,
-          "fpts": 19.4
+          "pts": 10.9,
+          "reb": 3.3,
+          "ast": 1.1,
+          "three": 1.8,
+          "fpts": 19.8
         }
       }
     },
@@ -206017,6 +207156,41 @@
       "team": "ATL",
       "games": [
         {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "5149077",
+          "name": "Kingston Flemings",
+          "team": "ATL",
+          "minutes": 35,
+          "pts": 12,
+          "reb": 1,
+          "ast": 8,
+          "three": 0,
+          "stl": 2,
+          "blk": 0,
+          "stocks": 2,
+          "tov": 2,
+          "fpts": 34,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 11.969354895353016,
+              "reb": 3.45084762688899,
+              "ast": 6.0660654695712255,
+              "three_pm": 0.5350817927859426
+            },
+            "absolute_errors": {
+              "pts": 0.030645104646984223,
+              "reb": 2.45084762688899,
+              "ast": 1.9339345304287745,
+              "three_pm": 0.5350817927859426,
+              "minutes": 3.6614700000000013
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
           "id": "5149077",
@@ -206475,21 +207649,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 14.4,
-          "reb": 4,
-          "ast": 7.8,
+          "pts": 13.6,
+          "reb": 3.4,
+          "ast": 6,
           "three": 0.8,
-          "fpts": 34.8
+          "fpts": 31
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 10,
-          "reb": 3.5,
-          "ast": 6,
-          "three": 0.6,
-          "fpts": 25.1
+          "pts": 10.4,
+          "reb": 3.3,
+          "ast": 6.4,
+          "three": 0.5,
+          "fpts": 26.7
         }
       }
     },
@@ -262630,6 +263804,41 @@
       "team": "CHA",
       "games": [
         {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "5281370",
+          "name": "Hannes Steinbach",
+          "team": "CHA",
+          "minutes": 16,
+          "pts": 6,
+          "reb": 5,
+          "ast": 0,
+          "three": 0,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 1,
+          "fpts": 14,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 4.573658813465175,
+              "reb": 4.650214570467154,
+              "ast": 0.9165901584763044,
+              "three_pm": 0
+            },
+            "absolute_errors": {
+              "pts": 1.4263411865348248,
+              "reb": 0.3497854295328464,
+              "ast": 0.9165901584763044,
+              "three_pm": 0,
+              "minutes": 3.6165199999999995
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
           "id": "5281370",
@@ -262783,21 +263992,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 4.8,
-          "reb": 6,
-          "ast": 1,
+          "pts": 5.6,
+          "reb": 6.6,
+          "ast": 0.8,
           "three": 0,
-          "fpts": 14
+          "fpts": 16.4
         }
       },
       "last10": {
-        "games": 6,
+        "games": 7,
         "averages": {
-          "pts": 4,
+          "pts": 4.285714285714286,
           "reb": 5,
-          "ast": 0.8333333333333334,
+          "ast": 0.7142857142857143,
           "three": 0,
-          "fpts": 11.5
+          "fpts": 11.857142857142858
         }
       }
     },
@@ -263003,6 +264212,41 @@
       "name": "Zuby Ejiofor",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "5106262",
+          "name": "Zuby Ejiofor",
+          "team": "ATL",
+          "minutes": 20,
+          "pts": 6,
+          "reb": 3,
+          "ast": 3,
+          "three": 0,
+          "stl": 1,
+          "blk": 0,
+          "stocks": 1,
+          "tov": 0,
+          "fpts": 18,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 8.630046953951116,
+              "reb": 4.644149707525047,
+              "ast": 0.7125204044866242,
+              "three_pm": 1.100074749016697
+            },
+            "absolute_errors": {
+              "pts": 2.6300469539511155,
+              "reb": 1.644149707525047,
+              "ast": 2.2874795955133758,
+              "three_pm": 1.100074749016697,
+              "minutes": 1.066320000000001
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -263517,21 +264761,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 11,
-          "reb": 5.8,
-          "ast": 0.4,
-          "three": 1.8,
-          "fpts": 23.2
+          "pts": 9.6,
+          "reb": 4.8,
+          "ast": 1,
+          "three": 1.4,
+          "fpts": 22.8
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 7.3,
+          "pts": 7.6,
           "reb": 4.4,
-          "ast": 1.1,
-          "three": 1,
-          "fpts": 16.6
+          "ast": 1.4,
+          "three": 0.9,
+          "fpts": 18
         }
       }
     },
@@ -263540,6 +264784,41 @@
       "name": "RayJ Dennis",
       "team": "ATL",
       "games": [
+        {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4431941",
+          "name": "RayJ Dennis",
+          "team": "ATL",
+          "minutes": 13,
+          "pts": 2,
+          "reb": 2,
+          "ast": 2,
+          "three": 0,
+          "stl": 0,
+          "blk": 0,
+          "stocks": 0,
+          "tov": 2,
+          "fpts": 2,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 5.068521854137841,
+              "reb": 1.6739284749506036,
+              "ast": 2.226993845239219,
+              "three_pm": 0.4906517777793396
+            },
+            "absolute_errors": {
+              "pts": 3.068521854137841,
+              "reb": 0.3260715250493964,
+              "ast": 0.22699384523921884,
+              "three_pm": 0.4906517777793396,
+              "minutes": 1.3994199999999992
+            }
+          }
+        },
         {
           "melbourne_date": "2026-12-24",
           "game_id": "401910172",
@@ -263759,21 +265038,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 5.4,
-          "reb": 2.2,
-          "ast": 2.6,
-          "three": 0.4,
-          "fpts": 11.2
+          "pts": 5.2,
+          "reb": 2,
+          "ast": 2,
+          "three": 0.2,
+          "fpts": 8.6
         }
       },
       "last10": {
-        "games": 7,
+        "games": 8,
         "averages": {
-          "pts": 5.285714285714286,
+          "pts": 4.875,
           "reb": 2,
-          "ast": 2.5714285714285716,
-          "three": 0.42857142857142855,
-          "fpts": 11.714285714285714
+          "ast": 2.5,
+          "three": 0.375,
+          "fpts": 10.5
         }
       }
     },
@@ -369469,6 +370748,41 @@
       "team": "CHA",
       "games": [
         {
+          "melbourne_date": "2026-12-27",
+          "game_id": "401910188",
+          "id": "4066218",
+          "name": "Grant Williams",
+          "team": "CHA",
+          "minutes": 24,
+          "pts": 3,
+          "reb": 3,
+          "ast": 1,
+          "three": 1,
+          "stl": 0,
+          "blk": 1,
+          "stocks": 1,
+          "tov": 2,
+          "fpts": 3,
+          "double_double": false,
+          "triple_double": false,
+          "projection_grade": {
+            "disposition": "played_scored",
+            "projection_if_play": {
+              "pts": 7.403517501062048,
+              "reb": 1.8701537368294858,
+              "ast": 0.7358793459009528,
+              "three_pm": 1.5690343671934543
+            },
+            "absolute_errors": {
+              "pts": 4.403517501062048,
+              "reb": 1.1298462631705142,
+              "ast": 0.26412065409904717,
+              "three_pm": 0.5690343671934543,
+              "minutes": 4.124929999999999
+            }
+          }
+        },
+        {
           "melbourne_date": "2026-12-24",
           "game_id": "401910173",
           "id": "4066218",
@@ -369842,21 +371156,21 @@
       "last5": {
         "games": 5,
         "averages": {
-          "pts": 8.4,
-          "reb": 1.8,
+          "pts": 7.8,
+          "reb": 2,
           "ast": 0.6,
-          "three": 1.8,
-          "fpts": 15
+          "three": 1.6,
+          "fpts": 12
         }
       },
       "last10": {
         "games": 10,
         "averages": {
-          "pts": 8.7,
-          "reb": 2.7,
+          "pts": 7.9,
+          "reb": 2.8,
           "ast": 1,
-          "three": 1.9,
-          "fpts": 15.6
+          "three": 1.7,
+          "fpts": 14.4
         }
       }
     },
