@@ -1,13 +1,22 @@
 {
   "workflow": "daily-audit",
-  "generation_observed_at_utc": "2026-12-27T21:27:39.310842+00:00",
+  "generation_observed_at_utc": "2026-12-27T23:40:15.676363+00:00",
   "artifact_generation_timestamps": {
-    "data/availability-current.json": {
-      "built_at_utc": "2026-12-27T21:27:10.681005Z"
+    "audit/reviews/2026-12-28/games/401910195.review.json": {
+      "reviewed_at_utc": "2026-12-27T23:39:56.146Z"
+    },
+    "audit/reviews/2026-12-28/review.json": {
+      "generated_at_utc": "2026-12-27T23:39:56.146Z"
+    },
+    "data/audit-ledger.json": {
+      "generated_at_utc": "2026-12-27T23:39:56.146Z"
+    },
+    "data/performance-centre.json": {
+      "generated_at_utc": "2026-12-27T23:39:56.146Z"
     }
   },
-  "source_revision": "ea3455d97cd7b7cade42036a0421068d54db875b",
-  "run_id": "52173985119",
+  "source_revision": "38f91e0197172a20fb68f7388183dbc56d0710a2",
+  "run_id": "52189428211",
   "run_attempt": "1",
   "changed_artifacts": [
     "audit/anchors/2026-10-31.json",
@@ -48,6 +57,9 @@
     "audit/anchors/2026-12-24.json",
     "audit/anchors/2026-12-27.json",
     "audit/anchors/2026-12-28.json",
-    "data/availability-current.json"
+    "audit/reviews/2026-12-28/games/401910195.review.json",
+    "audit/reviews/2026-12-28/review.json",
+    "data/audit-ledger.json",
+    "data/performance-centre.json"
   ]
 }
