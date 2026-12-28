@@ -44,9 +44,14 @@ def read_receipt_archive(path):
 def select_revision(event, receipt, default_revision, repository):
     if event.get("workflow_run"):
         run = event["workflow_run"]
+        # Only Daily Audit may publish from a successful upstream workflow.
+        # The receipt, committed producer record, ancestry, and output scope
+        # are still verified below for this narrowly allowed handoff.
+        allowed_event = (run.get("event") in ("schedule", "push", "workflow_dispatch") or
+                         (run.get("event") == "workflow_run" and
+                          run.get("path", "").split("@", 1)[0] == ".github/workflows/daily-audit.yml"))
         if (run["conclusion"] != "success" or run["head_branch"] != "main" or
-                run.get("event") not in ("schedule", "push", "workflow_dispatch") or
-                run["head_repository"]["full_name"] != repository):
+                not allowed_event or run["head_repository"]["full_name"] != repository):
             raise ValueError("Untrusted or unsuccessful refresh run")
         if receipt is None:
             return None

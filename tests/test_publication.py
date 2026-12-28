@@ -391,9 +391,40 @@ def test_deployment_uses_read_only_artifact_boundary_and_serial_deployments():
     assert build["permissions"]["actions"] == "read"
     assert "id-token" not in build["permissions"]
     assert '"schedule","push","workflow_dispatch"' in build["if"]
+    assert "github.event.workflow_run.event == 'workflow_run'" in build["if"]
+    assert "github.event.workflow_run.path == '.github/workflows/daily-audit.yml'" in build["if"]
     for step in build["steps"]:
         if step.get("uses") == "actions/checkout@v4":
             assert step["with"]["persist-credentials"] == "false"
         assert not step.get("uses", "").startswith("actions/download-artifact")
     assert pages["jobs"]["deploy"]["permissions"] == {"contents": "read", "pages": "write", "id-token": "write"}
     assert "steps.current.outputs.deploy == 'true'" == pages["jobs"]["deploy"]["steps"][-1]["if"]
+
+
+def test_source_triggered_daily_audit_can_deploy_only_its_bound_receipt(repository):
+    work, _, receipt_path = repository
+    config_path = work / "scripts/publication.json"
+    config = json.loads(config_path.read_text())
+    config["daily-audit"] = config["test-refresh"]
+    config_path.write_text(json.dumps(config))
+    git(work, "add", ".")
+    git(work, "commit", "-m", "Declare daily audit test producer")
+    git(work, "push", "origin", "HEAD:main")
+    (work / "data/current.json").write_text('{"value":2}')
+    sha = pub.publish("daily-audit", receipt_path, [sys.executable, "-c", "pass"])
+    receipt = json.loads(receipt_path.read_text())
+    record = json.loads((work / "data/refresh-status/daily-audit.json").read_text())
+    event = {"workflow_run": {"conclusion": "success", "head_branch": "main",
+            "event": "workflow_run", "head_repository": {"full_name": "test/nba"},
+            "id": 123, "run_attempt": 1, "path": ".github/workflows/daily-audit.yml",
+            "head_sha": record["source_revision"]}}
+    assert deploy.select_revision(event, receipt, "0" * 40, "test/nba") == sha
+    for key, value in [("path", ".github/workflows/test-refresh.yml"),
+                       ("conclusion", "failure"), ("head_branch", "other"),
+                       ("head_repository", {"full_name": "fork/nba"})]:
+        bad = copy.deepcopy(event)
+        bad["workflow_run"][key] = value
+        with pytest.raises(ValueError):
+            deploy.select_revision(bad, receipt, sha, "test/nba")
+    assert deploy.select_revision(event, None, sha, "test/nba") is None
+    assert deploy.select_revision(event, {**receipt, "revision": "0" * 40}, sha, "test/nba") is None
