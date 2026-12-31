@@ -1,6 +1,6 @@
 {
   "schema": "nba-twin-lab-audit-ledger-v2",
-  "generated_at_utc": "2026-12-31T11:31:44.612Z",
+  "generated_at_utc": "2026-12-31T15:30:13.633Z",
   "timezone": "Australia/Melbourne",
   "production_policy": "production_elo_v7 remains production; research models are comparisons only and are never promoted automatically",
   "entries": [
@@ -20401,6 +20401,22 @@
           "label": "Uncalibrated impact-signal direction only; no win probability or Brier"
         }
       }
+    },
+    {
+      "melbourne_date": "2027-01-01",
+      "status": "locked_awaiting_results",
+      "game_count": 9,
+      "reviewed_game_count": 0,
+      "pending_game_count": 9,
+      "player_projection_count": 214,
+      "locked_at_utc": "2026-12-31T15:30:13.633Z",
+      "locked_at_melbourne": "Friday 1 January 2027 at 2:30:13 am AEDT",
+      "lock_path": "audit/snapshots/2027-01-01/forecast.lock.json",
+      "lock_sha256": "8fe4a7629bfd0f79a407c7b3e6b16c42d4e00d4dfee1997fc5e00c86330ceab4",
+      "lock_integrity_sha256": "a57b22f184d7b2c399f129fb92df2f61bc5878847f385dc9180b7fdbd378982b",
+      "review_path": null,
+      "review_sha256": null,
+      "summary": null
     }
   ],
   "longitudinal": {
